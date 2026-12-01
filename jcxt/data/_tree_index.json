@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-20 16:43:29",
- "page_count": 221,
+ "generated_at": "2026-12-01 15:12:19",
+ "page_count": 277,
  "root": [
   {
    "title": "bb",
@@ -10,7 +10,7 @@
      "title": "CHANGELOG — fr_dev_kit 能力面变更日志",
      "path": "ckzl/bb/CHANGELOG.md",
      "id": "bb/CHANGELOG",
-     "lines": 214
+     "lines": 222
     },
     {
      "title": "外部依赖与归档声明",
@@ -118,7 +118,7 @@
      "title": "全局铁律速查（A-K核心档 + L-AH专项档）",
      "path": "ckzl/gf/铁律速查.md",
      "id": "gf/铁律速查",
-     "lines": 402
+     "lines": 403
     },
     {
      "title": "官方文档沉淀增补-验收与判级",
@@ -1355,16 +1355,190 @@
      "path": "ckzl/zsk/frwd",
      "children": [
       {
+       "title": "FVS 功能属性与交互配方（官方帮助文档融合）",
+       "path": "ckzl/zsk/frwd/FVS功能属性与交互配方.md",
+       "id": "zsk/frwd/FVS功能属性与交互配方",
+       "lines": 160
+      },
+      {
+       "title": "FVS 可视化看板入门与设计（官方帮助文档融合）",
+       "path": "ckzl/zsk/frwd/FVS可视化看板入门与设计.md",
+       "id": "zsk/frwd/FVS可视化看板入门与设计",
+       "lines": 160
+      },
+      {
+       "title": "JS-API 接口速查（官方帮助文档融合）",
+       "path": "ckzl/zsk/frwd/JS-API接口速查.md",
+       "id": "zsk/frwd/JS-API接口速查",
+       "lines": 244
+      },
+      {
        "title": "ckzl/zsk/frwd",
        "path": "ckzl/zsk/frwd/资源索引.md",
        "id": "zsk/frwd/资源索引",
        "lines": 95
       },
       {
+       "title": "内置函数体系与应用精选（官方帮助文档融合）",
+       "path": "ckzl/zsk/frwd/内置函数体系与应用精选.md",
+       "id": "zsk/frwd/内置函数体系与应用精选",
+       "lines": 164
+      },
+      {
+       "title": "决策报表 FRM 组件与 JS 交互（官方帮助文档融合）",
+       "path": "ckzl/zsk/frwd/决策报表FRM组件与JS交互.md",
+       "id": "zsk/frwd/决策报表FRM组件与JS交互",
+       "lines": 169
+      },
+      {
+       "title": "前端开发与页面事件（官方帮助文档融合）",
+       "path": "ckzl/zsk/frwd/前端开发与页面事件.md",
+       "id": "zsk/frwd/前端开发与页面事件",
+       "lines": 161
+      },
+      {
+       "title": "参数体系与参数面板（官方帮助文档融合）",
+       "path": "ckzl/zsk/frwd/参数体系与参数面板.md",
+       "id": "zsk/frwd/参数体系与参数面板",
+       "lines": 215
+      },
+      {
+       "title": "参数控件类型详解（官方帮助文档融合）",
+       "path": "ckzl/zsk/frwd/参数控件类型详解.md",
+       "id": "zsk/frwd/参数控件类型详解",
+       "lines": 291
+      },
+      {
+       "title": "参数查询配方手册（官方帮助文档融合）",
+       "path": "ckzl/zsk/frwd/参数查询配方手册.md",
+       "id": "zsk/frwd/参数查询配方手册",
+       "lines": 353
+      },
+      {
+       "title": "参数面板 JS 与样式配方（官方帮助文档融合）",
+       "path": "ckzl/zsk/frwd/参数面板JS与样式配方.md",
+       "id": "zsk/frwd/参数面板JS与样式配方",
+       "lines": 330
+      },
+      {
+       "title": "图表交互与接口配方（官方帮助文档融合）",
+       "path": "ckzl/zsk/frwd/图表交互与接口配方.md",
+       "id": "zsk/frwd/图表交互与接口配方",
+       "lines": 156
+      },
+      {
+       "title": "图表入门与数据绑定（官方帮助文档融合）",
+       "path": "ckzl/zsk/frwd/图表入门与数据绑定.md",
+       "id": "zsk/frwd/图表入门与数据绑定",
+       "lines": 156
+      },
+      {
+       "title": "图表样式配方（官方帮助文档融合）",
+       "path": "ckzl/zsk/frwd/图表样式配方.md",
+       "id": "zsk/frwd/图表样式配方",
+       "lines": 159
+      },
+      {
+       "title": "填报JS交互与性能排障（官方帮助文档融合）",
+       "path": "ckzl/zsk/frwd/填报JS交互与性能排障.md",
+       "id": "zsk/frwd/填报JS交互与性能排障",
+       "lines": 173
+      },
+      {
+       "title": "填报入门与提交配置（官方帮助文档融合）",
+       "path": "ckzl/zsk/frwd/填报入门与提交配置.md",
+       "id": "zsk/frwd/填报入门与提交配置",
+       "lines": 153
+      },
+      {
+       "title": "填报校验与Excel导入（官方帮助文档融合）",
+       "path": "ckzl/zsk/frwd/填报校验与Excel导入.md",
+       "id": "zsk/frwd/填报校验与Excel导入",
+       "lines": 152
+      },
+      {
+       "title": "导出配方手册（官方帮助文档融合）",
+       "path": "ckzl/zsk/frwd/导出配方手册.md",
+       "id": "zsk/frwd/导出配方手册",
+       "lines": 241
+      },
+      {
+       "title": "层次坐标与序号排名（官方帮助文档融合）",
+       "path": "ckzl/zsk/frwd/层次坐标与序号排名.md",
+       "id": "zsk/frwd/层次坐标与序号排名",
+       "lines": 162
+      },
+      {
+       "title": "平台管理与运维核心（官方帮助文档融合）",
+       "path": "ckzl/zsk/frwd/平台管理与运维核心.md",
+       "id": "zsk/frwd/平台管理与运维核心",
+       "lines": 153
+      },
+      {
+       "title": "性能优化配方手册（官方帮助文档融合）",
+       "path": "ckzl/zsk/frwd/性能优化配方手册.md",
+       "id": "zsk/frwd/性能优化配方手册",
+       "lines": 167
+      },
+      {
+       "title": "打印与分页配方（官方帮助文档融合）",
+       "path": "ckzl/zsk/frwd/打印与分页配方.md",
+       "id": "zsk/frwd/打印与分页配方",
+       "lines": 155
+      },
+      {
        "title": "报表平台BOM拆解",
        "path": "ckzl/zsk/frwd/报表平台BOM拆解.md",
        "id": "zsk/frwd/报表平台BOM拆解",
        "lines": 195
+      },
+      {
+       "title": "报表形态全景与扩展应用（官方帮助文档融合）",
+       "path": "ckzl/zsk/frwd/报表形态全景与扩展应用.md",
+       "id": "zsk/frwd/报表形态全景与扩展应用",
+       "lines": 172
+      },
+      {
+       "title": "排序配方手册（官方帮助文档融合）",
+       "path": "ckzl/zsk/frwd/排序配方手册.md",
+       "id": "zsk/frwd/排序配方手册",
+       "lines": 156
+      },
+      {
+       "title": "数据连接与连接池（官方帮助文档融合）",
+       "path": "ckzl/zsk/frwd/数据连接与连接池.md",
+       "id": "zsk/frwd/数据连接与连接池",
+       "lines": 239
+      },
+      {
+       "title": "数据集类型与应用（官方帮助文档融合）",
+       "path": "ckzl/zsk/frwd/数据集类型与应用.md",
+       "id": "zsk/frwd/数据集类型与应用",
+       "lines": 165
+      },
+      {
+       "title": "普通报表 JS 示例集（官方帮助文档融合）",
+       "path": "ckzl/zsk/frwd/普通报表JS示例集.md",
+       "id": "zsk/frwd/普通报表JS示例集",
+       "lines": 163
+      },
+      {
+       "title": "条件属性配方（官方帮助文档融合）",
+       "path": "ckzl/zsk/frwd/条件属性配方.md",
+       "id": "zsk/frwd/条件属性配方",
+       "lines": 154
+      },
+      {
+       "title": "移动端模板制作与适配（官方帮助文档融合）",
+       "path": "ckzl/zsk/frwd/移动端模板制作与适配.md",
+       "id": "zsk/frwd/移动端模板制作与适配",
+       "lines": 160
+      },
+      {
+       "title": "超级链接配方（官方帮助文档融合）",
+       "path": "ckzl/zsk/frwd/超级链接配方.md",
+       "id": "zsk/frwd/超级链接配方",
+       "lines": 175
       }
      ]
     },
@@ -1541,10 +1715,40 @@
      "path": "ckzl/zsk/tbcw",
      "children": [
       {
+       "title": "40x/50x 访问异常类故障模式排错（246 案例融合）",
+       "path": "ckzl/zsk/tbcw/40x访问异常.md",
+       "id": "zsk/tbcw/40x访问异常",
+       "lines": 141
+      },
+      {
+       "title": "BI/FDL 与 FR 交集类故障模式排错（25 案例融合）",
+       "path": "ckzl/zsk/tbcw/BI与FDL交集.md",
+       "id": "zsk/tbcw/BI与FDL交集",
+       "lines": 81
+      },
+      {
+       "title": "CPU 卡死/宕机/性能慢类故障模式排错（198 案例融合）",
+       "path": "ckzl/zsk/tbcw/CPU卡死宕机性能慢.md",
+       "id": "zsk/tbcw/CPU卡死宕机性能慢",
+       "lines": 173
+      },
+      {
        "title": "DSColumn悬空数据集引用与超链死链分析",
        "path": "ckzl/zsk/tbcw/DSColumn悬空数据集引用.md",
        "id": "zsk/tbcw/DSColumn悬空数据集引用",
        "lines": 94
+      },
+      {
+       "title": "FineDB/配置库/锁类故障模式排错（17 案例融合）",
+       "path": "ckzl/zsk/tbcw/FineDB数据库锁.md",
+       "id": "zsk/tbcw/FineDB数据库锁",
+       "lines": 79
+      },
+      {
+       "title": "OOM 内存溢出类故障模式排错（168 案例融合）",
+       "path": "ckzl/zsk/tbcw/OOM内存溢出.md",
+       "id": "zsk/tbcw/OOM内存溢出",
+       "lines": 175
       },
       {
        "title": "PageRWorkSheet cannot be cast to AnalyReport 渲染报错分析",
@@ -1556,7 +1760,19 @@
        "title": "ckzl/zsk/tbcw — 错误案例索引",
        "path": "ckzl/zsk/tbcw/README.md",
        "id": "zsk/tbcw/README",
-       "lines": 199
+       "lines": 238
+      },
+      {
+       "title": "frm 决策报表/FVS 大屏类故障模式排错（99 案例融合）",
+       "path": "ckzl/zsk/tbcw/frm决策报表与FVS.md",
+       "id": "zsk/tbcw/frm决策报表与FVS",
+       "lines": 120
+      },
+      {
+       "title": "iframe 嵌入/跨域/HTTPS 证书类故障模式排错（34 案例融合）",
+       "path": "ckzl/zsk/tbcw/iframe嵌入跨域与HTTPS.md",
+       "id": "zsk/tbcw/iframe嵌入跨域与HTTPS",
+       "lines": 93
       },
       {
        "title": "事件CDATA裸换行致页面SyntaxError分析",
@@ -1571,10 +1787,34 @@
        "lines": 140
       },
       {
+       "title": "公式/计算值异常类故障模式排错（84 案例融合）",
+       "path": "ckzl/zsk/tbcw/公式计算值异常.md",
+       "id": "zsk/tbcw/公式计算值异常",
+       "lines": 106
+      },
+      {
        "title": "公式函数不存在致no function found刷屏分析",
        "path": "ckzl/zsk/tbcw/公式函数不存在-no function found.md",
        "id": "zsk/tbcw/公式函数不存在-no function found",
        "lines": 114
+      },
+      {
+       "title": "升级/迁移/插件类故障模式排错（93 案例融合）",
+       "path": "ckzl/zsk/tbcw/升级兼容与插件.md",
+       "id": "zsk/tbcw/升级兼容与插件",
+       "lines": 117
+      },
+      {
+       "title": "参数/控件/查询类故障模式排错（97 案例融合）",
+       "path": "ckzl/zsk/tbcw/参数控件查询.md",
+       "id": "zsk/tbcw/参数控件查询",
+       "lines": 111
+      },
+      {
+       "title": "图表/联动/地图类故障模式排错（40 案例融合）",
+       "path": "ckzl/zsk/tbcw/图表联动钻取.md",
+       "id": "zsk/tbcw/图表联动钻取",
+       "lines": 108
       },
       {
        "title": "填报报表开发错误分析",
@@ -1583,10 +1823,28 @@
        "lines": 154
       },
       {
+       "title": "填报提交/入库类故障模式排错（40 案例融合）",
+       "path": "ckzl/zsk/tbcw/填报提交入库.md",
+       "id": "zsk/tbcw/填报提交入库",
+       "lines": 121
+      },
+      {
        "title": "夜间提炼 — 历史脚本教训 30 条（示例项目 tmp_*.py）",
        "path": "ckzl/zsk/tbcw/夜间提炼_历史脚本教训_20260904.md",
        "id": "zsk/tbcw/夜间提炼_历史脚本教训_20260904",
        "lines": 341
+      },
+      {
+       "title": "安全漏洞/加固类故障模式排错（31 案例融合）",
+       "path": "ckzl/zsk/tbcw/安全漏洞加固.md",
+       "id": "zsk/tbcw/安全漏洞加固",
+       "lines": 100
+      },
+      {
+       "title": "定时调度/邮件推送类故障模式排错（64 案例融合）",
+       "path": "ckzl/zsk/tbcw/定时调度邮件.md",
+       "id": "zsk/tbcw/定时调度邮件",
+       "lines": 102
       },
       {
        "title": "实体列名与值域错配排查方法论(entity vs entity_code)",
@@ -1595,16 +1853,94 @@
        "lines": 65
       },
       {
+       "title": "导出/打印类故障模式排错（136 案例融合）",
+       "path": "ckzl/zsk/tbcw/导出打印.md",
+       "id": "zsk/tbcw/导出打印",
+       "lines": 135
+      },
+      {
        "title": "所有CPT打开提示「非常抱歉您无法查看该页面」排查",
        "path": "ckzl/zsk/tbcw/CPT全部打开提示无法查看该页面排查.md",
        "id": "zsk/tbcw/CPT全部打开提示无法查看该页面排查",
        "lines": 27
       },
       {
+       "title": "数据连接/驱动类故障模式排错（44 案例融合）",
+       "path": "ckzl/zsk/tbcw/数据连接驱动.md",
+       "id": "zsk/tbcw/数据连接驱动",
+       "lines": 112
+      },
+      {
+       "title": "数据集/SQL 报错类故障模式排错（167 案例融合）",
+       "path": "ckzl/zsk/tbcw/数据集SQL报错.md",
+       "id": "zsk/tbcw/数据集SQL报错",
+       "lines": 125
+      },
+      {
+       "title": "权限/鉴权/授权类故障模式排错（106 案例融合）",
+       "path": "ckzl/zsk/tbcw/权限鉴权.md",
+       "id": "zsk/tbcw/权限鉴权",
+       "lines": 112
+      },
+      {
+       "title": "样式显示/乱码/字体类故障模式排错（41 案例融合）",
+       "path": "ckzl/zsk/tbcw/样式显示与乱码.md",
+       "id": "zsk/tbcw/样式显示与乱码",
+       "lines": 111
+      },
+      {
        "title": "注入错进程：18999/19000 被占、remote_tpl 返回空 md5 d41d8cd9",
        "path": "ckzl/zsk/tbcw/注入错进程-端口占用-remote_tpl空md5.md",
        "id": "zsk/tbcw/注入错进程-端口占用-remote_tpl空md5",
        "lines": 45
+      },
+      {
+       "title": "登录/单点/认证类故障模式排错（223 案例融合）",
+       "path": "ckzl/zsk/tbcw/登录单点认证.md",
+       "id": "zsk/tbcw/登录单点认证",
+       "lines": 152
+      },
+      {
+       "title": "白屏/空白/不显示类故障模式排错（151 案例融合）",
+       "path": "ckzl/zsk/tbcw/白屏空白不显示.md",
+       "id": "zsk/tbcw/白屏空白不显示",
+       "lines": 132
+      },
+      {
+       "title": "磁盘/日志/LogDB/ES 存储类故障模式排错（34 案例融合）",
+       "path": "ckzl/zsk/tbcw/磁盘日志LogDB.md",
+       "id": "zsk/tbcw/磁盘日志LogDB",
+       "lines": 82
+      },
+      {
+       "title": "移动端/钉钉/企微/飞书类故障模式排错（40 案例融合）",
+       "path": "ckzl/zsk/tbcw/移动端APP.md",
+       "id": "zsk/tbcw/移动端APP",
+       "lines": 108
+      },
+      {
+       "title": "设计器/远程设计/自定义函数类故障模式排错（17 案例融合）",
+       "path": "ckzl/zsk/tbcw/设计器模板开发.md",
+       "id": "zsk/tbcw/设计器模板开发",
+       "lines": 74
+      },
+      {
+       "title": "超时/连接失败类故障模式排错（130 案例融合）",
+       "path": "ckzl/zsk/tbcw/超时连接失败.md",
+       "id": "zsk/tbcw/超时连接失败",
+       "lines": 131
+      },
+      {
+       "title": "部署/JVM 参数/license 注册类故障模式排错（51 案例融合）",
+       "path": "ckzl/zsk/tbcw/部署JVM与license.md",
+       "id": "zsk/tbcw/部署JVM与license",
+       "lines": 95
+      },
+      {
+       "title": "集群/负载均衡/会话类故障模式排错（102 案例融合）",
+       "path": "ckzl/zsk/tbcw/集群负载与会话.md",
+       "id": "zsk/tbcw/集群负载与会话",
+       "lines": 124
       }
      ]
     },
@@ -1682,187 +2018,195 @@
    "tags": [
     "补头20260929"
    ],
-   "lines": 214,
+   "lines": 222,
    "sections": [
     {
      "title": "# CHANGELOG — fr_dev_kit 能力面变更日志",
      "line": 11
     },
     {
-     "title": "## v3.3-20261119 (2026-11-19)",
+     "title": "## v3.3-20261201 (2026-12-01)",
      "line": 16
     },
     {
-     "title": "### Added",
+     "title": "### Changed",
      "line": 20
     },
     {
+     "title": "## v3.3-20261119 (2026-11-19)",
+     "line": 24
+    },
+    {
+     "title": "### Added",
+     "line": 28
+    },
+    {
      "title": "### Changed",
-     "line": 25
-    },
-    {
-     "title": "### Known-Issues（待办）",
-     "line": 30
-    },
-    {
-     "title": "## v3.2-20261012 (2026-10-12)",
      "line": 33
     },
     {
+     "title": "### Known-Issues（待办）",
+     "line": 38
+    },
+    {
+     "title": "## v3.2-20261012 (2026-10-12)",
+     "line": 41
+    },
+    {
      "title": "### Added",
-     "line": 37
+     "line": 45
     },
     {
      "title": "### Changed",
-     "line": 44
-    },
-    {
-     "title": "### Compatibility",
-     "line": 48
-    },
-    {
-     "title": "## v3.1-20260929 (2026-09-29)",
      "line": 52
     },
     {
-     "title": "### Added",
+     "title": "### Compatibility",
      "line": 56
     },
     {
+     "title": "## v3.1-20260929 (2026-09-29)",
+     "line": 60
+    },
+    {
+     "title": "### Added",
+     "line": 64
+    },
+    {
      "title": "### Changed",
-     "line": 61
+     "line": 69
     },
     {
      "title": "### Removed（均在用户目录 `~/.fr_dev_kit/kit_archive/`，不随套件分发）",
-     "line": 67
+     "line": 75
     },
     {
      "title": "### Compatibility",
-     "line": 72
+     "line": 80
     },
     {
      "title": "## v3.1-20260928 (2026-09-28)",
-     "line": 77
+     "line": 85
     },
     {
      "title": "### Added",
-     "line": 81
+     "line": 89
     },
     {
      "title": "### Changed",
-     "line": 88
+     "line": 96
     },
     {
      "title": "### Removed（迁出至套件主人本机 `~/.fr_dev_kit/kit_archive/`，共 60+ 项）",
-     "line": 94
-    },
-    {
-     "title": "### Compatibility",
      "line": 102
     },
     {
+     "title": "### Compatibility",
+     "line": 110
+    },
+    {
      "title": "## v3.0-20260916 (2026-09-16)",
-     "line": 107
-    },
-    {
-     "title": "### Added",
-     "line": 111
-    },
-    {
-     "title": "### Changed",
      "line": 115
     },
     {
-     "title": "### Compatibility",
+     "title": "### Added",
+     "line": 119
+    },
+    {
+     "title": "### Changed",
      "line": 123
     },
     {
+     "title": "### Compatibility",
+     "line": 131
+    },
+    {
      "title": "## v3.0-20260915 (2026-09-15)",
-     "line": 127
-    },
-    {
-     "title": "### Added",
-     "line": 129
-    },
-    {
-     "title": "### Changed",
      "line": 135
     },
     {
+     "title": "### Added",
+     "line": 137
+    },
+    {
+     "title": "### Changed",
+     "line": 143
+    },
+    {
      "title": "### Deprecated",
-     "line": 141
+     "line": 149
     },
     {
      "title": "### Compatibility",
-     "line": 144
+     "line": 152
     },
     {
      "title": "### Experimental",
-     "line": 153
+     "line": 161
     },
     {
      "title": "## v3.0-20260914 (2026-09-14)",
-     "line": 157
+     "line": 165
     },
     {
      "title": "### Added",
-     "line": 159
+     "line": 167
     },
     {
      "title": "### Changed",
-     "line": 170
-    },
-    {
-     "title": "### Deprecated",
-     "line": 175
-    },
-    {
-     "title": "### Compatibility",
      "line": 178
     },
     {
-     "title": "### Experimental",
-     "line": 182
-    },
-    {
-     "title": "## v3.0-20260911 (2026-09-11)",
-     "line": 186
-    },
-    {
-     "title": "### Added",
-     "line": 188
-    },
-    {
-     "title": "### Changed",
-     "line": 193
+     "title": "### Deprecated",
+     "line": 183
     },
     {
      "title": "### Compatibility",
+     "line": 186
+    },
+    {
+     "title": "### Experimental",
+     "line": 190
+    },
+    {
+     "title": "## v3.0-20260911 (2026-09-11)",
+     "line": 194
+    },
+    {
+     "title": "### Added",
      "line": 196
     },
     {
-     "title": "### 插件工艺流水线（pipeline_v1 v1.1 + 复刻实践首跑）2026-09-15",
-     "line": 199
-    },
-    {
-     "title": "### Added",
+     "title": "### Changed",
      "line": 201
     },
     {
-     "title": "### 生成器默认列宽改 40mm（5760000 FU）2026-10-12",
-     "line": 206
+     "title": "### Compatibility",
+     "line": 204
     },
     {
-     "title": "### Changed",
-     "line": 208
-    },
-    {
-     "title": "### ja_check v4：]A 体质认知翻案——FR CDATA 盘上转义格式，工具改格式豁免（2026-11-04）",
-     "line": 211
+     "title": "### 插件工艺流水线（pipeline_v1 v1.1 + 复刻实践首跑）2026-09-15",
+     "line": 207
     },
     {
      "title": "### Added",
-     "line": 213
+     "line": 209
+    },
+    {
+     "title": "### 生成器默认列宽改 40mm（5760000 FU）2026-10-12",
+     "line": 214
+    },
+    {
+     "title": "### Changed",
+     "line": 216
+    },
+    {
+     "title": "### ja_check v4：]A 体质认知翻案——FR CDATA 盘上转义格式，工具改格式豁免（2026-11-04）",
+     "line": 219
+    },
+    {
+     "title": "### Added",
+     "line": 221
     }
    ]
   },
@@ -3197,7 +3541,7 @@
     "全局强制",
     "拆分自主路由"
    ],
-   "lines": 402,
+   "lines": 403,
    "sections": [
     {
      "title": "# 全局铁律速查",
@@ -3285,63 +3629,63 @@
     },
     {
      "title": "### T. 数据连接与 HTML",
-     "line": 247
+     "line": 248
     },
     {
      "title": "### U. JS 生成卫生（前端交互 JS）",
-     "line": 257
+     "line": 258
     },
     {
      "title": "### V. 日期与公式",
-     "line": 271
+     "line": 272
     },
     {
      "title": "### W. 配置层与平台类",
-     "line": 282
+     "line": 283
     },
     {
      "title": "### X. 导出与产物边界",
-     "line": 294
+     "line": 295
     },
     {
      "title": "### Y. 读文档元规则",
-     "line": 307
+     "line": 308
     },
     {
      "title": "### Z. 控件与事件",
-     "line": 318
+     "line": 319
     },
     {
      "title": "### AA. 工作目录与可写性（2026-08-09 新增）",
-     "line": 332
+     "line": 333
     },
     {
      "title": "### AB. 字面量清单与编码形态（2026-08-09 新增）",
-     "line": 343
+     "line": 344
     },
     {
      "title": "### AC. JS 生成与服务端渲染（2026-08-09 新增）",
-     "line": 353
+     "line": 354
     },
     {
      "title": "### AD. 配置存类全名与插件边界（2026-08-09 新增）",
-     "line": 363
+     "line": 364
     },
     {
      "title": "### AE. 复现强制（2026-09-06 新增，R65 情报 A4）",
-     "line": 372
+     "line": 373
     },
     {
      "title": "### AF. 字节对成对同步（2026-09-15 新增，夜间批次 波实测）",
-     "line": 379
+     "line": 380
     },
     {
      "title": "### AG. 执行棒三件套（2026-09-15 新增，夜间批次 波多棒实证）",
-     "line": 385
+     "line": 386
     },
     {
      "title": "### AH. rebuild≠live（2026-09-15 新增，夜间批次/A21 实证）",
-     "line": 395
+     "line": 396
     }
    ]
   },
@@ -20914,6 +21258,2227 @@
    ]
   },
   {
+   "id": "zsk/frwd/FVS功能属性与交互配方",
+   "path": "ckzl/zsk/frwd/FVS功能属性与交互配方.md",
+   "title": "FVS 功能属性与交互配方（官方帮助文档融合）",
+   "summary": "FVS 功能属性与交互全配方：模板级（平滑过渡/组件动画/加载效果/性能模式/计算缓存/定时刷新/离屏控制）、组件级（数据推送刷新/仅刷新数据/素材点九图填充/样式属性）、交互配方（点击联动/显示隐藏/三维弹出框与视角/动态轮播折线条形图/动态折叠树/表格排序分栏/跳转事件/移动端画布）。融合 ares_wiki 官方帮助文档 32 页。",
+   "keywords": [
+    "FVS分页平滑过渡生效机制",
+    "分页间组件动画",
+    "模板加载效果",
+    "FVS性能模式",
+    "模板计算缓存",
+    "页面定时刷新setInterval",
+    "画布渲染",
+    "离屏控制投屏",
+    "组件刷新数据推送仅刷新数据",
+    "素材填充点九图",
+    "组件交互属性轮播监控",
+    "点击联动组件",
+    "三维组件弹出框自定义视角",
+    "动态轮播折线图条形图",
+    "FVS动态折叠树",
+    "表格扩展后排序高级排序分栏",
+    "跳转网页链接弹出框事件",
+    "分页跳转事件",
+    "移动端绝对画布高度"
+   ],
+   "tags": [
+    "FR11",
+    "FVS",
+    "交互",
+    "官方文档沉淀"
+   ],
+   "lines": 160,
+   "sections": [
+    {
+     "title": "# FVS 功能属性与交互配方",
+     "line": 15
+    },
+    {
+     "title": "## 1. 模板级功能",
+     "line": 21
+    },
+    {
+     "title": "### 1.1 大屏投放部署清单",
+     "line": 35
+    },
+    {
+     "title": "## 2. 组件级功能",
+     "line": 44
+    },
+    {
+     "title": "### 2.1 组件刷新",
+     "line": 46
+    },
+    {
+     "title": "### 2.2 素材填充方式",
+     "line": 52
+    },
+    {
+     "title": "### 2.3 组件样式属性",
+     "line": 57
+    },
+    {
+     "title": "## 3. 组件交互属性（交互核心）",
+     "line": 61
+    },
+    {
+     "title": "## 4. 交互配方",
+     "line": 68
+    },
+    {
+     "title": "### 4.1 组件交互属性设置要点",
+     "line": 91
+    },
+    {
+     "title": "### 4.2 FVS 模板定时刷新 JS 示例",
+     "line": 98
+    },
+    {
+     "title": "## 5. 组件操作与快捷键（大屏排版效率）",
+     "line": 109
+    },
+    {
+     "title": "## 6. 组件样式属性",
+     "line": 124
+    },
+    {
+     "title": "## 7. 坑点",
+     "line": 130
+    },
+    {
+     "title": "## 6. 与本文档集其他篇的关系",
+     "line": 141
+    },
+    {
+     "title": "## 7. 功能开关检查单（模板交付前）",
+     "line": 148
+    },
+    {
+     "title": "## 来源",
+     "line": 157
+    }
+   ]
+  },
+  {
+   "id": "zsk/frwd/FVS可视化看板入门与设计",
+   "path": "ckzl/zsk/frwd/FVS可视化看板入门与设计.md",
+   "title": "FVS 可视化看板入门与设计（官方帮助文档融合）",
+   "summary": "FR FineVis（FVS）大屏看板入门体系：安装与配置要求（三维/无三维硬件分级）、界面概览与新建、画布尺寸与五种自适应、辅助线与对齐、多分页故事看板与过渡、模板样式主题体系、组件类型/操作/样式/动画、资源中心复用、颜色板、快速搭建规范与检查发布、PC 转移动端、预览挂载。融合 ares_wiki 官方帮助文档 13 页入门区。",
+   "keywords": [
+    "FineVis插件安装授权",
+    "FVS界面概览新建看板",
+    "画布尺寸自适应铺满",
+    "画布辅助线对齐",
+    "FVS分页属性过渡",
+    "模板样式主题切换",
+    "组件类型样式动画交互",
+    "组件操作快捷键图层",
+    "资源中心复用",
+    "颜色板",
+    "三维城市",
+    "模板快速复用搭建规范",
+    "PC转移动端",
+    "预览挂载"
+   ],
+   "tags": [
+    "FR11",
+    "FVS",
+    "大屏",
+    "官方文档沉淀"
+   ],
+   "lines": 160,
+   "sections": [
+    {
+     "title": "# FVS 可视化看板入门与设计",
+     "line": 15
+    },
+    {
+     "title": "## 1. 安装与配置",
+     "line": 21
+    },
+    {
+     "title": "## 2. 界面与新建",
+     "line": 27
+    },
+    {
+     "title": "## 3. 画布与自适应",
+     "line": 33
+    },
+    {
+     "title": "## 4. 分页设计（故事看板）",
+     "line": 46
+    },
+    {
+     "title": "## 5. 模板样式（主题）",
+     "line": 56
+    },
+    {
+     "title": "## 6. 组件操作",
+     "line": 64
+    },
+    {
+     "title": "## 7. 资源中心与复用",
+     "line": 74
+    },
+    {
+     "title": "## 8. 快速复用与搭建规范",
+     "line": 81
+    },
+    {
+     "title": "## 9. 预览与挂载",
+     "line": 94
+    },
+    {
+     "title": "## 10. 组件类型清单（FVS 组件概述）",
+     "line": 103
+    },
+    {
+     "title": "## 11. 三维背景与场景",
+     "line": 119
+    },
+    {
+     "title": "## 12. 检查、测试与发布清单",
+     "line": 125
+    },
+    {
+     "title": "## 13. 坑点",
+     "line": 132
+    },
+    {
+     "title": "## 14. 与本文档集其他篇的关系",
+     "line": 141
+    },
+    {
+     "title": "## 15. 入门操作卡（第一块看板）",
+     "line": 148
+    },
+    {
+     "title": "## 来源",
+     "line": 156
+    }
+   ]
+  },
+  {
+   "id": "zsk/frwd/JS-API接口速查",
+   "path": "ckzl/zsk/frwd/JS-API接口速查.md",
+   "title": "JS-API 接口速查（官方帮助文档融合）",
+   "summary": "FR JS API 全接口签名级速查：使用方式（模板内/Web页面）与 11.0 兼容说明（contentPane 废弃/新前端/新计算引擎）、全局接口（_g/FR/FS/duchamp）、控件通用+专有接口、表格对象与 addEffect 特效族、工具栏/分页/导出/填报专有/图表对象接口、FVS 页面组件接口、移动端专有。融合 ares_wiki 官方帮助文档 73 页 JS API 目录。",
+   "keywords": [
+    "_g()全局对象",
+    "FR.servletURL",
+    "FR.Msg",
+    "FR.ajax",
+    "FS.tabPane",
+    "duchamp FVS",
+    "contentPane废弃",
+    "getParameterContainer",
+    "控件通用接口getValue setValue",
+    "表格对象接口getCell addEffect",
+    "highlightRow showTooltip",
+    "setCellFont setRowHeight",
+    "工具栏getToolbar",
+    "分页gotoPage",
+    "导出exportReportToExcel",
+    "填报专有writeReport appendReportRow",
+    "图表getChart getChartWithIndex",
+    "跑马灯startMarquee",
+    "JSAPI兼容说明"
+   ],
+   "tags": [
+    "FR11",
+    "JS API",
+    "官方文档沉淀"
+   ],
+   "lines": 244,
+   "sections": [
+    {
+     "title": "# JS-API 接口速查",
+     "line": 15
+    },
+    {
+     "title": "## 1. 使用方式",
+     "line": 21
+    },
+    {
+     "title": "## 2. 11.0 兼容要点（升级必读）",
+     "line": 32
+    },
+    {
+     "title": "## 3. 全局接口",
+     "line": 40
+    },
+    {
+     "title": "### 3.1 _g()（报表全局对象）",
+     "line": 42
+    },
+    {
+     "title": "### 3.2 FR 对象",
+     "line": 57
+    },
+    {
+     "title": "### 3.3 FS 对象（决策平台内）",
+     "line": 73
+    },
+    {
+     "title": "### 3.4 duchamp 对象（FVS）",
+     "line": 81
+    },
+    {
+     "title": "## 4. 控件接口",
+     "line": 94
+    },
+    {
+     "title": "### 4.1 通用",
+     "line": 96
+    },
+    {
+     "title": "### 4.2 专有",
+     "line": 113
+    },
+    {
+     "title": "## 5. 表格接口（报表块/FVS 表格/单元格特效）",
+     "line": 123
+    },
+    {
+     "title": "### 5.1 表格对象",
+     "line": 125
+    },
+    {
+     "title": "### 5.2 addEffect 特效族（11.0+ 推荐）",
+     "line": 143
+    },
+    {
+     "title": "## 6. 工具栏 / 分页 / 导出",
+     "line": 155
+    },
+    {
+     "title": "## 7. 预览方式专有",
+     "line": 175
+    },
+    {
+     "title": "## 8. 图表对象接口",
+     "line": 183
+    },
+    {
+     "title": "## 9. FVS 组件接口要点",
+     "line": 203
+    },
+    {
+     "title": "## 10. 移动端专有",
+     "line": 213
+    },
+    {
+     "title": "## 11. 常见报错速查",
+     "line": 222
+    },
+    {
+     "title": "## 来源",
+     "line": 233
+    }
+   ]
+  },
+  {
+   "id": "zsk/frwd/内置函数体系与应用精选",
+   "path": "ckzl/zsk/frwd/内置函数体系与应用精选.md",
+   "title": "内置函数体系与应用精选（官方帮助文档融合）",
+   "summary": "FR 内置函数体系全景与高频应用：计算语法与操作符、九大函数族速查（常用/报表/数据集/层次坐标/文本/日期/数学/逻辑/数组/其他）、高频单函数详解（SQL/Value/Map/Let/NVL/TOIMAGE/treelayer/ACCSUM族）、日期文本应用配方、正则表达式、自定义函数、函数 FAQ。融合 ares_wiki 官方帮助文档函数区 111 页。",
+   "keywords": [
+    "函数组成和语法",
+    "计算操作符",
+    "常用函数SQL Map Value",
+    "报表函数概述",
+    "数据集函数ds1.select find",
+    "层次坐标函数族ACCSUM MOM PROPORTION SORT COUNTIFS SUMIFS",
+    "treelayer TREEDEFAULTPATH Let NVL TOIMAGE",
+    "文本函数截取替换拼接",
+    "日期函数TODAY FORMAT DATEINMONTH",
+    "数学函数Round",
+    "逻辑函数IF Switch",
+    "数组函数",
+    "正则表达式",
+    "自定义函数集合",
+    "函数常见问题公式不合法"
+   ],
+   "tags": [
+    "FR11",
+    "函数",
+    "官方文档沉淀"
+   ],
+   "lines": 164,
+   "sections": [
+    {
+     "title": "# 内置函数体系与应用精选",
+     "line": 15
+    },
+    {
+     "title": "## 1. 计算体系与语法",
+     "line": 21
+    },
+    {
+     "title": "## 2. 九大函数族速查",
+     "line": 28
+    },
+    {
+     "title": "## 3. 高频函数详解",
+     "line": 43
+    },
+    {
+     "title": "### 3.1 SQL 函数（连库取数）",
+     "line": 45
+    },
+    {
+     "title": "### 3.2 Value 函数",
+     "line": 55
+    },
+    {
+     "title": "### 3.3 Map 函数（纵向映射）",
+     "line": 66
+    },
+    {
+     "title": "### 3.4 其他高频",
+     "line": 73
+    },
+    {
+     "title": "## 4. 日期函数应用配方",
+     "line": 86
+    },
+    {
+     "title": "## 5. 文本函数应用配方",
+     "line": 102
+    },
+    {
+     "title": "## 6. 自定义函数",
+     "line": 117
+    },
+    {
+     "title": "## 7. 数据集函数细节（ds1.select/find/value）",
+     "line": 124
+    },
+    {
+     "title": "## 8. 数组函数",
+     "line": 137
+    },
+    {
+     "title": "## 9. 函数 FAQ",
+     "line": 144
+    },
+    {
+     "title": "## 来源",
+     "line": 158
+    }
+   ]
+  },
+  {
+   "id": "zsk/frwd/决策报表FRM组件与JS交互",
+   "path": "ckzl/zsk/frwd/决策报表FRM组件与JS交互.md",
+   "title": "决策报表 FRM 组件与 JS 交互（官方帮助文档融合）",
+   "summary": "FR 决策报表（frm）组件体系与 JS 交互配方：frm 结构与布局方式（自适应非固定/固定/绝对）、报表块/Tab块/图表块/绝对画布块属性、组件样式与复用、参数界面与 body 控件查询、Tab 块 JS（轮播/联动/隐藏/同步）、报表块翻页与跑马灯、组件联动与隐藏、定时刷新、大屏 canvas 背景族、新旧版本转换。融合 ares_wiki 官方帮助文档 106 页。",
+   "keywords": [
+    "决策报表简介设计界面",
+    "body布局自适应固定绝对",
+    "报表块属性内容显示方式",
+    "Tab块属性showCardByIndex",
+    "图表块",
+    "绝对画布块",
+    "组件属性样式跟随主题",
+    "组件复用组件库",
+    "参数界面自动查询parameterCommit",
+    "报表块gotoPage翻页",
+    "Tab轮播切换联动",
+    "组件隐藏setVisible",
+    "决策报表跑马灯",
+    "定时刷新location.reload",
+    "大屏canvas背景",
+    "新旧决策报表转换",
+    "超级链接当前决策报表对象",
+    "控件点击后查询"
+   ],
+   "tags": [
+    "FR11",
+    "决策报表",
+    "frm",
+    "官方文档沉淀"
+   ],
+   "lines": 169,
+   "sections": [
+    {
+     "title": "# 决策报表 FRM 组件与 JS 交互",
+     "line": 15
+    },
+    {
+     "title": "## 1. frm 结构",
+     "line": 21
+    },
+    {
+     "title": "## 2. 布局方式（决策报表布局方式）",
+     "line": 27
+    },
+    {
+     "title": "## 3. 组件体系",
+     "line": 41
+    },
+    {
+     "title": "### 3.1 报表块（report0...）",
+     "line": 43
+    },
+    {
+     "title": "### 3.2 Tab 块（tabpane0...）",
+     "line": 52
+    },
+    {
+     "title": "### 3.3 图表块 / 绝对画布块 / 其他",
+     "line": 58
+    },
+    {
+     "title": "### 3.4 组件属性与复用",
+     "line": 64
+    },
+    {
+     "title": "## 4. 参数界面与查询",
+     "line": 70
+    },
+    {
+     "title": "## 5. 组件联动",
+     "line": 93
+    },
+    {
+     "title": "## 6. Tab 块 JS 配方",
+     "line": 101
+    },
+    {
+     "title": "## 7. 报表块 JS 配方",
+     "line": 112
+    },
+    {
+     "title": "## 8. 刷新与轮播",
+     "line": 127
+    },
+    {
+     "title": "## 9. 大屏背景特效（canvas 族）",
+     "line": 140
+    },
+    {
+     "title": "## 10. FAQ 速查",
+     "line": 148
+    },
+    {
+     "title": "## 来源",
+     "line": 162
+    }
+   ]
+  },
+  {
+   "id": "zsk/frwd/前端开发与页面事件",
+   "path": "ckzl/zsk/frwd/前端开发与页面事件.md",
+   "title": "前端开发与页面事件（官方帮助文档融合）",
+   "summary": "FR 前端开发体系：事件分类（控件/Web页面/按钮/填报提交/组件）与响应方式、模板 Web 属性三预览事件、JS 脚本引用与调试方案（debugger/DOM 选择器/借用浏览器）、CSS 注入、jQuery/Window/document/location 基础、前端配方集（全屏/轮播/报警声/设备语言判断/背景切换/标题滚动/置灰/formula.js）。融合 ares_wiki 官方帮助文档 48 页前端开发目录。",
+   "keywords": [
+    "事件分类控件Web页面组件",
+    "事件响应方式提交入库发送邮件",
+    "模板Web属性分页填报数据分析设置",
+    "引用JavaScript脚本文件",
+    "CSS引用",
+    "debugger调试方案",
+    "快速选择DOM",
+    "JS全屏requestFullscreen",
+    "报表自动轮播",
+    "声音报警audio",
+    "判断PC移动设备",
+    "navigator",
+    "jQuery each",
+    "Window document location对象",
+    "formula.js TREND",
+    "借用浏览器写JS",
+    "报表主体置灰",
+    "对话框透明背景"
+   ],
+   "tags": [
+    "FR11",
+    "前端",
+    "JS",
+    "官方文档沉淀"
+   ],
+   "lines": 161,
+   "sections": [
+    {
+     "title": "# 前端开发与页面事件",
+     "line": 15
+    },
+    {
+     "title": "## 1. 事件体系",
+     "line": 21
+    },
+    {
+     "title": "### 1.1 事件分类",
+     "line": 23
+    },
+    {
+     "title": "### 1.2 事件响应方式",
+     "line": 35
+    },
+    {
+     "title": "## 2. JS 脚本编写与调试",
+     "line": 39
+    },
+    {
+     "title": "### 2.1 脚本引用（复用 JS 文件）",
+     "line": 41
+    },
+    {
+     "title": "### 2.2 调试方案",
+     "line": 45
+    },
+    {
+     "title": "### 2.3 前端基础知识速览（FR 内置环境）",
+     "line": 52
+    },
+    {
+     "title": "### 2.4 在 JS 中使用 FR 公式",
+     "line": 63
+    },
+    {
+     "title": "### 2.5 事件响应方式细节",
+     "line": 76
+    },
+    {
+     "title": "### 2.6 iframe 嵌入跨层调用",
+     "line": 88
+    },
+    {
+     "title": "## 3. CSS 注入",
+     "line": 103
+    },
+    {
+     "title": "## 4. 前端效果配方集",
+     "line": 111
+    },
+    {
+     "title": "## 5. 坑点清单",
+     "line": 136
+    },
+    {
+     "title": "## 6. 与本文档集其他篇的关系",
+     "line": 149
+    },
+    {
+     "title": "## 来源",
+     "line": 156
+    }
+   ]
+  },
+  {
+   "id": "zsk/frwd/参数体系与参数面板",
+   "path": "ckzl/zsk/frwd/参数体系与参数面板.md",
+   "title": "参数体系与参数面板（官方帮助文档融合）",
+   "summary": "FR 参数体系全景：参数分类/作用域/命名与赋值规则/同名优先级、系统参数与 op/页码参数速查、参数面板属性与大小调整/隐藏方法、全局参数与常用参数组合。融合 ares_wiki 官方帮助文档 15+ 页，配方级沉淀（区别于 fr11_knowledge 的条目摘要）。",
+   "keywords": [
+    "模板参数",
+    "数据集参数",
+    "全局参数",
+    "系统参数",
+    "op参数",
+    "页码参数",
+    "参数命名规则",
+    "参数赋值优先级",
+    "参数面板属性",
+    "隐藏参数面板",
+    "点击查询前不显示报表内容",
+    "常用参数组合"
+   ],
+   "tags": [
+    "FR11",
+    "参数",
+    "参数面板",
+    "官方文档沉淀"
+   ],
+   "lines": 215,
+   "sections": [
+    {
+     "title": "# 参数体系与参数面板",
+     "line": 15
+    },
+    {
+     "title": "## 1. 参数种类与作用域",
+     "line": 21
+    },
+    {
+     "title": "### 1.1 两大分类轴",
+     "line": 23
+    },
+    {
+     "title": "### 1.2 同名参数优先级",
+     "line": 34
+    },
+    {
+     "title": "## 2. 参数命名与赋值规则",
+     "line": 42
+    },
+    {
+     "title": "### 2.1 命名规则（必须遵守）",
+     "line": 44
+    },
+    {
+     "title": "### 2.2 赋值方式与优先级",
+     "line": 53
+    },
+    {
+     "title": "## 3. 系统参数速查",
+     "line": 65
+    },
+    {
+     "title": "### 3.1 权限相关",
+     "line": 69
+    },
+    {
+     "title": "### 3.2 分页与特殊值",
+     "line": 80
+    },
+    {
+     "title": "### 3.3 路径与服务器环境",
+     "line": 91
+    },
+    {
+     "title": "### 3.4 op 参数（URL 访问模式）",
+     "line": 104
+    },
+    {
+     "title": "## 4. 参数面板属性与操作",
+     "line": 121
+    },
+    {
+     "title": "### 4.1 面板属性表",
+     "line": 123
+    },
+    {
+     "title": "### 4.2 面板高度调整",
+     "line": 135
+    },
+    {
+     "title": "### 4.3 隐藏参数面板",
+     "line": 141
+    },
+    {
+     "title": "### 4.4 参数面板事件",
+     "line": 149
+    },
+    {
+     "title": "## 5. 全局参数操作细节",
+     "line": 154
+    },
+    {
+     "title": "## 6. 数据集参数 `${}` 宏核心写法",
+     "line": 161
+    },
+    {
+     "title": "## 7. 控件与参数绑定机制",
+     "line": 190
+    },
+    {
+     "title": "## 来源",
+     "line": 199
+    }
+   ]
+  },
+  {
+   "id": "zsk/frwd/参数控件类型详解",
+   "path": "ckzl/zsk/frwd/参数控件类型详解.md",
+   "title": "参数控件类型详解（官方帮助文档融合）",
+   "summary": "FR 全部 18 类参数/填报控件配方级详解：控件族选型表、数据字典与实际值显示值规则、返回值类型（数组/字符串）、各类控件关键属性与专属设置、支持事件矩阵、控件默认值规则与命名坑点。融合 ares_wiki 官方帮助文档 25+ 页。",
+   "keywords": [
+    "控件分类",
+    "数据字典",
+    "返回值类型",
+    "下拉框",
+    "下拉复选框",
+    "下拉树",
+    "日期控件",
+    "按钮类型",
+    "查询按钮",
+    "复选按钮组",
+    "允许自定义值",
+    "异步展开树节点",
+    "标签名称公式",
+    "控件事件",
+    "控件默认值"
+   ],
+   "tags": [
+    "FR11",
+    "控件",
+    "参数面板",
+    "官方文档沉淀"
+   ],
+   "lines": 291,
+   "sections": [
+    {
+     "title": "# 参数控件类型详解",
+     "line": 15
+    },
+    {
+     "title": "## 1. 控件全景与选型",
+     "line": 21
+    },
+    {
+     "title": "### 1.1 控件分类",
+     "line": 23
+    },
+    {
+     "title": "### 1.2 选择族选型表",
+     "line": 32
+    },
+    {
+     "title": "### 1.3 三种\"按钮\"辨析",
+     "line": 47
+    },
+    {
+     "title": "## 2. 通用属性与机制",
+     "line": 53
+    },
+    {
+     "title": "### 2.1 所有控件通则",
+     "line": 55
+    },
+    {
+     "title": "### 2.2 数据字典与实际值/显示值",
+     "line": 64
+    },
+    {
+     "title": "### 2.3 返回值类型（多值控件：下拉复选框/复选按钮组/下拉树多选）",
+     "line": 73
+    },
+    {
+     "title": "### 2.4 控件事件矩阵",
+     "line": 82
+    },
+    {
+     "title": "### 2.5 控件默认值",
+     "line": 96
+    },
+    {
+     "title": "## 3. 输入族控件",
+     "line": 105
+    },
+    {
+     "title": "### 3.1 文本控件",
+     "line": 107
+    },
+    {
+     "title": "### 3.2 文本域控件",
+     "line": 115
+    },
+    {
+     "title": "### 3.3 数字控件",
+     "line": 120
+    },
+    {
+     "title": "### 3.4 密码控件",
+     "line": 126
+    },
+    {
+     "title": "## 4. 下拉选择族控件",
+     "line": 132
+    },
+    {
+     "title": "### 4.1 下拉框控件（单选）",
+     "line": 134
+    },
+    {
+     "title": "### 4.2 下拉复选框控件（多选）",
+     "line": 143
+    },
+    {
+     "title": "### 4.3 下拉树控件",
+     "line": 149
+    },
+    {
+     "title": "### 4.4 视图树控件",
+     "line": 180
+    },
+    {
+     "title": "### 4.5 列表控件",
+     "line": 185
+    },
+    {
+     "title": "## 5. 按钮族控件",
+     "line": 191
+    },
+    {
+     "title": "### 5.1 按钮控件（6 种按钮类型）",
+     "line": 193
+    },
+    {
+     "title": "### 5.2 查询按钮",
+     "line": 208
+    },
+    {
+     "title": "## 6. 其他控件",
+     "line": 213
+    },
+    {
+     "title": "### 6.1 日期控件",
+     "line": 215
+    },
+    {
+     "title": "### 6.2 标签控件（仅参数面板）",
+     "line": 221
+    },
+    {
+     "title": "### 6.3 网页框控件（仅填报）",
+     "line": 225
+    },
+    {
+     "title": "### 6.4 文件控件（仅填报）",
+     "line": 230
+    },
+    {
+     "title": "## 7. 实用插件控件速览",
+     "line": 235
+    },
+    {
+     "title": "## 8. 常见坑点清单",
+     "line": 249
+    },
+    {
+     "title": "## 来源",
+     "line": 262
+    }
+   ]
+  },
+  {
+   "id": "zsk/frwd/参数查询配方手册",
+   "path": "ckzl/zsk/frwd/参数查询配方手册.md",
+   "title": "参数查询配方手册（官方帮助文档融合）",
+   "summary": "参数查询高频场景配方集：为空选全部（模板参数 nofilter vs 数据集参数 ${if}）、下拉框/复选框三级联动 SQL 与公式双路、下拉树数据集过滤与 treelayer、多值/模糊/范围/日期区间查询 SQL、动态列与动态表五方案。融合 ares_wiki 官方帮助文档 40+ 页，全部带可直接套用的 SQL/公式。",
+   "keywords": [
+    "参数为空选全部",
+    "nofilter",
+    "下拉复选框多选查询",
+    "参数联动",
+    "级联控件",
+    "多选下拉树",
+    "treelayer",
+    "模糊查询like",
+    "范围查询",
+    "无穷区间",
+    "日期筛选",
+    "动态列",
+    "动态数据表",
+    "动态条件",
+    "下拉树实现数据集过滤"
+   ],
+   "tags": [
+    "FR11",
+    "参数查询",
+    "官方文档沉淀"
+   ],
+   "lines": 353,
+   "sections": [
+    {
+     "title": "# 参数查询配方手册",
+     "line": 15
+    },
+    {
+     "title": "## 1. 参数为空查询全部",
+     "line": 21
+    },
+    {
+     "title": "### 1.1 数据集参数路线（推荐，性能好）",
+     "line": 25
+    },
+    {
+     "title": "### 1.2 模板参数路线（数据列过滤）",
+     "line": 38
+    },
+    {
+     "title": "### 1.3 变体",
+     "line": 48
+    },
+    {
+     "title": "## 2. 控件级联（联动）",
+     "line": 62
+    },
+    {
+     "title": "### 2.1 SQL 数据查询字典联动（标准三级级联）",
+     "line": 64
+    },
+    {
+     "title": "### 2.2 公式字典联动（适用于文件/内置数据集，无法 SQL 过滤时）",
+     "line": 88
+    },
+    {
+     "title": "### 2.3 联动默认选第一个值",
+     "line": 103
+    },
+    {
+     "title": "### 2.4 下拉框联动后复选框默认全选（JS）",
+     "line": 118
+    },
+    {
+     "title": "## 3. 下拉树数据集过滤",
+     "line": 132
+    },
+    {
+     "title": "### 3.1 单选下拉树",
+     "line": 134
+    },
+    {
+     "title": "### 3.2 多选下拉树",
+     "line": 148
+    },
+    {
+     "title": "## 4. 多值查询与模糊查询",
+     "line": 157
+    },
+    {
+     "title": "### 4.1 下拉复选框多选（数据集参数）",
+     "line": 159
+    },
+    {
+     "title": "### 4.2 模糊查询（按数据库方言）",
+     "line": 175
+    },
+    {
+     "title": "### 4.3 模糊查询性能（下拉框选项大）",
+     "line": 198
+    },
+    {
+     "title": "## 5. 范围查询与日期区间",
+     "line": 203
+    },
+    {
+     "title": "### 5.1 标准区间（两个参数）",
+     "line": 205
+    },
+    {
+     "title": "### 5.2 文本框单控件范围查询（`100~200` 语法）",
+     "line": 211
+    },
+    {
+     "title": "### 5.3 无穷区间（下拉框选操作符 + 数字控件）",
+     "line": 221
+    },
+    {
+     "title": "### 5.4 日期场景配方",
+     "line": 229
+    },
+    {
+     "title": "## 6. 动态列",
+     "line": 239
+    },
+    {
+     "title": "### 6.1 数据集参数实现（SQL 列名参数）",
+     "line": 241
+    },
+    {
+     "title": "### 6.2 条件属性实现（隐藏列）",
+     "line": 262
+    },
+    {
+     "title": "### 6.3 SQL 动态分组列",
+     "line": 266
+    },
+    {
+     "title": "### 6.4 动态行列互转 / 数据分析模式动态表头",
+     "line": 273
+    },
+    {
+     "title": "## 7. 动态表与动态条件",
+     "line": 278
+    },
+    {
+     "title": "### 7.1 动态数据表（表名做参数）",
+     "line": 280
+    },
+    {
+     "title": "### 7.2 动态条件（字段名+值双参数）",
+     "line": 288
+    },
+    {
+     "title": "### 7.3 JS 动态拼 SQL（按日期拆分 UNION 多表）",
+     "line": 295
+    },
+    {
+     "title": "## 8. 其他查询配方速查",
+     "line": 312
+    },
+    {
+     "title": "## 9. 参数控件常见问题速查",
+     "line": 324
+    },
+    {
+     "title": "## 来源",
+     "line": 341
+    }
+   ]
+  },
+  {
+   "id": "zsk/frwd/参数面板JS与样式配方",
+   "path": "ckzl/zsk/frwd/参数面板JS与样式配方.md",
+   "title": "参数面板 JS 与样式配方（官方帮助文档融合）",
+   "summary": "参数面板/控件 JS 增强配方集：控件获取赋值清空、默认全选、自动查询、日期区间联动、动态显隐控件与面板高度、面板收合、弹窗选择回填、localStorage 缓存查询参数、下拉框自动展开/悬浮实际值/一键展开视图树、CSS 控件样式选择器。融合 ares_wiki 官方帮助文档 20+ 页。",
+   "keywords": [
+    "getWidgetByName",
+    "setValue",
+    "reset",
+    "setVisible",
+    "parameterCommit",
+    "doSelectAll",
+    "changeAllState",
+    "setWaterMark",
+    "FR.showDialog",
+    "FR.closeDialog",
+    "localStorage缓存查询参数",
+    "下拉框自动展开",
+    "onTriggerClick",
+    "CSS修改控件样式",
+    "参数面板高度",
+    "collapse",
+    "expand"
+   ],
+   "tags": [
+    "FR11",
+    "JS",
+    "参数面板",
+    "官方文档沉淀"
+   ],
+   "lines": 330,
+   "sections": [
+    {
+     "title": "# 参数面板 JS 与样式配方",
+     "line": 15
+    },
+    {
+     "title": "## 1. 控件基础操作 JS",
+     "line": 21
+    },
+    {
+     "title": "### 1.1 获取控件（两条路径）",
+     "line": 23
+    },
+    {
+     "title": "### 1.2 赋值 / 取值 / 清空 / 显隐",
+     "line": 40
+    },
+    {
+     "title": "### 1.3 默认全选",
+     "line": 62
+    },
+    {
+     "title": "### 1.4 自动查询（免点查询按钮）",
+     "line": 72
+    },
+    {
+     "title": "## 2. 日期区间 JS 配方",
+     "line": 81
+    },
+    {
+     "title": "### 2.1 一键赋周/月/季/年起止",
+     "line": 83
+    },
+    {
+     "title": "### 2.2 起始日期编辑后结束日期自动 +7 天",
+     "line": 96
+    },
+    {
+     "title": "### 2.3 查询天数限制（开始结束间隔 ≤ N 天）",
+     "line": 105
+    },
+    {
+     "title": "## 3. 面板行为 JS",
+     "line": 117
+    },
+    {
+     "title": "### 3.1 显示/隐藏参数面板",
+     "line": 119
+    },
+    {
+     "title": "### 3.2 动态显隐控件 + 调整面板高度",
+     "line": 133
+    },
+    {
+     "title": "### 3.3 根据条件显示参数控件",
+     "line": 162
+    },
+    {
+     "title": "## 4. 弹窗选择回填（主子模板）",
+     "line": 177
+    },
+    {
+     "title": "## 5. 缓存查询参数（localStorage）",
+     "line": 203
+    },
+    {
+     "title": "## 6. 下拉与树控件增强 JS",
+     "line": 228
+    },
+    {
+     "title": "## 7. CSS 控件样式配方",
+     "line": 259
+    },
+    {
+     "title": "## 8. Sheet 页切换 JS（面板按钮控制）",
+     "line": 288
+    },
+    {
+     "title": "## 9. 其他面板配方",
+     "line": 302
+    },
+    {
+     "title": "## 10. 坑点清单",
+     "line": 312
+    },
+    {
+     "title": "## 来源",
+     "line": 323
+    }
+   ]
+  },
+  {
+   "id": "zsk/frwd/图表交互与接口配方",
+   "path": "ckzl/zsk/frwd/图表交互与接口配方.md",
+   "title": "图表交互与接口配方（官方帮助文档融合）",
+   "summary": "FR 图表交互全配方：交互属性六项（工具栏/动画/坐标轴翻转/缩放/监控刷新/超链）、联动钻取索引（联动图表/单元格/悬浮窗/网络报表/不同报表）、条件显示（分类数组/汇总字段值/透明配色）、JS 接口族（获取图表/切换/刷新/排序/导出/轮播/地图缩放）、特效配方（闪烁/图片填充/标记点）。融合 ares_wiki 官方帮助文档 35+ 页。",
+   "keywords": [
+    "FR.Chart.WebUtils.getChart",
+    "getChartWithIndex",
+    "showIndexChart",
+    "监控刷新后台检测",
+    "手势缩放控件缩放",
+    "图表联动图表",
+    "自身钻取返回",
+    "图表条件显示分类数组",
+    "汇总字段值",
+    "排序接口sortChart",
+    "刷新接口refreshChart",
+    "导出接口exportCurrentChart",
+    "数据点提示轮播",
+    "地图缩放setZoom",
+    "统一切换VanCharts.unifiedSwitchCarouselChart",
+    "闪烁动画",
+    "图片填充系列"
+   ],
+   "tags": [
+    "FR11",
+    "图表",
+    "JS",
+    "官方文档沉淀"
+   ],
+   "lines": 156,
+   "sections": [
+    {
+     "title": "# 图表交互与接口配方",
+     "line": 15
+    },
+    {
+     "title": "## 1. 交互属性（特效 > 交互属性）",
+     "line": 21
+    },
+    {
+     "title": "## 2. 监控刷新配方（实时仪表盘）",
+     "line": 36
+    },
+    {
+     "title": "## 3. 联动与钻取索引（超链传参本质）",
+     "line": 52
+    },
+    {
+     "title": "## 4. 图表条件显示（图表版条件属性）",
+     "line": 66
+    },
+    {
+     "title": "### 特效配方",
+     "line": 77
+    },
+    {
+     "title": "## 5. 图表 JS 接口族",
+     "line": 87
+    },
+    {
+     "title": "## 6. 图表 FAQ 速查",
+     "line": 128
+    },
+    {
+     "title": "## 来源",
+     "line": 146
+    }
+   ]
+  },
+  {
+   "id": "zsk/frwd/图表入门与数据绑定",
+   "path": "ckzl/zsk/frwd/图表入门与数据绑定.md",
+   "title": "图表入门与数据绑定（官方帮助文档融合）",
+   "summary": "FR 图表入门体系：图表类型全景（基础 20 类 47 小类+扩展+插件）、单元格元素 vs 悬浮元素图表选型与扩展影响、数据绑定两路（数据集/单元格）+数据筛选与形态、跨 sheet 引用、切换属性（按钮/轮播）、隐藏单元格数据显示。融合 ares_wiki 官方帮助文档 12 页。",
+   "keywords": [
+    "图表制作流程",
+    "基础图表20类47小类",
+    "单元格元素图表vs悬浮元素",
+    "悬浮元素被扩展推开",
+    "数据集数据源vs单元格数据源",
+    "汇总方式",
+    "分类系列筛选",
+    "形态",
+    "跨sheet引用单元格",
+    "图表切换属性",
+    "图表不显示隐藏单元格数据",
+    "图表数据顺序"
+   ],
+   "tags": [
+    "FR11",
+    "图表",
+    "官方文档沉淀"
+   ],
+   "lines": 156,
+   "sections": [
+    {
+     "title": "# 图表入门与数据绑定",
+     "line": 15
+    },
+    {
+     "title": "## 1. 图表类型全景",
+     "line": 21
+    },
+    {
+     "title": "## 2. 插入方式：单元格元素 vs 悬浮元素",
+     "line": 31
+    },
+    {
+     "title": "## 3. 数据绑定",
+     "line": 45
+    },
+    {
+     "title": "### 3.1 数据集数据源（主流）",
+     "line": 47
+    },
+    {
+     "title": "### 3.2 单元格数据源",
+     "line": 55
+    },
+    {
+     "title": "### 3.3 图表不显示隐藏的单元格数据",
+     "line": 64
+    },
+    {
+     "title": "### 3.4 数据源选型决策",
+     "line": 68
+    },
+    {
+     "title": "## 4. 图表切换属性",
+     "line": 77
+    },
+    {
+     "title": "### 4.1 图表入门示例标准流程（图表入门示例）",
+     "line": 87
+    },
+    {
+     "title": "## 5. 基础图表类型清单（20 大类 47 小类选型速查）",
+     "line": 92
+    },
+    {
+     "title": "## 6. 数据源兼容插件",
+     "line": 110
+    },
+    {
+     "title": "## 7. 入门坑点",
+     "line": 115
+    },
+    {
+     "title": "## 8. 与本文档集其他篇的关系",
+     "line": 126
+    },
+    {
+     "title": "## 9. 快速入门操作卡（第一张图表）",
+     "line": 133
+    },
+    {
+     "title": "## 来源",
+     "line": 149
+    }
+   ]
+  },
+  {
+   "id": "zsk/frwd/图表样式配方",
+   "path": "ckzl/zsk/frwd/图表样式配方.md",
+   "title": "图表样式配方（官方帮助文档融合）",
+   "summary": "FR 图表样式八大元素配方：坐标轴（类型/逆序/日期/多分类/自定义标签JS/不显示小数）、标签与提示（HTML 自定义/图片/系列色/千分符/换行/显示所有系列/富文本）、标题图例、系列（配色/趋势线/标记点）、背景（网格线/警戒线/间隔背景）、数据表、预定义配色、大数据模式。融合 ares_wiki 官方帮助文档 50+ 页。",
+   "keywords": [
+    "图表坐标轴类型标签值定义",
+    "轴逆序",
+    "Y轴日期格式",
+    "轴标签不显示小数",
+    "自定义轴标签JS",
+    "数据点提示自定义HTML",
+    "提示显示所有系列",
+    "千分符换行",
+    "标签为图片",
+    "标签系列色",
+    "标签换行",
+    "富文本自定义标签",
+    "标题图例位置",
+    "自定义多坐标轴",
+    "预定义配色",
+    "警戒线间隔背景",
+    "趋势线",
+    "大数据模式"
+   ],
+   "tags": [
+    "FR11",
+    "图表",
+    "样式",
+    "官方文档沉淀"
+   ],
+   "lines": 159,
+   "sections": [
+    {
+     "title": "# 图表样式配方",
+     "line": 15
+    },
+    {
+     "title": "## 1. 坐标轴",
+     "line": 21
+    },
+    {
+     "title": "### 1.1 基础设置（样式 > 坐标轴）",
+     "line": 23
+    },
+    {
+     "title": "### 1.2 常用组合模板",
+     "line": 33
+    },
+    {
+     "title": "### 1.2 坐标轴配方",
+     "line": 42
+    },
+    {
+     "title": "## 2. 标签（图形上的数据标签）",
+     "line": 57
+    },
+    {
+     "title": "## 3. 提示（数据点提示 tooltip）",
+     "line": 69
+    },
+    {
+     "title": "## 4. 标题与图例",
+     "line": 80
+    },
+    {
+     "title": "## 5. 系列",
+     "line": 87
+    },
+    {
+     "title": "## 6. 背景",
+     "line": 97
+    },
+    {
+     "title": "## 7. 数据表",
+     "line": 106
+    },
+    {
+     "title": "## 8. 大数据模式",
+     "line": 113
+    },
+    {
+     "title": "## 9. 图表数据表",
+     "line": 119
+    },
+    {
+     "title": "## 10. 配色要点（官方配色技巧摘要）",
+     "line": 125
+    },
+    {
+     "title": "## 11. 与本文档集其他篇的关系",
+     "line": 135
+    },
+    {
+     "title": "## 12. 样式排查卡（效果不对先看这里）",
+     "line": 141
+    },
+    {
+     "title": "## 来源",
+     "line": 151
+    }
+   ]
+  },
+  {
+   "id": "zsk/frwd/填报JS交互与性能排障",
+   "path": "ckzl/zsk/frwd/填报JS交互与性能排障.md",
+   "title": "填报JS交互与性能排障（官方帮助文档融合）",
+   "summary": "FR 填报 JS 交互配方集：填报 JS 接口索引、插入删除行族（限制行数/动态行/自动序号/固定末行）、控件控制族（只能填一次/长度/全选/焦点）、提交控制族（防重复/时间段/逻辑删除/后台提交）、联动自动匹配、页面交互（复制粘贴/刷新父页面/关闭窗口）；填报性能四类问题（加载慢/控件卡顿/校验慢/按钮过多）与报错代码速查表。融合 ares_wiki 官方帮助文档 60+ 页。",
+   "keywords": [
+    "填报JS接口索引",
+    "getWidgetByCell",
+    "插入删除行JS",
+    "限制插入行数",
+    "动态插入行",
+    "自动生成序号",
+    "控件只能填写一次",
+    "限制文本长度",
+    "复选框全选",
+    "获取扩展控件所有值",
+    "根据控件值自动匹配",
+    "提交防重复点击",
+    "控制提交时间段",
+    "逻辑删除",
+    "不预览后台提交",
+    "填报常见性能问题",
+    "填报报错代码速查",
+    "插入删除行后公式失效",
+    "按钮过多加载慢"
+   ],
+   "tags": [
+    "FR11",
+    "填报",
+    "JS",
+    "官方文档沉淀"
+   ],
+   "lines": 173,
+   "sections": [
+    {
+     "title": "# 填报JS交互与性能排障",
+     "line": 15
+    },
+    {
+     "title": "## 1. 填报 JS 接口索引",
+     "line": 21
+    },
+    {
+     "title": "## 2. 插入删除行配方",
+     "line": 42
+    },
+    {
+     "title": "## 3. 填报控件 JS 配方",
+     "line": 61
+    },
+    {
+     "title": "## 4. 提交控制配方",
+     "line": 78
+    },
+    {
+     "title": "## 5. 填报联动与自动匹配",
+     "line": 95
+    },
+    {
+     "title": "## 6. 页面交互配方",
+     "line": 105
+    },
+    {
+     "title": "## 7. 填报性能问题（四大类）",
+     "line": 120
+    },
+    {
+     "title": "### 7.1 页面加载慢",
+     "line": 122
+    },
+    {
+     "title": "### 7.2 控件操作卡顿",
+     "line": 132
+    },
+    {
+     "title": "### 7.3 数据校验慢",
+     "line": 140
+    },
+    {
+     "title": "### 7.4 按钮控件过多导致加载慢",
+     "line": 145
+    },
+    {
+     "title": "## 8. 填报报错代码速查",
+     "line": 151
+    },
+    {
+     "title": "## 来源",
+     "line": 165
+    }
+   ]
+  },
+  {
+   "id": "zsk/frwd/填报入门与提交配置",
+   "path": "ckzl/zsk/frwd/填报入门与提交配置.md",
+   "title": "填报入门与提交配置（官方帮助文档融合）",
+   "summary": "FR 填报核心链路配方：填报制作流程与设计规范、报表填报属性（内置 SQL/自定义提交）、四种提交类型逻辑（智能/删除/插入/更新）、提交条件与未修改不更新、智能添加单元格组、主从表与多 sheet 填报、填报暂存、提交回调与按钮属性。融合 ares_wiki 官方帮助文档 20+ 页。",
+   "keywords": [
+    "填报模板制作流程",
+    "报表填报属性",
+    "内置SQL提交步骤",
+    "智能提交删除插入更新逻辑",
+    "提交条件",
+    "填报未修改不更新",
+    "智能添加单元格组",
+    "自定义提交类ImportSubmitAction",
+    "主从表填报",
+    "简单多sheet填报",
+    "填报暂存自动暂存",
+    "决策报表填报回调fr_submitinfo",
+    "提交按钮属性"
+   ],
+   "tags": [
+    "FR11",
+    "填报",
+    "官方文档沉淀"
+   ],
+   "lines": 153,
+   "sections": [
+    {
+     "title": "# 填报入门与提交配置",
+     "line": 15
+    },
+    {
+     "title": "## 1. 填报制作流程",
+     "line": 21
+    },
+    {
+     "title": "## 2. 报表填报属性",
+     "line": 30
+    },
+    {
+     "title": "### 2.1 提交",
+     "line": 34
+    },
+    {
+     "title": "### 2.2 数据校验",
+     "line": 41
+    },
+    {
+     "title": "### 2.3 填报快捷键设置",
+     "line": 46
+    },
+    {
+     "title": "## 3. 内置 SQL 提交（核心配置）",
+     "line": 50
+    },
+    {
+     "title": "## 4. 提交类型逻辑",
+     "line": 62
+    },
+    {
+     "title": "## 5. 主从表填报",
+     "line": 77
+    },
+    {
+     "title": "## 6. 多 sheet 填报",
+     "line": 83
+    },
+    {
+     "title": "## 7. 填报暂存",
+     "line": 90
+    },
+    {
+     "title": "## 8. 自定义提交（Java 类）",
+     "line": 98
+    },
+    {
+     "title": "## 9. 提交回调与按钮",
+     "line": 119
+    },
+    {
+     "title": "## 10. 坑点清单",
+     "line": 135
+    },
+    {
+     "title": "## 来源",
+     "line": 147
+    }
+   ]
+  },
+  {
+   "id": "zsk/frwd/填报校验与Excel导入",
+   "path": "ckzl/zsk/frwd/填报校验与Excel导入.md",
+   "title": "填报校验与Excel导入（官方帮助文档融合）",
+   "summary": "FR 填报校验三层体系（内置公式/控件规则/自定义类）+ 数据库对比与重复校验配方 + Excel 导入三方案（普通/标记/逻辑导入插件）与导入报错速查（413/精度/错位/标题识别）。融合 ares_wiki 官方帮助文档 25+ 页。",
+   "keywords": [
+    "内置校验公式",
+    "控件校验规则长度正则",
+    "自定义校验类VerifyClass",
+    "与数据库数据对比校验",
+    "校验填报页面数据重复",
+    "联立多字段校验",
+    "只校验修改行",
+    "及时校验",
+    "普通Excel导入",
+    "Excel标记导入",
+    "Excel逻辑导入插件",
+    "导入报错413",
+    "智能识别标题区域",
+    "导入数据错位精度丢失",
+    "上传文件至数据库"
+   ],
+   "tags": [
+    "FR11",
+    "填报",
+    "校验",
+    "Excel导入",
+    "官方文档沉淀"
+   ],
+   "lines": 152,
+   "sections": [
+    {
+     "title": "# 填报校验与Excel导入",
+     "line": 15
+    },
+    {
+     "title": "## 1. 校验三层体系",
+     "line": 21
+    },
+    {
+     "title": "### 1.1 内置校验（公式）",
+     "line": 31
+    },
+    {
+     "title": "### 1.2 控件校验",
+     "line": 37
+    },
+    {
+     "title": "### 1.3 自定义校验（Java）",
+     "line": 44
+    },
+    {
+     "title": "## 2. 校验配方",
+     "line": 57
+    },
+    {
+     "title": "## 3. Excel 导入",
+     "line": 72
+    },
+    {
+     "title": "### 3.1 三种导入方案",
+     "line": 74
+    },
+    {
+     "title": "### 3.2 普通导入要点",
+     "line": 82
+    },
+    {
+     "title": "### 3.3 导入报错速查",
+     "line": 89
+    },
+    {
+     "title": "## 4. 填报文件上传",
+     "line": 104
+    },
+    {
+     "title": "## 5. 校验场景方案（官方场景方案摘要）",
+     "line": 114
+    },
+    {
+     "title": "## 7. 与本文档集其他篇的关系",
+     "line": 129
+    },
+    {
+     "title": "## 8. 校验与导入联调检查单",
+     "line": 135
+    },
+    {
+     "title": "## 来源",
+     "line": 144
+    }
+   ]
+  },
+  {
+   "id": "zsk/frwd/导出配方手册",
+   "path": "ckzl/zsk/frwd/导出配方手册.md",
+   "title": "导出配方手册（官方帮助文档融合）",
+   "summary": "FR 导出全场景配方：URL 导出 format/extype 对照表与 sessionID 参数导出、Excel 三种导出方式与导出属性（隐藏行列/水印/保护/公式保留）、Word/PDF/图片/CSV 导出要点、导出重命名五种方法、大数据集导出（directExportToExcel/行式引擎/插件）、批量导出、导出效果与预览不一致排查清单。融合 ares_wiki 官方帮助文档 45+ 页。",
+   "keywords": [
+    "URL导出format对照表",
+    "extype=simple/sheet/page",
+    "分页导出原样导出分sheet",
+    "op=export&sessionID",
+    "sheets参数指定sheet",
+    "Excel导出隐藏行列水印",
+    "PDF导出密码公式",
+    "Word页眉页脚水印行高",
+    "导出重命名filename",
+    "大数据集directExportToExcel",
+    "行式引擎流式导出",
+    "批量导出多模板",
+    "导出中心插件",
+    "导出与预览不一致排查",
+    "JS导出单一格式"
+   ],
+   "tags": [
+    "FR11",
+    "导出",
+    "官方文档沉淀"
+   ],
+   "lines": 241,
+   "sections": [
+    {
+     "title": "# 导出配方手册",
+     "line": 15
+    },
+    {
+     "title": "## 1. 导出方式总览",
+     "line": 21
+    },
+    {
+     "title": "## 2. URL 直接导出（核心配方）",
+     "line": 35
+    },
+    {
+     "title": "### 2.1 format 对照表（必背）",
+     "line": 39
+    },
+    {
+     "title": "### 2.2 关键规则",
+     "line": 56
+    },
+    {
+     "title": "### 2.3 POST 方式导出（参数多/值长）",
+     "line": 70
+    },
+    {
+     "title": "## 3. Excel 导出",
+     "line": 80
+    },
+    {
+     "title": "### 3.1 三种导出方式语义",
+     "line": 82
+    },
+    {
+     "title": "### 3.2 导出属性（模板 > 模板导出属性）",
+     "line": 90
+    },
+    {
+     "title": "### 3.3 导出 Excel 保留公式",
+     "line": 98
+    },
+    {
+     "title": "### 3.4 常见不一致问题（预览 OK 导出不对）",
+     "line": 102
+    },
+    {
+     "title": "## 4. 大数据集导出",
+     "line": 120
+    },
+    {
+     "title": "### 4.1 方案对比",
+     "line": 122
+    },
+    {
+     "title": "### 4.2 JS 大数据集导出（固定参数示例）",
+     "line": 132
+    },
+    {
+     "title": "## 5. 导出重命名（文件名定制）",
+     "line": 153
+    },
+    {
+     "title": "## 6. 批量导出",
+     "line": 173
+    },
+    {
+     "title": "### 6.1 批量导出普通报表（主表勾选导出多个子表）",
+     "line": 175
+    },
+    {
+     "title": "### 6.2 根据参数批量导出多个文件",
+     "line": 184
+    },
+    {
+     "title": "### 6.3 报表多类型导出插件",
+     "line": 188
+    },
+    {
+     "title": "## 7. 导出增强插件速览",
+     "line": 192
+    },
+    {
+     "title": "## 8. 影响导出打印效果的三类因素",
+     "line": 206
+    },
+    {
+     "title": "## 9. 坑点清单",
+     "line": 212
+    },
+    {
+     "title": "## 来源",
+     "line": 223
+    }
+   ]
+  },
+  {
+   "id": "zsk/frwd/层次坐标与序号排名",
+   "path": "ckzl/zsk/frwd/层次坐标与序号排名.md",
+   "title": "层次坐标与序号排名（官方帮助文档融合）",
+   "summary": "FR 层次坐标体系配方：绝对/相对坐标语法与纵横向扩展公式表、Cellx[!0] 全量/条件取值、&位置/$值符号、累计/排名/占比/同环比/条件计数应用（11.0.4+ ACCSUM/PROPORTION/MOM/COUNTIFS 简化函数）、序号族（seq/row/组内/多级/每页重开）、双向扩展、FAQ。融合 ares_wiki 官方帮助文档 29 页。",
+   "keywords": [
+    "层次坐标语法",
+    "Cellx[Celly:-z]",
+    "Cellx[;Celly:z]",
+    "Cellx[!0]条件过滤",
+    "&Cellx位置",
+    "$Cellx值",
+    "逐层累计跨层累计",
+    "ACCSUM",
+    "占比PROPORTION",
+    "同比MOM环比",
+    "不并列连续排名",
+    "组内序号",
+    "多级序号",
+    "每页序号重新开始",
+    "循环引用",
+    "双向扩展层次坐标",
+    "层次坐标FAQ"
+   ],
+   "tags": [
+    "FR11",
+    "层次坐标",
+    "公式",
+    "官方文档沉淀"
+   ],
+   "lines": 162,
+   "sections": [
+    {
+     "title": "# 层次坐标与序号排名",
+     "line": 15
+    },
+    {
+     "title": "## 1. 语法体系",
+     "line": 23
+    },
+    {
+     "title": "### 1.1 两大类坐标",
+     "line": 25
+    },
+    {
+     "title": "### 1.2 四个常用符号（公式表）",
+     "line": 37
+    },
+    {
+     "title": "### 1.3 坐标 FAQ（高频疑问）",
+     "line": 48
+    },
+    {
+     "title": "## 2. 累计",
+     "line": 58
+    },
+    {
+     "title": "### 2.1 逐层累计（经典）",
+     "line": 60
+    },
+    {
+     "title": "### 2.2 跨层累计 / 交叉表累计",
+     "line": 69
+    },
+    {
+     "title": "## 3. 排名",
+     "line": 73
+    },
+    {
+     "title": "## 4. 占比与同环比",
+     "line": 85
+    },
+    {
+     "title": "## 5. 序号族",
+     "line": 95
+    },
+    {
+     "title": "## 6. 其他应用配方",
+     "line": 108
+    },
+    {
+     "title": "## 7. 常用公式速查表（组合套路）",
+     "line": 118
+    },
+    {
+     "title": "## 8. 坑点清单",
+     "line": 138
+    },
+    {
+     "title": "## 来源",
+     "line": 150
+    }
+   ]
+  },
+  {
+   "id": "zsk/frwd/平台管理与运维核心",
+   "path": "ckzl/zsk/frwd/平台管理与运维核心.md",
+   "title": "平台管理与运维核心（官方帮助文档融合）",
+   "summary": "FR 平台管理与运维核心：FineDB 数据库（简介/表结构/fine_conf_entity 可视化与填报修改/配置信息存储表）、外接数据库六库配置与常见问题、服务器配置（基本/数据源/图表预定义样式/phantomjs）、LogDB 日志库（表结构/定时抽取/日志同步插件）、WebSocket 端口方案（单机/集群/容器/HTTPS）。融合 ares_wiki 官方帮助文档「管理平台应用」34 页。",
+   "keywords": [
+    "FineDB数据库简介表结构",
+    "外接数据库配置MySQL Oracle PG SQLServer DB2 Mariadb",
+    "fine_conf_entity可视化配置填报修改",
+    "配置信息存储表",
+    "服务器基本配置数据源配置",
+    "图表预定义样式配置",
+    "LogDB报表日志表结构定时抽取",
+    "平台日志同步插件",
+    "WebSocket端口单机集群容器HTTPS",
+    "phantomjs配置",
+    "修改外接数据库账号密码",
+    "管理平台应用"
+   ],
+   "tags": [
+    "FR11",
+    "平台",
+    "运维",
+    "官方文档沉淀"
+   ],
+   "lines": 153,
+   "sections": [
+    {
+     "title": "# 平台管理与运维核心",
+     "line": 15
+    },
+    {
+     "title": "## 1. FineDB 数据库",
+     "line": 23
+    },
+    {
+     "title": "## 2. 外接数据库",
+     "line": 36
+    },
+    {
+     "title": "## 3. 服务器配置",
+     "line": 52
+    },
+    {
+     "title": "## 4. LogDB 日志库",
+     "line": 61
+    },
+    {
+     "title": "## 5. WebSocket",
+     "line": 74
+    },
+    {
+     "title": "## 5.1 服务器配置细节补充",
+     "line": 86
+    },
+    {
+     "title": "## 6. 外接数据库迁移要点（常见问题速查）",
+     "line": 95
+    },
+    {
+     "title": "## 7. 与开发的关联点",
+     "line": 108
+    },
+    {
+     "title": "## 8. 平台配置速查索引（开发常遇）",
+     "line": 117
+    },
+    {
+     "title": "## 9. 边界说明",
+     "line": 129
+    },
+    {
+     "title": "## 10. 生产环境外接库检查清单（开发自测用）",
+     "line": 133
+    },
+    {
+     "title": "## 来源",
+     "line": 147
+    }
+   ]
+  },
+  {
+   "id": "zsk/frwd/性能优化配方手册",
+   "path": "ckzl/zsk/frwd/性能优化配方手册.md",
+   "title": "性能优化配方手册（官方帮助文档融合）",
+   "summary": "FR 性能优化全链路配方：取数优化（SQL 下推/动态参数注入/视图存储过程）、计算优化（空白格/隐藏行列/合并格/条件属性节制）、新计算引擎（适用范围/计算属性/冻结折叠树）、行式引擎层式报表与分页 SQL、缓存（结果缓存/查询缓存/ehcache 路径）、服务器（内存/线程/并发）、排查方法链与性能插件。融合 ares_wiki 官方帮助文档 56 页。",
+   "keywords": [
+    "优化报表取数SQL",
+    "优化报表计算时间",
+    "动态参数注入",
+    "新计算引擎适用范围",
+    "计算属性查询缓存多源优化",
+    "行式引擎层式报表限制",
+    "单数据集分页SQL",
+    "模板计算结果缓存__cache__",
+    "数据集并行取数",
+    "性能优化指导手册",
+    "模板性能分析插件",
+    "内存机制手动GC",
+    "Tomcat并发数",
+    "大数据量模板排查",
+    "折叠树性能优化",
+    "模板检测助手",
+    "导出打印检测",
+    "影响页面加载速度因素"
+   ],
+   "tags": [
+    "FR11",
+    "性能优化",
+    "官方文档沉淀"
+   ],
+   "lines": 167,
+   "sections": [
+    {
+     "title": "# 性能优化配方手册",
+     "line": 15
+    },
+    {
+     "title": "## 1. 报表执行过程与瓶颈定位",
+     "line": 21
+    },
+    {
+     "title": "## 2. 取数优化",
+     "line": 33
+    },
+    {
+     "title": "### 2.1 SQL 下推（优化报表取数）",
+     "line": 35
+    },
+    {
+     "title": "### 2.2 视图与存储过程",
+     "line": 48
+    },
+    {
+     "title": "### 2.3 动态参数注入（多数据集关联提速）",
+     "line": 52
+    },
+    {
+     "title": "### 2.4 数据集并行取数（插件）",
+     "line": 58
+    },
+    {
+     "title": "## 3. 计算优化（优化报表计算时间）",
+     "line": 62
+    },
+    {
+     "title": "## 4. 新计算引擎（11.0 性能主力）",
+     "line": 76
+    },
+    {
+     "title": "### 4.1 适用范围",
+     "line": 78
+    },
+    {
+     "title": "### 4.2 计算属性（新引擎专属）",
+     "line": 85
+    },
+    {
+     "title": "### 4.3 新引擎特性配方",
+     "line": 93
+    },
+    {
+     "title": "## 5. 行式引擎与层式报表",
+     "line": 99
+    },
+    {
+     "title": "## 6. 缓存",
+     "line": 107
+    },
+    {
+     "title": "## 7. 服务器层优化",
+     "line": 116
+    },
+    {
+     "title": "## 8. 排查工具与插件",
+     "line": 123
+    },
+    {
+     "title": "## 9. 高频性能问题速查",
+     "line": 135
+    },
+    {
+     "title": "## 10. 影响页面加载速度的因素（官方清单）",
+     "line": 154
+    },
+    {
+     "title": "## 来源",
+     "line": 158
+    }
+   ]
+  },
+  {
+   "id": "zsk/frwd/打印与分页配方",
+   "path": "ckzl/zsk/frwd/打印与分页配方.md",
+   "title": "打印与分页配方（官方帮助文档融合）",
+   "summary": "FR 打印全方式与分页配方：零客户端/本地软件打印（FinePrint）对比与配置、静默打印、批量打印（多模板多参数页码独立）、服务器端打印 JS 接口、打印偏移/水印/套打/鉴权、打印信息入库、打印故障排查、分页报表（重复标题行/强制分页/页码参数）。融合 ares_wiki 官方帮助文档 19+ 页。",
+   "keywords": [
+    "零客户端打印",
+    "本地软件FinePrint",
+    "静默打印JS",
+    "批量打印多模板多参数",
+    "页码独立",
+    "打印偏移",
+    "服务器端打印接口",
+    "FR.doURLPDFPrint",
+    "打印水印控制",
+    "套打",
+    "打印鉴权跨域",
+    "传参打印其他报表",
+    "打印信息入库",
+    "打印常见问题",
+    "分页重复标题行",
+    "强制分页"
+   ],
+   "tags": [
+    "FR11",
+    "打印",
+    "分页",
+    "官方文档沉淀"
+   ],
+   "lines": 155,
+   "sections": [
+    {
+     "title": "# 打印与分页配方",
+     "line": 15
+    },
+    {
+     "title": "## 1. 打印方式对比",
+     "line": 23
+    },
+    {
+     "title": "## 2. 打印设置",
+     "line": 37
+    },
+    {
+     "title": "## 3. 打印 JS 接口",
+     "line": 43
+    },
+    {
+     "title": "### 3.1 零客户端静默打印",
+     "line": 45
+    },
+    {
+     "title": "### 3.2 服务器端打印（本地 PC 无打印机时）",
+     "line": 54
+    },
+    {
+     "title": "### 3.3 PDF 打印（doURLPDFPrint）",
+     "line": 69
+    },
+    {
+     "title": "## 4. 批量打印",
+     "line": 75
+    },
+    {
+     "title": "### 4.1 本地批量打印（多模板/多参数）",
+     "line": 77
+    },
+    {
+     "title": "### 4.2 批量打印传多参数",
+     "line": 87
+    },
+    {
+     "title": "### 4.3 不同模板页码独立",
+     "line": 92
+    },
+    {
+     "title": "### 4.4 传参打印其他报表",
+     "line": 96
+    },
+    {
+     "title": "## 5. 打印增强配方",
+     "line": 100
+    },
+    {
+     "title": "## 6. 打印常见问题排查",
+     "line": 113
+    },
+    {
+     "title": "## 7. 分页配方（与打印衔接）",
+     "line": 126
+    },
+    {
+     "title": "## 来源",
+     "line": 146
+    }
+   ]
+  },
+  {
    "id": "zsk/frwd/报表平台BOM拆解",
    "path": "ckzl/zsk/frwd/报表平台BOM拆解.md",
    "title": "报表平台BOM拆解",
@@ -20994,6 +23559,651 @@
    ]
   },
   {
+   "id": "zsk/frwd/报表形态全景与扩展应用",
+   "path": "ckzl/zsk/frwd/报表形态全景与扩展应用.md",
+   "title": "报表形态全景与扩展应用（官方帮助文档融合）",
+   "summary": "FR 报表形态全景与扩展应用：报表类型（普通/聚合）、三种预览模式、数据列属性基础（父子格/显示方式/格式/过滤）、分组族（交叉/按段/归并/相邻连续/自定义公式）、多数据源、分栏五式、行式报表、树结构与折叠树、HTML 显示、数据预警、Word 报告、主子报表、单元格数据展示配方、错误代码汇总与排错。融合 ares_wiki 官方帮助文档「报表应用」区 90+ 页。",
+   "keywords": [
+    "报表类型简介普通聚合",
+    "预览模式分页填报数据分析",
+    "数据列属性父子格显示方式格式过滤",
+    "分组族交叉按段归并相邻连续自定义公式",
+    "聚合报表",
+    "多源分片复杂多源",
+    "行列分栏卡片结果集筛选分栏",
+    "行式报表",
+    "树结构组织树双向折叠树树数据集完整性",
+    "HTML显示图片GIF富文本滚动条",
+    "数据预警创建管理任务",
+    "Word报告插件",
+    "主子报表单表嵌入式",
+    "自由报表",
+    "错误代码汇总模板预览错位",
+    "套打电子签章"
+   ],
+   "tags": [
+    "FR11",
+    "报表应用",
+    "官方文档沉淀"
+   ],
+   "lines": 172,
+   "sections": [
+    {
+     "title": "# 报表形态全景与扩展应用",
+     "line": 15
+    },
+    {
+     "title": "## 1. 报表类型与预览模式",
+     "line": 21
+    },
+    {
+     "title": "### 1.1 类型",
+     "line": 23
+    },
+    {
+     "title": "### 1.2 三种预览模式",
+     "line": 30
+    },
+    {
+     "title": "## 2. 数据列属性（单元格绑定基础）",
+     "line": 40
+    },
+    {
+     "title": "## 3. 分组报表族",
+     "line": 51
+    },
+    {
+     "title": "## 4. 多数据源报表",
+     "line": 66
+    },
+    {
+     "title": "## 5. 分栏",
+     "line": 73
+    },
+    {
+     "title": "## 6. 行式报表与树结构",
+     "line": 83
+    },
+    {
+     "title": "## 7. HTML 显示与单元格增强",
+     "line": 96
+    },
+    {
+     "title": "## 8. 数据预警",
+     "line": 111
+    },
+    {
+     "title": "## 9. Word 报告（插件）",
+     "line": 117
+    },
+    {
+     "title": "## 10. 主子报表",
+     "line": 124
+    },
+    {
+     "title": "## 11. 报表应用杂项配方",
+     "line": 132
+    },
+    {
+     "title": "## 12. 报表常见问题与错误代码",
+     "line": 145
+    },
+    {
+     "title": "## 来源",
+     "line": 156
+    }
+   ]
+  },
+  {
+   "id": "zsk/frwd/排序配方手册",
+   "path": "ckzl/zsk/frwd/排序配方手册.md",
+   "title": "排序配方手册（官方帮助文档融合）",
+   "summary": "FR 排序三法（SQL/高级/扩展后）选型与配方：性能对比与场景覆盖表、扩展后排序 11.0.3 新语法（主要/次要排列序+表头区域）、点击表头动态排序、组内互不干扰、横向扩展列排序、拼音/汉字数字/自定义序列排序、排序箭头、FAQ 速查。融合 ares_wiki 官方帮助文档 31 页。",
+   "keywords": [
+    "三种排序对比",
+    "数据集中排序ORDERBY",
+    "高级排序排列顺序",
+    "扩展后排序表头区域",
+    "主要排列序次要排列序",
+    "点击表头动态排序",
+    "多列动态排序",
+    "汉字拼音排序",
+    "组内排序互不干扰",
+    "横向扩展列排序",
+    "排序箭头条件属性",
+    "TOBINARY数值排序",
+    "排序空值报错",
+    "Comparison method violates"
+   ],
+   "tags": [
+    "FR11",
+    "排序",
+    "官方文档沉淀"
+   ],
+   "lines": 156,
+   "sections": [
+    {
+     "title": "# 排序配方手册",
+     "line": 15
+    },
+    {
+     "title": "## 1. 三种排序方式选型",
+     "line": 21
+    },
+    {
+     "title": "## 2. 数据集中的排序",
+     "line": 31
+    },
+    {
+     "title": "## 3. 高级排序（扩展前排序）",
+     "line": 47
+    },
+    {
+     "title": "## 4. 扩展后排序",
+     "line": 60
+    },
+    {
+     "title": "### 4.1 设置项",
+     "line": 64
+    },
+    {
+     "title": "### 4.3 多列动态排序",
+     "line": 76
+    },
+    {
+     "title": "### 4.4 扩展后排序老语法（11.0.3 前/历史模板）",
+     "line": 81
+    },
+    {
+     "title": "## 5. 进阶排序配方",
+     "line": 85
+    },
+    {
+     "title": "## 6. 排序箭头与交互增强",
+     "line": 105
+    },
+    {
+     "title": "## 7. 排序 FAQ 速查",
+     "line": 111
+    },
+    {
+     "title": "## 8. 与本文档集其他篇的关系",
+     "line": 128
+    },
+    {
+     "title": "## 9. 排序选型决策卡",
+     "line": 135
+    },
+    {
+     "title": "## 来源",
+     "line": 145
+    }
+   ]
+  },
+  {
+   "id": "zsk/frwd/数据连接与连接池",
+   "path": "ckzl/zsk/frwd/数据连接与连接池.md",
+   "title": "数据连接与连接池（官方帮助文档融合）",
+   "summary": "FR 数据连接全链路配方：JDBC/JNDI 双路连接步骤、连接池 druid 参数全表（maxActive/fetchsize/校验语句）与池满排查、Kerberos 认证配置、SSH 隧道连云库、MySQL/Oracle/SQL Server/通用连接故障速查表。融合 ares_wiki 官方帮助文档 25+ 页。",
+   "keywords": [
+    "JDBC连接步骤",
+    "JNDI连接",
+    "Tomcat/WebLogic JNDI配置",
+    "连接池参数druid",
+    "maxActive",
+    "fetchsize",
+    "validationQuery",
+    "Kerberos认证",
+    "SSH隧道连RDS",
+    "OCI连接Oracle",
+    "MySQL乱码",
+    "Oracle监听SID",
+    "连接池满ORA-12519",
+    "数据连接支持范围",
+    "驱动放置目录"
+   ],
+   "tags": [
+    "FR11",
+    "数据连接",
+    "官方文档沉淀"
+   ],
+   "lines": 239,
+   "sections": [
+    {
+     "title": "# 数据连接与连接池",
+     "line": 15
+    },
+    {
+     "title": "## 1. 连接体系总览",
+     "line": 21
+    },
+    {
+     "title": "## 2. JDBC 连接步骤（通用）",
+     "line": 29
+    },
+    {
+     "title": "## 3. JNDI 连接",
+     "line": 58
+    },
+    {
+     "title": "### 3.1 原理",
+     "line": 60
+    },
+    {
+     "title": "### 3.2 Tomcat 配置示例",
+     "line": 64
+    },
+    {
+     "title": "## 4. 连接池（druid）参数全表",
+     "line": 90
+    },
+    {
+     "title": "### 4.1 常用参数（设计器「高级设置」/ 平台管理系统同款）",
+     "line": 92
+    },
+    {
+     "title": "### 4.2 不常用参数（无特殊场景不动）",
+     "line": 102
+    },
+    {
+     "title": "### 4.3 fetchsize（11.0.23+ 可配）",
+     "line": 116
+    },
+    {
+     "title": "### 4.4 maxActive 与数据库连接数",
+     "line": 123
+    },
+    {
+     "title": "## 5. 连接池满排查",
+     "line": 134
+    },
+    {
+     "title": "## 6. Kerberos 认证连接（Hive/HBase/HDFS 等）",
+     "line": 149
+    },
+    {
+     "title": "## 7. SSH 隧道连接云数据库（阿里云 RDS 等）",
+     "line": 156
+    },
+    {
+     "title": "## 8. 各数据库连接故障速查",
+     "line": 162
+    },
+    {
+     "title": "### 8.1 MySQL",
+     "line": 164
+    },
+    {
+     "title": "### 8.2 Oracle",
+     "line": 179
+    },
+    {
+     "title": "### 8.3 SQL Server",
+     "line": 191
+    },
+    {
+     "title": "### 8.4 通用",
+     "line": 200
+    },
+    {
+     "title": "## 9. 坑点清单",
+     "line": 211
+    },
+    {
+     "title": "## 来源",
+     "line": 221
+    }
+   ]
+  },
+  {
+   "id": "zsk/frwd/数据集类型与应用",
+   "path": "ckzl/zsk/frwd/数据集类型与应用.md",
+   "title": "数据集类型与应用（官方帮助文档融合）",
+   "summary": "FR 数据集类型全景与应用配方：模板/服务器数据集区别、数据库查询（表/视图/模糊/SQL复制/性能排查）、内置/树/关联/文件族/存储过程/插件数据集用法、数据集执行时机性能要点、动态切换数据源、高级数据库查询插件。融合 ares_wiki 官方帮助文档 20+ 页。",
+   "keywords": [
+    "模板数据集vs服务器数据集",
+    "数据库查询表查询",
+    "内置数据集",
+    "树数据集构建",
+    "关联数据集union",
+    "Excel/XML/文本/CSV文件数据集",
+    "存储过程数据集",
+    "多结果集",
+    "慢数据集",
+    "数据集何时执行",
+    "动态切换数据源模式名表名",
+    "JSON数据集插件",
+    "高级数据库查询插件",
+    "数据集分组",
+    "数据工厂数据集"
+   ],
+   "tags": [
+    "FR11",
+    "数据集",
+    "官方文档沉淀"
+   ],
+   "lines": 165,
+   "sections": [
+    {
+     "title": "# 数据集类型与应用",
+     "line": 15
+    },
+    {
+     "title": "## 1. 数据集体系",
+     "line": 21
+    },
+    {
+     "title": "## 2. 数据库查询（核心）",
+     "line": 30
+    },
+    {
+     "title": "### 2.1 三种查询方式",
+     "line": 32
+    },
+    {
+     "title": "### 2.2 复制 SQL 与性能排查",
+     "line": 38
+    },
+    {
+     "title": "## 3. 数据集何时执行（性能认知，重要）",
+     "line": 48
+    },
+    {
+     "title": "## 4. 内置数据集",
+     "line": 58
+    },
+    {
+     "title": "## 5. 树数据集",
+     "line": 65
+    },
+    {
+     "title": "### 5.1 两种适用表结构",
+     "line": 69
+    },
+    {
+     "title": "### 5.2 构建要求",
+     "line": 74
+    },
+    {
+     "title": "## 6. 关联数据集",
+     "line": 81
+    },
+    {
+     "title": "## 7. 文件族数据集",
+     "line": 89
+    },
+    {
+     "title": "## 8. 存储过程数据集",
+     "line": 105
+    },
+    {
+     "title": "## 9. 动态切换数据源 / 模式名 / 表名",
+     "line": 112
+    },
+    {
+     "title": "## 10. 插件数据集速览",
+     "line": 124
+    },
+    {
+     "title": "## 11. 坑点清单",
+     "line": 141
+    },
+    {
+     "title": "## 来源",
+     "line": 152
+    }
+   ]
+  },
+  {
+   "id": "zsk/frwd/普通报表JS示例集",
+   "path": "ckzl/zsk/frwd/普通报表JS示例集.md",
+   "title": "普通报表 JS 示例集（官方帮助文档融合）",
+   "summary": "普通报表（cpt 分页/数据分析）JS 示例集：addEffect 单元格特效族（行/列/格/十字变色+字体+提示）、单元格值与行高列宽接口、跑马灯滚屏、定时刷新与实时时间、工具栏 JS（位置/样式/按钮控制/隐藏）、冻结居中黑框/数据分析黑边框等前端修复。融合 ares_wiki 官方帮助文档 46 页。",
+   "keywords": [
+    "addEffect单元格特效族",
+    "highlightRow行变色",
+    "highlightCol列变色",
+    "highlightCell单元格变色",
+    "highlightCross行列变色",
+    "setCellFont行字体",
+    "showTooltip提示换行图片",
+    "单元格合并相同值",
+    "setRowHeight setColWidth",
+    "getRowCount",
+    "startMarquee跑马灯",
+    "定时刷新setInterval",
+    "实时时间",
+    "工具栏toolBarFloat",
+    "工具栏按钮setEnable",
+    "冻结居中黑框",
+    "centerReport",
+    "隐藏滚动条",
+    "分页预览取单元格值"
+   ],
+   "tags": [
+    "FR11",
+    "JS",
+    "普通报表",
+    "官方文档沉淀"
+   ],
+   "lines": 163,
+   "sections": [
+    {
+     "title": "# 普通报表 JS 示例集",
+     "line": 15
+    },
+    {
+     "title": "## 1. 单元格特效（addEffect 族）",
+     "line": 21
+    },
+    {
+     "title": "## 2. 提示与显示",
+     "line": 45
+    },
+    {
+     "title": "## 3. 单元格值与结构接口",
+     "line": 57
+    },
+    {
+     "title": "## 4. 跑马灯与滚屏",
+     "line": 78
+    },
+    {
+     "title": "## 5. 刷新与实时",
+     "line": 88
+    },
+    {
+     "title": "## 6. 工具栏 JS",
+     "line": 105
+    },
+    {
+     "title": "## 7. 预览修复配方",
+     "line": 123
+    },
+    {
+     "title": "## 8. 刷新方法总结（刷新报表页面的方法）",
+     "line": 133
+    },
+    {
+     "title": "## 9. 坑点",
+     "line": 145
+    },
+    {
+     "title": "## 来源",
+     "line": 155
+    }
+   ]
+  },
+  {
+   "id": "zsk/frwd/条件属性配方",
+   "path": "ckzl/zsk/frwd/条件属性配方.md",
+   "title": "条件属性配方（官方帮助文档融合）",
+   "summary": "FR 条件属性 12 种属性全解与高频场景配方：颜色/背景/字体/行高列宽 0 隐藏/新值/形态/分页/超链/边框/控件、多条件括号优先级、隔行/隔 N 行/隔分组变色、最大最小值与重复值高亮、隐藏行后序号连续与隔行变色修复、条件属性折叠树、查询为空不显示报表。融合 ares_wiki 官方帮助文档 21 页。",
+   "keywords": [
+    "条件属性12种",
+    "颜色背景字体",
+    "行高列宽0隐藏",
+    "新值形态区别",
+    "条件属性分页",
+    "隔行变色",
+    "每隔N行变色",
+    "隔分组变色",
+    "最大最小值高亮",
+    "列重复值高亮",
+    "相邻同值高亮",
+    "隐藏行后序号连续",
+    "隐藏行后隔行变色",
+    "条件属性实现折叠树",
+    "查询为空不显示报表",
+    "根据条件隐藏单元格",
+    "条件属性括号优先级"
+   ],
+   "tags": [
+    "FR11",
+    "条件属性",
+    "官方文档沉淀"
+   ],
+   "lines": 154,
+   "sections": [
+    {
+     "title": "# 条件属性配方",
+     "line": 15
+    },
+    {
+     "title": "## 1. 条件属性 12 种属性",
+     "line": 21
+    },
+    {
+     "title": "## 2. 高频场景配方",
+     "line": 45
+    },
+    {
+     "title": "### 2.1 隔行变色",
+     "line": 47
+    },
+    {
+     "title": "### 2.2 高亮显示",
+     "line": 54
+    },
+    {
+     "title": "### 2.3 隐藏行/列后修复效果",
+     "line": 65
+    },
+    {
+     "title": "### 2.4 条件属性实现折叠树",
+     "line": 80
+    },
+    {
+     "title": "### 2.5 查询为空不显示报表内容",
+     "line": 88
+    },
+    {
+     "title": "### 2.6 根据条件隐藏单元格/区域",
+     "line": 98
+    },
+    {
+     "title": "### 2.7 其他配方",
+     "line": 102
+    },
+    {
+     "title": "## 3. 条件属性与参数联动组合",
+     "line": 115
+    },
+    {
+     "title": "## 4. 条件属性性能注意",
+     "line": 125
+    },
+    {
+     "title": "## 5. 坑点清单",
+     "line": 132
+    },
+    {
+     "title": "## 来源",
+     "line": 145
+    }
+   ]
+  },
+  {
+   "id": "zsk/frwd/移动端模板制作与适配",
+   "path": "ckzl/zsk/frwd/移动端模板制作与适配.md",
+   "title": "移动端模板制作与适配（官方帮助文档融合）",
+   "summary": "FR 移动端（App/H5）模板制作配方：制作指南与手机端模板设置、决策报表手机重布局（内边距/间隔/冻结/组件顺序）、移动端自适应、填报（拍照/NFC/扫码/批量删除/插删行）、移动端 JS 接口（定位/设备/弹窗/折叠/导航/导出/登出）、超链窗口逻辑、背景颜色规范、插件支持清单。融合 ares_wiki 官方帮助文档 60 页。",
+   "keywords": [
+    "设置手机端模板",
+    "决策报表手机重布局",
+    "移动端自适应",
+    "Pad自适应",
+    "移动端填报拍照上传",
+    "扫码NFC连续扫码",
+    "FR.location地理位置",
+    "FR.Mobile.getDeviceInfo",
+    "FR.mobilePopup移动端弹窗",
+    "组件导航jumpToMark",
+    "折叠展开toggleCollapsed",
+    "移动端导出",
+    "移动端超链窗口逻辑",
+    "背景颜色规范",
+    "移动端插件支持列表",
+    "HTML5书签悬浮工具栏"
+   ],
+   "tags": [
+    "FR11",
+    "移动端",
+    "官方文档沉淀"
+   ],
+   "lines": 160,
+   "sections": [
+    {
+     "title": "# 移动端模板制作与适配",
+     "line": 15
+    },
+    {
+     "title": "## 1. 制作指南",
+     "line": 21
+    },
+    {
+     "title": "## 2. 决策报表手机重布局",
+     "line": 31
+    },
+    {
+     "title": "## 3. 移动端自适应",
+     "line": 39
+    },
+    {
+     "title": "## 4. 移动端填报",
+     "line": 48
+    },
+    {
+     "title": "## 5. 移动端 JS 接口",
+     "line": 61
+    },
+    {
+     "title": "## 6. 移动端交互配方",
+     "line": 101
+    },
+    {
+     "title": "## 7. 移动端插件速览",
+     "line": 116
+    },
+    {
+     "title": "## 8. 背景颜色规范（移动端一致性）",
+     "line": 130
+    },
+    {
+     "title": "## 9. 未提交数据提示与页面再现",
+     "line": 137
+    },
+    {
+     "title": "## 10. 坑点清单",
+     "line": 143
+    },
+    {
+     "title": "## 来源",
+     "line": 155
+    }
+   ]
+  },
+  {
    "id": "zsk/frwd/资源索引",
    "path": "ckzl/zsk/frwd/资源索引.md",
    "title": "ckzl/zsk/frwd",
@@ -21047,6 +24257,114 @@
     {
      "title": "## 文档查询流程",
      "line": 87
+    }
+   ]
+  },
+  {
+   "id": "zsk/frwd/超级链接配方",
+   "path": "ckzl/zsk/frwd/超级链接配方.md",
+   "title": "超级链接配方（官方帮助文档融合）",
+   "summary": "FR 超级链接全类型配方：六类超链（网络报表/动态参数/JS/网页链接/邮件/图表联动）配置与传参机制（GET/POST、继承参数、参数名 20 位上限）、平台内新标签页、对话框打开并传参、钻取显示在当前页、返回原报表、超链样式与 FAQ 速查。融合 ares_wiki 官方帮助文档 35+ 页。",
+   "keywords": [
+    "超链类型",
+    "网络报表",
+    "动态参数",
+    "JavaScript脚本",
+    "网页链接",
+    "邮件超链",
+    "超链传参GETPOST",
+    "继承报表参数",
+    "参数名20位",
+    "平台新标签页FS.tabPane",
+    "对话框超链FR.doHyperlinkByPost",
+    "悬浮窗图表超链",
+    "钻取当前页",
+    "返回原报表history.go",
+    "超链变色",
+    "超链常见问题"
+   ],
+   "tags": [
+    "FR11",
+    "超级链接",
+    "官方文档沉淀"
+   ],
+   "lines": 175,
+   "sections": [
+    {
+     "title": "# 超级链接配方",
+     "line": 15
+    },
+    {
+     "title": "## 1. 超链类型与选型",
+     "line": 21
+    },
+    {
+     "title": "## 2. 超链传参机制",
+     "line": 34
+    },
+    {
+     "title": "### 2.1 参数名与目标模板参数名一致（核心规则）",
+     "line": 36
+    },
+    {
+     "title": "### 2.2 GET vs POST",
+     "line": 40
+    },
+    {
+     "title": "### 2.3 展示参数界面",
+     "line": 47
+    },
+    {
+     "title": "### 2.4 继承报表参数",
+     "line": 51
+    },
+    {
+     "title": "### 2.5 模板参数按钮（网络报表）",
+     "line": 55
+    },
+    {
+     "title": "## 3. 各类型配方",
+     "line": 59
+    },
+    {
+     "title": "### 3.1 网络报表（钻取子表）",
+     "line": 61
+    },
+    {
+     "title": "### 3.2 动态参数（钻取显示在当前页）",
+     "line": 68
+    },
+    {
+     "title": "### 3.3 JavaScript 脚本",
+     "line": 72
+    },
+    {
+     "title": "### 3.4 对话框打开报表并传参",
+     "line": 97
+    },
+    {
+     "title": "### 3.5 网页链接",
+     "line": 113
+    },
+    {
+     "title": "### 3.6 邮件",
+     "line": 118
+    },
+    {
+     "title": "## 4. 平台内打开超链",
+     "line": 123
+    },
+    {
+     "title": "## 5. 交互增强配方",
+     "line": 136
+    },
+    {
+     "title": "## 6. 超链 FAQ 速查",
+     "line": 153
+    },
+    {
+     "title": "## 来源",
+     "line": 166
     }
    ]
   },
@@ -22794,6 +26112,197 @@
    ]
   },
   {
+   "id": "zsk/tbcw/40x访问异常",
+   "path": "ckzl/zsk/tbcw/40x访问异常.md",
+   "title": "40x/50x 访问异常类故障模式排错（246 案例融合）",
+   "summary": "404/400/500/502 全谱系：反代路径前缀不一致致登录循环+静态资源 404（多层 nginx/X-Forwarded-Prefix/sub_filter）/ 请求头太大 400（长参数+Tomcat server.xml）/ 数据库侧 400（max_allowed_packet）/ 502（达梦库名模式名不一致）/ 升级后预览链接全挂（11.5.9 模板认证收紧+CAS invalid service）。246 工单案例融合",
+   "keywords": [
+    "404",
+    "400",
+    "500",
+    "502",
+    "ajax error",
+    "无法访问",
+    "invalid service",
+    "请求头太大",
+    "max_allowed_packet",
+    "无效的模式名",
+    "X-Forwarded-Prefix",
+    "sub_filter",
+    "12400005",
+    "NoClassDefFoundError",
+    "预览链接打不开"
+   ],
+   "tags": [
+    "404",
+    "400",
+    "500",
+    "502",
+    "nginx",
+    "反向代理",
+    "CAS",
+    "案例排错"
+   ],
+   "lines": 141,
+   "sections": [
+    {
+     "title": "# 40x / 50x 访问异常类故障模式排错",
+     "line": 12
+    },
+    {
+     "title": "## 〇、按报错码分流",
+     "line": 18
+    },
+    {
+     "title": "## 一、404：反代/挂载路径类（最大子模式）",
+     "line": 29
+    },
+    {
+     "title": "### 模式 A：多层 Nginx 路径前缀不一致 → 登录循环 + 静态资源 404（REPORT-168707）",
+     "line": 31
+    },
+    {
+     "title": "### 模式 B：`/fr` 转发到 `/webroot` 致登录重定向 404（REPORT-171948）",
+     "line": 37
+    },
+    {
+     "title": "### 模式 C：CAS service 回调被拒 invalid service / 400（SLA-376024）",
+     "line": 42
+    },
+    {
+     "title": "### 模式 D：其他 404 场景速查",
+     "line": 47
+    },
+    {
+     "title": "## 二、400：请求/参数/数据库侧",
+     "line": 58
+    },
+    {
+     "title": "### 模式 A：URL 长参数 → Tomcat「请求头太大」400（REPORT-168720）",
+     "line": 60
+    },
+    {
+     "title": "### 模式 B：MySQL `max_allowed_packet` 过小 → 接口 400（REPORT-170448）",
+     "line": 65
+    },
+    {
+     "title": "### 模式 C：URL 参数 16 进制转换后访问报错（SLA-368722）",
+     "line": 69
+    },
+    {
+     "title": "### 模式 D：企业微信集群集成偶发 400（REPORT-168246）",
+     "line": 72
+    },
+    {
+     "title": "## 三、500 / 502：后端异常",
+     "line": 77
+    },
+    {
+     "title": "### 模式 A：达梦外接库库名与模式名不一致 → 502（REPORT-168788）",
+     "line": 79
+    },
+    {
+     "title": "### 模式 B：海外用户访问嵌入报表 500——SSO 用户未同步（REPORT-168393）",
+     "line": 84
+    },
+    {
+     "title": "### 模式 C：MinIO 密码解密失败 → 工程无法访问（REPORT-169076）",
+     "line": 87
+    },
+    {
+     "title": "### 模式 D：TongWeb 驱动管理 400「HTTP PUT/DELETE 请求不可用」（REPORT-174859）",
+     "line": 91
+    },
+    {
+     "title": "## 四、环境类「打不开」（页面级不可用）",
+     "line": 97
+    },
+    {
+     "title": "### 磁盘满导致报表全打不开（SLA-379663）",
+     "line": 99
+    },
+    {
+     "title": "### FVS 挂载报 12400005「模板未操作时长过长」（REPORT-174529）",
+     "line": 102
+    },
+    {
+     "title": "### 外网 Chrome/Edge 无法访问（REPORT-170084）",
+     "line": 105
+    },
+    {
+     "title": "### 企业微信单点失败（REPORT-169359）",
+     "line": 108
+    },
+    {
+     "title": "### 注册/集群类",
+     "line": 111
+    },
+    {
+     "title": "## 典型案例索引",
+     "line": 117
+    },
+    {
+     "title": "## 邻接",
+     "line": 138
+    }
+   ]
+  },
+  {
+   "id": "zsk/tbcw/BI与FDL交集",
+   "path": "ckzl/zsk/tbcw/BI与FDL交集.md",
+   "title": "BI/FDL 与 FR 交集类故障模式排错（25 案例融合）",
+   "summary": "BI/FDL 与 FR 交集排错：抽数缓存三坑（关闭仍不变/设置不生效需首访命中/Cron 只更新已有）/ BI 更新调度（内存回滚、bi-engine-master 注册）/ FDL 交集（读 BI 公共数据、Oracle WHERE 索引）/ 多语言撞名。纯 BI/FDL 深水区案例不展开。25 工单案例融合",
+   "keywords": [
+    "抽数缓存不生效",
+    "Cron 只更新已有缓存",
+    "cube 更新回滚",
+    "bi-engine-master not connect",
+    "_updating 容器名冲突",
+    "FDL 读 BI 公共数据",
+    "StarRocks",
+    "科学计数法",
+    "多语言 key 撞名",
+    "浏览器语言跟随",
+    "降配评估",
+    "更新排队"
+   ],
+   "tags": [
+    "FineBI",
+    "FDL",
+    "抽数缓存",
+    "数据更新",
+    "集成",
+    "案例排错"
+   ],
+   "lines": 81,
+   "sections": [
+    {
+     "title": "# BI / FDL 与 FR 交集类故障模式排错",
+     "line": 12
+    },
+    {
+     "title": "## 一、抽数缓存三坑（FR+BI 集成高发）",
+     "line": 18
+    },
+    {
+     "title": "## 二、BI 更新调度（集成环境）",
+     "line": 30
+    },
+    {
+     "title": "## 三、FDL 与 FR/BI 数据交集",
+     "line": 49
+    },
+    {
+     "title": "## 典型案例索引",
+     "line": 65
+    },
+    {
+     "title": "## 邻接",
+     "line": 78
+    }
+   ]
+  },
+  {
    "id": "zsk/tbcw/CPT全部打开提示无法查看该页面排查",
    "path": "ckzl/zsk/tbcw/CPT全部打开提示无法查看该页面排查.md",
    "title": "所有CPT打开提示「非常抱歉您无法查看该页面」排查",
@@ -22831,6 +26340,153 @@
     {
      "title": "## 与邻接卡的区别",
      "line": 25
+    }
+   ]
+  },
+  {
+   "id": "zsk/tbcw/CPU卡死宕机性能慢",
+   "path": "ckzl/zsk/tbcw/CPU卡死宕机性能慢.md",
+   "title": "CPU 卡死/宕机/性能慢类故障模式排错（198 案例融合）",
+   "summary": "FR/BI 卡死与宕机全谱系：JVM 原生崩溃（损坏字体/j2v8 SIGSEGV）/ 进程无声消失（SSH 启动/OOM-killer）/ 线程池打满（数据库锁等待、健康检查阻塞 FineDB、SFTP GSSAPI、Redis 后 session 转发）/ 长时间 Full GC（关 Swap）/ 环境 IO 阻塞（磁盘、日志死锁、Swift 备份）/ 业务放大（接口高频调用、模板堵塞）。198 工单案例融合",
+   "keywords": [
+    "hs_err_pid",
+    "SIGSEGV",
+    "EXCEPTION_IN_PAGE_ERROR",
+    "0xc0000006",
+    "线程池打满",
+    "Lock wait timeout",
+    "Log4j2 死锁",
+    "Full GC 停顿",
+    "进程消失",
+    "502",
+    "unhealthy",
+    "SSH 启动进程消失",
+    "headless",
+    "MALLOC_ARENA_MAX",
+    "Swap",
+    "GSSAPI",
+    "j2v8",
+    "阻塞"
+   ],
+   "tags": [
+    "宕机",
+    "CPU",
+    "卡顿",
+    "线程池",
+    "Full GC",
+    "hs_err",
+    "SIGSEGV",
+    "案例排错"
+   ],
+   "lines": 173,
+   "sections": [
+    {
+     "title": "# CPU 卡死 / 宕机 / 性能慢类故障模式排错",
+     "line": 12
+    },
+    {
+     "title": "## 〇、第一步分流：进程还在不在",
+     "line": 18
+    },
+    {
+     "title": "## 一、JVM 原生崩溃（hs_err_pid*.log）",
+     "line": 29
+    },
+    {
+     "title": "### 症状",
+     "line": 31
+    },
+    {
+     "title": "### 模式 A：导出 PDF 触发损坏系统字体 → JVM 崩溃（SLA-363122）",
+     "line": 35
+    },
+    {
+     "title": "### 模式 B：FVS 预计算触发 j2v8 SIGSEGV（REPORT-173861）",
+     "line": 41
+    },
+    {
+     "title": "### 排查通用链",
+     "line": 47
+    },
+    {
+     "title": "## 二、进程无声消失（无 hs_err、无 Java 栈）",
+     "line": 54
+    },
+    {
+     "title": "### 模式 A：SSH 会话启动 Tomcat，会话退出进程消失（REPORT-168474/167397）",
+     "line": 56
+    },
+    {
+     "title": "### 模式 B：OS 层 OOM-killer（见 OOM内存溢出.md §二）",
+     "line": 60
+    },
+    {
+     "title": "### 模式 C：升级后 crash-loop（反复重启 exited）",
+     "line": 62
+    },
+    {
+     "title": "## 三、线程池打满 / 阻塞（进程在但无响应）",
+     "line": 70
+    },
+    {
+     "title": "### 高频根因（按案例频次）",
+     "line": 72
+    },
+    {
+     "title": "### 排查通用链",
+     "line": 79
+    },
+    {
+     "title": "## 四、长时间 Full GC（卡几十秒自动恢复）",
+     "line": 86
+    },
+    {
+     "title": "### 症状（REPORT-171114 等）",
+     "line": 88
+    },
+    {
+     "title": "### 处置",
+     "line": 91
+    },
+    {
+     "title": "## 五、环境 IO / 链路阻塞（易误判为应用问题）",
+     "line": 99
+    },
+    {
+     "title": "### 模式 A：磁盘/文件系统阻塞，突发无法访问后自愈（REPORT-169113）",
+     "line": 101
+    },
+    {
+     "title": "### 模式 B：Log4j2 日志死锁（REPORT-167386）",
+     "line": 106
+    },
+    {
+     "title": "### 模式 C：Swift 备份写日志阻塞（REPORT-171314）",
+     "line": 110
+    },
+    {
+     "title": "### 模式 D：自动备份阻塞 IO 触发集群异常提醒（REPORT-170462）",
+     "line": 114
+    },
+    {
+     "title": "### 模式 E：S3 文件服务器链路阻塞（REPORT-167734）",
+     "line": 117
+    },
+    {
+     "title": "## 六、业务/模板放大类",
+     "line": 122
+    },
+    {
+     "title": "## 七、浏览器端崩溃（前端，非服务端）",
+     "line": 136
+    },
+    {
+     "title": "## 典型案例索引",
+     "line": 145
+    },
+    {
+     "title": "## 邻接",
+     "line": 170
     }
    ]
   },
@@ -22893,6 +26549,204 @@
    ]
   },
   {
+   "id": "zsk/tbcw/FineDB数据库锁",
+   "path": "ckzl/zsk/tbcw/FineDB数据库锁.md",
+   "title": "FineDB/配置库/锁类故障模式排错（17 案例融合）",
+   "summary": "FineDB 与配置库排错：软删除表 fine_soft_data 唯一约束/主键冲突（用户同步高频）/ fine_dep_role 脏数据 NPE / FineDB 锁获取失败（内置库重复部署）/ ops 覆写 db.properties 密码不一致 / 连接池被占满。17 工单案例融合",
+   "keywords": [
+    "FineDB 锁获取失败",
+    "fine_soft_data",
+    "fine_dep_role",
+    "软删除表唯一约束",
+    "db.properties 覆写",
+    "db.script",
+    "Duplicate key",
+    "TopoLogyNode",
+    "740 线程等连接",
+    "资源占比分配",
+    "displayname 路径"
+   ],
+   "tags": [
+    "FineDB",
+    "锁",
+    "软删除表",
+    "用户同步",
+    "db.properties",
+    "案例排错"
+   ],
+   "lines": 79,
+   "sections": [
+    {
+     "title": "# FineDB / 配置库 / 锁类故障模式排错",
+     "line": 12
+    },
+    {
+     "title": "## 一、用户同步与 fine_soft_data（高频）",
+     "line": 18
+    },
+    {
+     "title": "## 二、FineDB 锁与连接池",
+     "line": 32
+    },
+    {
+     "title": "## 三、db.properties / 内置库文件",
+     "line": 41
+    },
+    {
+     "title": "## 四、日志表字段口径",
+     "line": 55
+    },
+    {
+     "title": "## 典型案例索引",
+     "line": 63
+    },
+    {
+     "title": "## 邻接",
+     "line": 76
+    }
+   ]
+  },
+  {
+   "id": "zsk/tbcw/OOM内存溢出",
+   "path": "ckzl/zsk/tbcw/OOM内存溢出.md",
+   "title": "OOM 内存溢出类故障模式排错（168 案例融合）",
+   "summary": "FR/BI 内存溢出全谱系排错：堆内 heap space（BI 抽取 worker/bi-web 分工、全量拉表、ThreadLocal 泄漏）/ OS 层 OOM-killer 与容器 OOMKilled（Xmx 超物理/cgroup）/ 堆外 Direct Memory / 假性高占用（RSS 常驻、大堆低 Full GC）/ 内存保护熔断。源自 Ares wiki 168 个工单案例（SLA/REPORT 系）",
+   "keywords": [
+    "OutOfMemoryError",
+    "Java heap space",
+    "GC overhead limit",
+    "OOM-killer",
+    "OOMKilled",
+    "die(137)",
+    "OutOfDirectMemoryException",
+    "Full GC",
+    "Xmx",
+    "内存负载异常",
+    "61300111",
+    "MemoryAlarmException",
+    "unable to create new native thread",
+    "PageFile too small",
+    "页面文件太小"
+   ],
+   "tags": [
+    "OOM",
+    "内存",
+    "JVM",
+    "OOM-killer",
+    "Full GC",
+    "堆外",
+    "容器",
+    "案例排错"
+   ],
+   "lines": 175,
+   "sections": [
+    {
+     "title": "# OOM 内存溢出类故障模式排错",
+     "line": 12
+    },
+    {
+     "title": "## 〇、先分四层，别一上来就调 Xmx",
+     "line": 18
+    },
+    {
+     "title": "## 一、堆内 OOM（Java heap space / GC overhead limit exceeded）",
+     "line": 30
+    },
+    {
+     "title": "### 症状",
+     "line": 32
+    },
+    {
+     "title": "### 高频根因（按案例频次排序）",
+     "line": 38
+    },
+    {
+     "title": "### 排查步骤",
+     "line": 45
+    },
+    {
+     "title": "### 解法",
+     "line": 52
+    },
+    {
+     "title": "## 二、OS 层 OOM-killer / 容器 OOMKilled（die 137）",
+     "line": 60
+    },
+    {
+     "title": "### 症状",
+     "line": 62
+    },
+    {
+     "title": "### 高频根因",
+     "line": 67
+    },
+    {
+     "title": "### 排查步骤",
+     "line": 74
+    },
+    {
+     "title": "### 解法",
+     "line": 80
+    },
+    {
+     "title": "## 三、堆外/直接内存",
+     "line": 87
+    },
+    {
+     "title": "### 症状",
+     "line": 89
+    },
+    {
+     "title": "### 高频根因",
+     "line": 93
+    },
+    {
+     "title": "### 解法",
+     "line": 98
+    },
+    {
+     "title": "## 四、假性内存问题（高占用不降 ≠ 泄漏）",
+     "line": 104
+    },
+    {
+     "title": "### 症状",
+     "line": 106
+    },
+    {
+     "title": "### 判据（全是 REPORT-165212/171538/171135/167923 实锤）",
+     "line": 110
+    },
+    {
+     "title": "### 解法",
+     "line": 116
+    },
+    {
+     "title": "## 五、内存保护机制触发（熔断/告警）",
+     "line": 122
+    },
+    {
+     "title": "### 症状",
+     "line": 124
+    },
+    {
+     "title": "### 解法",
+     "line": 128
+    },
+    {
+     "title": "## 六、启动参数错配（易踩）",
+     "line": 134
+    },
+    {
+     "title": "## 典型案例索引（jira 编号 + 一句话）",
+     "line": 144
+    },
+    {
+     "title": "## 邻接",
+     "line": 172
+    }
+   ]
+  },
+  {
    "id": "zsk/tbcw/README",
    "path": "ckzl/zsk/tbcw/README.md",
    "title": "ckzl/zsk/tbcw — 错误案例索引",
@@ -22911,59 +26765,217 @@
     "排错",
     "案例"
    ],
-   "lines": 199,
+   "lines": 238,
    "sections": [
     {
      "title": "## 相关知识（夜间 R35 互链 2026-09-05）",
-     "line": 23
+     "line": 24
     },
     {
      "title": "# ckzl/zsk/tbcw",
-     "line": 28
+     "line": 29
     },
     {
      "title": "## 错误索引",
-     "line": 37
+     "line": 40
     },
     {
      "title": "### ⚠️ 静默类专节：历史脚本教训批（2026-09-04 R6 夜间提炼，30 条）",
-     "line": 57
+     "line": 60
     },
     {
      "title": "#### ⚠️ 静默类：XML/SQL 合法但功能错（14 条，无报错最危险）",
-     "line": 63
+     "line": 66
     },
     {
      "title": "#### 其余 16 条（显式报错 / 方案返工 / 正面范式）",
-     "line": 82
+     "line": 85
     },
     {
      "title": "### 误报类专节：fr_check 两误报面已修复（2026-09-15 夜间批次/A39+A54，定性 correction）",
-     "line": 103
+     "line": 106
     },
     {
      "title": "## 文件清单",
-     "line": 127
+     "line": 130
     },
     {
      "title": "## 查阅建议",
-     "line": 139
+     "line": 142
     },
     {
      "title": "# 排错三级分诊（流程 C 前置闸）",
-     "line": 156
+     "line": 159
     },
     {
      "title": "## 分诊判据表（命中任一即入档；多档命中取高）",
-     "line": 161
+     "line": 164
     },
     {
      "title": "## 各级流程",
-     "line": 169
+     "line": 172
     },
     {
      "title": "## 升级/降级规则",
-     "line": 193
+     "line": 196
+    },
+    {
+     "title": "## Ares Wiki 案例融合专节（2026-11-30 夜批 · 27 文档 / 2498 工单案例）",
+     "line": 205
+    }
+   ]
+  },
+  {
+   "id": "zsk/tbcw/frm决策报表与FVS",
+   "path": "ckzl/zsk/tbcw/frm决策报表与FVS.md",
+   "title": "frm 决策报表/FVS 大屏类故障模式排错（99 案例融合）",
+   "summary": "frm/FVS 全谱系：视频监控（RTSP/HLS 流地址有效期/网络重定向/流媒体插件）/ FRM→FVS 迁移差异（JS API 适配+功能覆盖清单）/ 移动端 WebView 与折叠屏 / 定时调度环境依赖（Chrome 系统库）/ 长挂载浏览器 OOM。99 工单案例融合",
+   "keywords": [
+    "FVS",
+    "FRM",
+    "决策报表",
+    "大屏",
+    "RTSP",
+    "HLS",
+    "FFmpegFrameGrabber",
+    "Invalid data found",
+    "萤石",
+    "海康",
+    "轮播",
+    "JS API 不兼容",
+    "功能覆盖差异",
+    "WebView 二次加载",
+    "折叠屏",
+    "duchamp",
+    "Chrome 依赖",
+    "logdb"
+   ],
+   "tags": [
+    "frm",
+    "FVS",
+    "大屏",
+    "视频监控",
+    "RTSP",
+    "迁移",
+    "轮播",
+    "案例排错"
+   ],
+   "lines": 120,
+   "sections": [
+    {
+     "title": "# frm 决策报表 / FVS 大屏类故障模式排错",
+     "line": 12
+    },
+    {
+     "title": "## 一、FVS 视频监控（RTSP/HLS，案例最密集）",
+     "line": 18
+    },
+    {
+     "title": "## 二、FRM → FVS 迁移",
+     "line": 32
+    },
+    {
+     "title": "### 功能覆盖差异清单（REPORT-169373，11.5.10 测试基线）",
+     "line": 34
+    },
+    {
+     "title": "### JS API 不兼容（REPORT-169795）",
+     "line": 38
+    },
+    {
+     "title": "### 其他迁移差异",
+     "line": 43
+    },
+    {
+     "title": "## 三、FVS 移动端",
+     "line": 52
+    },
+    {
+     "title": "## 四、FVS 定时调度/寄送",
+     "line": 65
+    },
+    {
+     "title": "## 五、FVS 预览/资源/环境",
+     "line": 75
+    },
+    {
+     "title": "## 六、FRM 决策报表",
+     "line": 90
+    },
+    {
+     "title": "## 典型案例索引",
+     "line": 100
+    },
+    {
+     "title": "## 邻接",
+     "line": 117
+    }
+   ]
+  },
+  {
+   "id": "zsk/tbcw/iframe嵌入跨域与HTTPS",
+   "path": "ckzl/zsk/tbcw/iframe嵌入跨域与HTTPS.md",
+   "title": "iframe 嵌入/跨域/HTTPS 证书类故障模式排错（34 案例融合）",
+   "summary": "iframe 嵌入与 HTTPS 全谱系：打印/导出无反应先排 sandbox 属性 / sameorigin 与跨站父页 / PKIX 证书链 / 部分手机 UNTRUSTED / HTTP-HTTPS 协议混用 / 307 重定向风暴 / 跨域打印 jQuery 冲突。34 工单案例融合",
+   "keywords": [
+    "iframe 打印无反应",
+    "sandbox",
+    "sameorigin",
+    "SecurityError",
+    "Blocked a frame",
+    "同源策略",
+    "PKIX path building failed",
+    "SSL UNTRUSTED",
+    "协议不一致",
+    "307 重定向",
+    "跨域打印",
+    "jQuery 冲突",
+    "jTDS",
+    "父页跨站",
+    "X-Frame-Options"
+   ],
+   "tags": [
+    "iframe",
+    "跨域",
+    "HTTPS",
+    "证书",
+    "PKIX",
+    "嵌入集成",
+    "案例排错"
+   ],
+   "lines": 93,
+   "sections": [
+    {
+     "title": "# iframe 嵌入 / 跨域 / HTTPS 证书类故障模式排错",
+     "line": 12
+    },
+    {
+     "title": "## 一、iframe 嵌入",
+     "line": 18
+    },
+    {
+     "title": "### 打印/导出「点了没反应」——先排 sandbox（SLA-378983）",
+     "line": 20
+    },
+    {
+     "title": "### 其他嵌入模式",
+     "line": 25
+    },
+    {
+     "title": "## 二、HTTPS / 证书",
+     "line": 45
+    },
+    {
+     "title": "## 三、跨域打印/导出专项",
+     "line": 66
+    },
+    {
+     "title": "## 典型案例索引",
+     "line": 75
+    },
+    {
+     "title": "## 邻接",
+     "line": 90
     }
    ]
   },
@@ -23147,6 +27159,316 @@
    ]
   },
   {
+   "id": "zsk/tbcw/公式计算值异常",
+   "path": "ckzl/zsk/tbcw/公式计算值异常.md",
+   "title": "公式/计算值异常类故障模式排错（84 案例融合）",
+   "summary": "公式与计算值异常全谱系：父格/扩展依赖链（字典依赖父格、组内累计强依赖序号、跨数据集公式无父子格）/ 公式命名冲突（VALUE+下划线数据集名前缀匹配）/ 计算口径（AVERAGE 空单元格、week 年周数、DECIMAL 版本精度）/ 能力边界（多层明细汇总共存）。84 工单案例融合",
+   "keywords": [
+    "VALUE 公式",
+    "下划线命名",
+    "NAME 错误",
+    "组内累计",
+    "序号唯一",
+    "AVERAGE 空单元格",
+    "四舍五入",
+    "DECIMAL 精度",
+    "week 函数",
+    "年周数",
+    "EVAL",
+    "层次坐标",
+    "NToNJoin",
+    "EngineFalseFilter",
+    "交集继承",
+    "明细汇总共存"
+   ],
+   "tags": [
+    "公式",
+    "计算",
+    "父格",
+    "扩展",
+    "条件属性",
+    "汇总",
+    "案例排错"
+   ],
+   "lines": 106,
+   "sections": [
+    {
+     "title": "# 公式 / 计算值异常类故障模式排错",
+     "line": 12
+    },
+    {
+     "title": "## 一、依赖链问题（父格 / 扩展 / 序号）",
+     "line": 18
+    },
+    {
+     "title": "## 二、公式命名/解析冲突",
+     "line": 31
+    },
+    {
+     "title": "### VALUE 公式与下划线数据集命名冲突（REPORT-171514）",
+     "line": 33
+    },
+    {
+     "title": "### 公式预览显示 NAME（SLA-374941）",
+     "line": 38
+    },
+    {
+     "title": "## 三、计算口径（机制说明类，非 BUG）",
+     "line": 43
+    },
+    {
+     "title": "## 四、条件属性 / EVAL",
+     "line": 56
+    },
+    {
+     "title": "## 五、BI 侧计算异常",
+     "line": 64
+    },
+    {
+     "title": "## 六、能力边界（转需求，勿硬调）",
+     "line": 78
+    },
+    {
+     "title": "## 典型案例索引",
+     "line": 88
+    },
+    {
+     "title": "## 邻接",
+     "line": 103
+    }
+   ]
+  },
+  {
+   "id": "zsk/tbcw/升级兼容与插件",
+   "path": "ckzl/zsk/tbcw/升级兼容与插件.md",
+   "title": "升级/迁移/插件类故障模式排错（93 案例融合）",
+   "summary": "升级迁移与插件全谱系：外接库迁移失败高频（信创 PUT/DELETE 被禁转 POST 插件、达梦库名=模式名、Kingbase 空串按 NULL、OceanBase 换驱动）/ 升级兼容（Quartz 脏数据、拆表 ID 变化、2 分钟断开）/ 插件商城与云端连接 / OPS 备份迁移。93 工单案例融合",
+   "keywords": [
+    "PUT 请求被禁",
+    "数据库名与模式名相同",
+    "Kingbase 空字符串",
+    "OceanBase 驱动",
+    "回收站同名对象",
+    "QuartzJobDetail",
+    "拆表数据集 ID",
+    "fine_soft_data",
+    "商城打不开",
+    "云中心连接",
+    "autoDeploy",
+    "minio 备份",
+    "Gauss200 M 模式",
+    "HSQL 损坏"
+   ],
+   "tags": [
+    "升级",
+    "迁移",
+    "插件",
+    "外接库",
+    "OPS",
+    "信创",
+    "案例排错"
+   ],
+   "lines": 117,
+   "sections": [
+    {
+     "title": "# 升级 / 迁移 / 插件类故障模式排错",
+     "line": 12
+    },
+    {
+     "title": "## 一、外接库迁移失败（信创高频）",
+     "line": 18
+    },
+    {
+     "title": "### 模式 A：迁移卡在「连接中」——PUT 请求被禁（信创 TongWeb/TongWeb 类反复出现）",
+     "line": 20
+    },
+    {
+     "title": "### 模式 B：各库迁移失败速查",
+     "line": 25
+    },
+    {
+     "title": "## 二、升级失败 / 升级后兼容",
+     "line": 39
+    },
+    {
+     "title": "## 三、插件类",
+     "line": 62
+    },
+    {
+     "title": "## 四、OPS 备份 / 迁移",
+     "line": 82
+    },
+    {
+     "title": "## 典型案例索引",
+     "line": 97
+    },
+    {
+     "title": "## 邻接",
+     "line": 114
+    }
+   ]
+  },
+  {
+   "id": "zsk/tbcw/参数控件查询",
+   "path": "ckzl/zsk/tbcw/参数控件查询.md",
+   "title": "参数/控件/查询类故障模式排错（97 案例融合）",
+   "summary": "参数控件全谱系：参数作用域（钻取返回参数固定首次值=传参只配在图表）/ 控件机制边界（查询按钮统一触发、数据字典缓存、5 个查询条件上限可调）/ FRM 加载串行回退 / 存储过程 OUT 参数未绑定。97 工单案例融合",
+   "keywords": [
+    "参数为空",
+    "传参不生效",
+    "钻取返回参数不更新",
+    "数据字典缓存",
+    "常用参数组合",
+    "查询按钮统一触发",
+    "dashboardCommonQueryConditionLimit",
+    "参数与单元格重名",
+    "不是所有参数都被绑定",
+    "REF CURSOR",
+    "下拉树",
+    "复制粘贴",
+    "控件水印",
+    "隐藏参数面板"
+   ],
+   "tags": [
+    "参数",
+    "控件",
+    "下拉",
+    "日期控件",
+    "联动",
+    "传参",
+    "案例排错"
+   ],
+   "lines": 111,
+   "sections": [
+    {
+     "title": "# 参数 / 控件 / 查询类故障模式排错",
+     "line": 12
+    },
+    {
+     "title": "## 一、参数作用域 / 传参不生效",
+     "line": 18
+    },
+    {
+     "title": "### 1. 图表钻取 H5/移动端返回后参数固定为首次值（SLA-367352，kb 精选卡）",
+     "line": 20
+    },
+    {
+     "title": "### 2. FVS 超链切换参数联动数据为空（REPORT-171249）",
+     "line": 25
+    },
+    {
+     "title": "### 3. FVS 弹窗图表取不到页面筛选参数（REPORT-172075）",
+     "line": 29
+    },
+    {
+     "title": "### 4. FVS 汇总值为 0：参数与单元格坐标重名（REPORT-169827）",
+     "line": 32
+    },
+    {
+     "title": "### 5. FRM 带参数跳转偶发赋值失败（REPORT-169252）",
+     "line": 35
+    },
+    {
+     "title": "### 6. FRM 下拉复选框动态多 Sheet 查询报错（REPORT-169970）",
+     "line": 38
+    },
+    {
+     "title": "## 二、控件机制边界（不是 BUG，是设计行为）",
+     "line": 43
+    },
+    {
+     "title": "## 三、FRM 加载与隐藏面板",
+     "line": 60
+    },
+    {
+     "title": "## 四、存储过程控件取数卡住（SLA-381512）",
+     "line": 70
+    },
+    {
+     "title": "## 五、控件 UI 细节",
+     "line": 78
+    },
+    {
+     "title": "## 典型案例索引",
+     "line": 93
+    },
+    {
+     "title": "## 邻接",
+     "line": 108
+    }
+   ]
+  },
+  {
+   "id": "zsk/tbcw/图表联动钻取",
+   "path": "ckzl/zsk/tbcw/图表联动钻取.md",
+   "title": "图表/联动/地图类故障模式排错（40 案例融合）",
+   "summary": "图表联动与地图排错：地图类（场景地图边界文件超限、内网无外网底图、钻取目录不可隐藏、高德世界图缩放限制）/ BI 仪表板（左右合并维度空值被过滤、分享优先级用户>部门、查询条件不生效）/ 设计判定与需求边界。40 工单案例融合",
+   "keywords": [
+    "场景地图",
+    "memory access out of bounds",
+    "高德底图",
+    "GIS 图层",
+    "地图中心点重置",
+    "area.json",
+    "钻取目录",
+    "富文本提示",
+    "显示所有系列",
+    "左右合并维度空值",
+    "分享优先级",
+    "直连慢",
+    "WAF 误拦",
+    "视口缩放"
+   ],
+   "tags": [
+    "图表",
+    "地图",
+    "场景地图",
+    "仪表板",
+    "联动",
+    "钻取",
+    "案例排错"
+   ],
+   "lines": 108,
+   "sections": [
+    {
+     "title": "# 图表 / 联动 / 地图类故障模式排错",
+     "line": 12
+    },
+    {
+     "title": "## 一、地图类（本组最大子类）",
+     "line": 18
+    },
+    {
+     "title": "## 二、BI 仪表板数据/行为",
+     "line": 43
+    },
+    {
+     "title": "### 同一自助数据集两个仪表板一个有数据一个没有（SLA-382722，误判纠正卡）",
+     "line": 45
+    },
+    {
+     "title": "### 其他",
+     "line": 50
+    },
+    {
+     "title": "## 三、仪表板加载慢（性能子模式）",
+     "line": 64
+    },
+    {
+     "title": "## 四、设计判定 / 需求边界（非 BUG）",
+     "line": 75
+    },
+    {
+     "title": "## 典型案例索引",
+     "line": 90
+    },
+    {
+     "title": "## 邻接",
+     "line": 105
+    }
+   ]
+  },
+  {
    "id": "zsk/tbcw/填报报表开发错误分析",
    "path": "ckzl/zsk/tbcw/填报报表开发错误分析.md",
    "title": "填报报表开发错误分析",
@@ -23200,6 +27522,97 @@
     {
      "title": "## 8. 数据集 SQL 挂着不存在的字段参数过滤（埋雷）",
      "line": 143
+    }
+   ]
+  },
+  {
+   "id": "zsk/tbcw/填报提交入库",
+   "path": "ckzl/zsk/tbcw/填报提交入库.md",
+   "title": "填报提交/入库类故障模式排错（40 案例融合）",
+   "summary": "填报提交全谱系：笛卡尔积/数据错位（父格配置、扩展+暂存错位，最高频）/智能提交慢（主键公式逐行回查、残留查询行逐行 UPDATE、未真正分页）/入库值异常（显示值未失焦、NULL vs 空串、blob 长度、驱动差异）/提交条件与内置 SQL 块。40 工单案例融合",
+   "keywords": [
+    "笛卡尔积",
+    "父格",
+    "智能提交",
+    "逐行回查",
+    "显示值",
+    "实际值",
+    "失焦",
+    "暂存",
+    "扩展错位",
+    "longblob",
+    "isPageQuery",
+    "内置数据集",
+    "提交条件",
+    "JobValue",
+    "blob长度"
+   ],
+   "tags": [
+    "填报",
+    "提交",
+    "入库",
+    "内置SQL",
+    "智能提交",
+    "笛卡尔积",
+    "案例排错"
+   ],
+   "lines": 121,
+   "sections": [
+    {
+     "title": "# 填报提交 / 入库类故障模式排错",
+     "line": 12
+    },
+    {
+     "title": "## 〇、先排除环境类假填报问题",
+     "line": 18
+    },
+    {
+     "title": "## 一、笛卡尔积 / 数据错位（最高频，全是模板结构问题）",
+     "line": 26
+    },
+    {
+     "title": "## 二、入库值异常（入的是错的数据）",
+     "line": 43
+    },
+    {
+     "title": "### 1. 复制下拉框显示值直接提交=提交显示值（REPORT-167500）",
+     "line": 45
+    },
+    {
+     "title": "### 2. 条件属性隐藏列入库异常（SLA-377651）",
+     "line": 50
+    },
+    {
+     "title": "### 3. NULL 与空串（SLA-374112）",
+     "line": 53
+    },
+    {
+     "title": "### 4. 值类型类",
+     "line": 56
+    },
+    {
+     "title": "### 5. 驱动差异（SLA-376478）",
+     "line": 63
+    },
+    {
+     "title": "## 三、提交慢 / 性能（智能提交逐行回查是主因）",
+     "line": 68
+    },
+    {
+     "title": "## 四、提交条件 / 内置 SQL 块配置",
+     "line": 82
+    },
+    {
+     "title": "## 五、提交报错环境类",
+     "line": 92
+    },
+    {
+     "title": "## 典型案例索引",
+     "line": 102
+    },
+    {
+     "title": "## 邻接",
+     "line": 118
     }
    ]
   },
@@ -23404,6 +27817,598 @@
    ]
   },
   {
+   "id": "zsk/tbcw/安全漏洞加固",
+   "path": "ckzl/zsk/tbcw/安全漏洞加固.md",
+   "title": "安全漏洞/加固类故障模式排错（31 案例融合）",
+   "summary": "安全漏洞排错三步：版本窗口核对（JAR 构建日期 vs 修复边界）→ 分辨产品/三方组件/残留容器 → 确认受影响则升级+加固。误报高发（旧容器 jar、Tomcat 阈值、无关组件）。31 工单案例融合",
+   "keywords": [
+    "安全漏洞",
+    "CVE",
+    "版本窗口",
+    "JAR 构建日期",
+    "误报",
+    "第三方组件",
+    "webshell",
+    "任意文件上传",
+    "Log4j2",
+    "Tika",
+    "点击劫持",
+    "X-Frame-Options",
+    "channel 鉴权",
+    "旧容器残留",
+    "ES 公网",
+    "Redis 漏洞"
+   ],
+   "tags": [
+    "安全漏洞",
+    "加固",
+    "扫描",
+    "CVE",
+    "webshell",
+    "案例排错"
+   ],
+   "lines": 100,
+   "sections": [
+    {
+     "title": "# 安全漏洞 / 加固类故障模式排错",
+     "line": 12
+    },
+    {
+     "title": "## 〇、三步法",
+     "line": 18
+    },
+    {
+     "title": "## 一、版本窗口与确认受影响",
+     "line": 27
+    },
+    {
+     "title": "## 二、误报高发场景",
+     "line": 39
+    },
+    {
+     "title": "## 三、实际被攻击（已沦陷场景）",
+     "line": 53
+    },
+    {
+     "title": "## 四、组件层加固",
+     "line": 63
+    },
+    {
+     "title": "## 五、扫描器干扰（性能侧）",
+     "line": 75
+    },
+    {
+     "title": "## 典型案例索引",
+     "line": 83
+    },
+    {
+     "title": "## 邻接",
+     "line": 97
+    }
+   ]
+  },
+  {
+   "id": "zsk/tbcw/定时调度邮件",
+   "path": "ckzl/zsk/tbcw/定时调度邮件.md",
+   "title": "定时调度/邮件推送类故障模式排错（64 案例融合）",
+   "summary": "定时调度与邮件推送全谱系：邮件不达（SMTP 并发限制名单会变、450 收件人上限、WAF 拦截、集群密码未保存）/ 任务不触发（提示已删除=db.properties 缺参、残留 JobKey、Redis 锁）/ 推送内容异常（显示成功没收到=宕机中断、附件空=参数默认值）。64 工单案例融合",
+   "keywords": [
+    "邮件发送失败",
+    "SMTP 并发限制",
+    "450 too much recipient",
+    "WAF 拦截",
+    "任务已删除",
+    "QRTZ_TRIGGERS",
+    "JobKey",
+    "db.properties 缺参",
+    "Redis 锁",
+    "抽数缓存",
+    "任务默认值",
+    "CUSTOMCCADDRESS",
+    "ThreadLocal 泄漏",
+    "errcode:-1 限流",
+    "Robot 未启用"
+   ],
+   "tags": [
+    "定时调度",
+    "邮件",
+    "SMTP",
+    "推送",
+    "QRTZ",
+    "任务触发",
+    "案例排错"
+   ],
+   "lines": 102,
+   "sections": [
+    {
+     "title": "# 定时调度 / 邮件推送类故障模式排错",
+     "line": 12
+    },
+    {
+     "title": "## 一、邮件发不出去",
+     "line": 18
+    },
+    {
+     "title": "## 二、任务不触发 / 状态异常",
+     "line": 38
+    },
+    {
+     "title": "## 三、触发了但推送内容不对",
+     "line": 56
+    },
+    {
+     "title": "## 四、存储/机制速查",
+     "line": 73
+    },
+    {
+     "title": "## 典型案例索引",
+     "line": 82
+    },
+    {
+     "title": "## 邻接",
+     "line": 99
+    }
+   ]
+  },
+  {
+   "id": "zsk/tbcw/导出打印",
+   "path": "ckzl/zsk/tbcw/导出打印.md",
+   "title": "导出/打印类故障模式排错（136 案例融合）",
+   "summary": "导出打印全谱系：PDF 字体类（水印小语种消失=硬编码白名单无回退、乱码=字体缺失、间距变大=字体文件异常）/ Word 排版机制（首行缩进 Word 标点字距压缩）/ Excel 导出（编码 BOM、隐藏列、原样导出限制）/ 后台分页缺行（定义分页查询SQL 与主 SQL 条件不一致）/ FVS 导出固定 1920×1080。136 工单案例融合",
+   "keywords": [
+    "导出乱码",
+    "水印消失",
+    "水印遮挡",
+    "首行缩进对不齐",
+    "原样导出",
+    "大数据集导出",
+    "导出动画不结束",
+    "后台分页",
+    "定义分页查询SQL",
+    "缺行",
+    "底部截断",
+    "1920×1080",
+    "繁体乱码",
+    "隐藏列",
+    "导出中心",
+    "exportCenter_record",
+    "Zip bomb"
+   ],
+   "tags": [
+    "导出",
+    "Excel",
+    "PDF",
+    "Word",
+    "打印",
+    "水印",
+    "字体",
+    "案例排错"
+   ],
+   "lines": 135,
+   "sections": [
+    {
+     "title": "# 导出 / 打印类故障模式排错",
+     "line": 12
+    },
+    {
+     "title": "## 〇、按格式分流",
+     "line": 18
+    },
+    {
+     "title": "## 一、PDF 导出",
+     "line": 30
+    },
+    {
+     "title": "### 1. 水印小语种字符消失（SLA-366434）",
+     "line": 32
+    },
+    {
+     "title": "### 2. 导出水印乱码（SLA-382838）",
+     "line": 37
+    },
+    {
+     "title": "### 3. PDF 字体间距变大/换行、文字错行（REPORT-170995/SLA-371356）",
+     "line": 41
+    },
+    {
+     "title": "### 4. 水印被遮挡（REPORT-169364/169371）",
+     "line": 44
+    },
+    {
+     "title": "### 5. 其他",
+     "line": 47
+    },
+    {
+     "title": "## 二、Word 导出（多为 Word 自身机制，非模板配置）",
+     "line": 55
+    },
+    {
+     "title": "## 三、Excel / CSV / TXT 导出",
+     "line": 67
+    },
+    {
+     "title": "## 四、数据缺行类（导出/预览都缺）",
+     "line": 82
+    },
+    {
+     "title": "### 后台分页缺行（SLA-378001，易误判为权限/隐藏列）",
+     "line": 84
+    },
+    {
+     "title": "### 其他",
+     "line": 89
+    },
+    {
+     "title": "## 五、FVS 导出/打印",
+     "line": 97
+    },
+    {
+     "title": "## 六、打印",
+     "line": 107
+    },
+    {
+     "title": "## 典型案例索引",
+     "line": 115
+    },
+    {
+     "title": "## 邻接",
+     "line": 132
+    }
+   ]
+  },
+  {
+   "id": "zsk/tbcw/数据连接驱动",
+   "path": "ckzl/zsk/tbcw/数据连接驱动.md",
+   "title": "数据连接/驱动类故障模式排错（44 案例融合）",
+   "summary": "数据连接与驱动排错：连接类型选型先于驱动（Gauss 系两产品线判定表）/ 驱动与版本配套（CH 0.8.x 取主键失败、达梦驱动放 customlib）/ 取数两阶段定位慢点 / 外置库同步脏数据（大小写/软删除表/超大 IN）。44 工单案例融合",
+   "keywords": [
+    "驱动版本配套",
+    "customlib",
+    "get pk names failed",
+    "GaussDB 200",
+    "云 GaussDB",
+    "DWS",
+    "连接类型",
+    "Oracle IN 查询慢",
+    "initConnectionAndResultAndCheckInColumns",
+    "大小写敏感",
+    "FINE_SOFT_DATA",
+    "连接池",
+    "EOFException"
+   ],
+   "tags": [
+    "数据连接",
+    "驱动",
+    "JDBC",
+    "信创",
+    "达梦",
+    "ClickHouse",
+    "案例排错"
+   ],
+   "lines": 112,
+   "sections": [
+    {
+     "title": "# 数据连接 / 驱动类故障模式排错",
+     "line": 12
+    },
+    {
+     "title": "## 〇、连接失败第一分诊",
+     "line": 18
+    },
+    {
+     "title": "## 一、连接类型选型错误（不是驱动问题）",
+     "line": 26
+    },
+    {
+     "title": "### Gauss 系两产品线判定表（REPORT-173554，同库不同连接类型表现分裂的通用判据）",
+     "line": 28
+    },
+    {
+     "title": "### 其他易错选型",
+     "line": 39
+    },
+    {
+     "title": "## 二、驱动版本与配套（两个因素叠加，缺一不成立）",
+     "line": 45
+    },
+    {
+     "title": "### 模式 A：ClickHouse 0.8.x 取主键失败（REPORT-174951）",
+     "line": 47
+    },
+    {
+     "title": "### 模式 B：驱动丢失/位置错",
+     "line": 52
+    },
+    {
+     "title": "### 模式 C：第三方 jar 依赖（程序数据集）",
+     "line": 56
+    },
+    {
+     "title": "## 三、连接正常但取数慢：两阶段定位法（REPORT-168294）",
+     "line": 61
+    },
+    {
+     "title": "## 四、外置库同步/用户数据脏数据",
+     "line": 76
+    },
+    {
+     "title": "## 五、连接池/网络类",
+     "line": 87
+    },
+    {
+     "title": "## 典型案例索引",
+     "line": 96
+    },
+    {
+     "title": "## 邻接",
+     "line": 109
+    }
+   ]
+  },
+  {
+   "id": "zsk/tbcw/数据集SQL报错",
+   "path": "ckzl/zsk/tbcw/数据集SQL报错.md",
+   "title": "数据集/SQL 报错类故障模式排错（167 案例融合）",
+   "summary": "数据集与 SQL 报错全谱系：存储过程固定中间表无并发隔离致数据膨胀重复（本地正常远程并发才复现）/ 数据库侧报错速查（ORA/KSQL/约束冲突）/ SQL 慢（下推/多 Sheet 重复执行/控件影响）/ 数据集类型坑（程序数据集 jar、varchar 被识别小数、预览与前端不一致）。167 工单案例融合",
+   "keywords": [
+    "数据重复膨胀",
+    "存储过程中间表",
+    "DELETE INSERT SELECT",
+    "ORA-12520",
+    "ORA-12899",
+    "无效的模式名",
+    "无效数字",
+    "value already present",
+    "Duplicate entry",
+    "duplicate key",
+    "terms 超限",
+    "多 Sheet 共用数据集",
+    "懒加载",
+    "程序数据集",
+    "JSON 数据集",
+    "varchar 小数",
+    "下推 SQL"
+   ],
+   "tags": [
+    "数据集",
+    "SQL",
+    "存储过程",
+    "ORA",
+    "数据重复",
+    "程序数据集",
+    "案例排错"
+   ],
+   "lines": 125,
+   "sections": [
+    {
+     "title": "# 数据集 / SQL 报错类故障模式排错",
+     "line": 12
+    },
+    {
+     "title": "## 〇、第一分界线判据",
+     "line": 18
+    },
+    {
+     "title": "## 一、存储过程数据集：数据膨胀重复（高频且极易误判，SLA-365997）",
+     "line": 27
+    },
+    {
+     "title": "### 症状",
+     "line": 29
+    },
+    {
+     "title": "### 根因",
+     "line": 32
+    },
+    {
+     "title": "### 解法（可操作）",
+     "line": 37
+    },
+    {
+     "title": "## 二、数据库侧报错速查表",
+     "line": 45
+    },
+    {
+     "title": "## 三、FR 取数链路问题",
+     "line": 63
+    },
+    {
+     "title": "### 1. varchar 字段被识别为小数（SLA-369353）",
+     "line": 65
+    },
+    {
+     "title": "### 2. 数据集预览与前端查询结果不一致（SLA-377343）",
+     "line": 68
+    },
+    {
+     "title": "### 3. 修改 SQL 后模板解析失败（REPORT-168157）",
+     "line": 71
+    },
+    {
+     "title": "### 4. 程序数据集",
+     "line": 74
+    },
+    {
+     "title": "### 5. 同一 SQL 在 DBeaver 和 FDL 结果不一致（SLA-376806）",
+     "line": 79
+    },
+    {
+     "title": "## 四、SQL 慢与下推",
+     "line": 84
+    },
+    {
+     "title": "## 五、导出/展示侧数据异常（易混入 SQL 组）",
+     "line": 97
+    },
+    {
+     "title": "## 典型案例索引",
+     "line": 105
+    },
+    {
+     "title": "## 邻接",
+     "line": 122
+    }
+   ]
+  },
+  {
+   "id": "zsk/tbcw/权限鉴权",
+   "path": "ckzl/zsk/tbcw/权限鉴权.md",
+   "title": "权限/鉴权/授权类故障模式排错（106 案例融合）",
+   "summary": "权限鉴权全谱系：权限表直查陷阱（FINE_AUTHORITY 查不到≠无权限、BI 用 fp_authority 勿硬拼）/ fine 表脏数据四查（soft_data/user_role_middle/dep_role/null 空串）/ 授权文件（容器私有云重复占用、共用文件服务器覆盖）/ 用户同步与权限丢失。106 工单案例融合",
+   "keywords": [
+    "您暂时无权限查看该组件数据",
+    "FINE_AUTHORITY 查不到",
+    "fine_soft_data",
+    "fine_user_role_middle",
+    "fine_dep_role",
+    "fp_authority",
+    "role_template 重建",
+    "null 空字符串",
+    "容器私有云授权",
+    "lic 覆盖",
+    "resourceExportOpen",
+    "数据权限",
+    "分级授权",
+    "模板认证",
+    "0KB 模板"
+   ],
+   "tags": [
+    "权限",
+    "鉴权",
+    "授权",
+    "用户管理",
+    "fine_authority",
+    "角色",
+    "案例排错"
+   ],
+   "lines": 112,
+   "sections": [
+    {
+     "title": "# 权限 / 鉴权 / 授权类故障模式排错",
+     "line": 12
+    },
+    {
+     "title": "## 一、权限表直查陷阱（DBA/二开高发）",
+     "line": 18
+    },
+    {
+     "title": "## 二、fine 表脏数据四查（权限配置失败）",
+     "line": 31
+    },
+    {
+     "title": "## 三、授权（lic）类",
+     "line": 43
+    },
+    {
+     "title": "## 四、用户/角色管理",
+     "line": 59
+    },
+    {
+     "title": "## 五、「无权限」类报错的误判排除",
+     "line": 77
+    },
+    {
+     "title": "### 报错前先排除的非权限根因",
+     "line": 79
+    },
+    {
+     "title": "## 典型案例索引",
+     "line": 93
+    },
+    {
+     "title": "## 邻接",
+     "line": 109
+    }
+   ]
+  },
+  {
+   "id": "zsk/tbcw/样式显示与乱码",
+   "path": "ckzl/zsk/tbcw/样式显示与乱码.md",
+   "title": "样式显示/乱码/字体类故障模式排错（41 案例融合）",
+   "summary": "样式显示与编码全谱系：乱码四源（服务端字体缺失/库编码/OS Locale/连接编码）/ 安卓 app 整页模糊=超大位图降采样（拆图而非加大分辨率）/ 冻结错位（粗边框+条件行高 0 组合）/ 列宽与分辨率小数缩放 / JS remoteEvaluate 单引号转义。41 工单案例融合",
+   "keywords": [
+    "乱码",
+    "字体缺失",
+    "问号",
+    "GB2",
+    "utf8mb3",
+    "utf8mb4",
+    "LC_CTYPE",
+    "零宽字符",
+    "connectionCollation",
+    "大小写不敏感",
+    "整页模糊",
+    "GL_MAX_TEXTURE_SIZE",
+    "冻结错位",
+    "自动调整列宽",
+    "Agency FB",
+    "浏览器最小字号",
+    "双向铺满小数缩放",
+    "列宽小数"
+   ],
+   "tags": [
+    "样式",
+    "字体",
+    "乱码",
+    "编码",
+    "冻结",
+    "列宽",
+    "模糊",
+    "案例排错"
+   ],
+   "lines": 111,
+   "sections": [
+    {
+     "title": "# 样式显示 / 乱码 / 字体类故障模式排错",
+     "line": 12
+    },
+    {
+     "title": "## 一、乱码四源排查表",
+     "line": 18
+    },
+    {
+     "title": "### 专项",
+     "line": 27
+    },
+    {
+     "title": "## 二、模糊/清晰度",
+     "line": 37
+    },
+    {
+     "title": "### 安卓数据分析 app 整页模糊（SLA-367623，kb 精选卡）",
+     "line": 39
+    },
+    {
+     "title": "### 其他模糊场景",
+     "line": 47
+    },
+    {
+     "title": "## 三、冻结/重复与布局错位",
+     "line": 56
+    },
+    {
+     "title": "## 四、列宽 / 行高",
+     "line": 67
+    },
+    {
+     "title": "## 五、JS/公式内嵌编码（技术卡）",
+     "line": 77
+    },
+    {
+     "title": "### remoteEvaluate 单引号转义（SLA-376511）",
+     "line": 79
+    },
+    {
+     "title": "## 典型案例索引",
+     "line": 90
+    },
+    {
+     "title": "## 邻接",
+     "line": 107
+    }
+   ]
+  },
+  {
    "id": "zsk/tbcw/注入错进程-端口占用-remote_tpl空md5",
    "path": "ckzl/zsk/tbcw/注入错进程-端口占用-remote_tpl空md5.md",
    "title": "注入错进程：18999/19000 被占、remote_tpl 返回空 md5 d41d8cd9",
@@ -23514,6 +28519,599 @@
    ]
   },
   {
+   "id": "zsk/tbcw/登录单点认证",
+   "path": "ckzl/zsk/tbcw/登录单点认证.md",
+   "title": "登录/单点/认证类故障模式排错（223 案例融合）",
+   "summary": "登录态与单点集成排错：登录失效五支判别（绝对过期/单一登录踢出/httpOnly/cookiePath/samesite，先看 token exp 再落支）/ 21300004 两层根因（反代丢 Authorization + 模板内操作不刷新 token）/ CAS 与域名转发 Cookie 属性 / lic 注册兜底文案三分诊 / 30007 授权上限两条路 / iframe 第三方 Cookie iOS 限制。223 工单案例融合",
+   "keywords": [
+    "登录信息已失效",
+    "被踢出登录",
+    "21300004",
+    "没有权限",
+    "fine_auth_token",
+    "token/refresh",
+    "Set-Cookie Secure",
+    "SameSite",
+    "cookiePath",
+    "JWT signature",
+    "trustSeed",
+    "30007",
+    "证书类型或版本不匹配",
+    "fine_username",
+    "单一登录",
+    "httpOnly",
+    "iframe 第三方 Cookie",
+    "loadbalance",
+    "customlib"
+   ],
+   "tags": [
+    "登录",
+    "单点登录",
+    "SSO",
+    "CAS",
+    "token",
+    "license注册",
+    "Cookie",
+    "JWT",
+    "案例排错"
+   ],
+   "lines": 152,
+   "sections": [
+    {
+     "title": "# 登录 / 单点 / 认证类故障模式排错",
+     "line": 12
+    },
+    {
+     "title": "## 〇、第一大症状：「登录信息已失效，请重新登录」——五支判别（SLA-375502）",
+     "line": 18
+    },
+    {
+     "title": "## 一、填报中途报 21300004「没有权限」——两层根因都要修（SLA-367999）",
+     "line": 34
+    },
+    {
+     "title": "### 症状",
+     "line": 36
+    },
+    {
+     "title": "### 第一层：nginx 未透传 Authorization → token/refresh 静默失效（确定性故障）",
+     "line": 40
+    },
+    {
+     "title": "### 第二层：模板内操作不刷新 Token（产品机制）",
+     "line": 47
+    },
+    {
+     "title": "## 二、单点集成经典坑",
+     "line": 54
+    },
+    {
+     "title": "### 1. CAS 单点高版本浏览器「登录信息失效」——Set-Cookie 缺 Secure（REPORT-171166）",
+     "line": 56
+    },
+    {
+     "title": "### 2. iOS/鸿蒙 iframe 嵌入单点/手动登录全失败——第三方 Cookie 限制（REPORT-168237）",
+     "line": 61
+    },
+    {
+     "title": "### 3. 域名访问登录失效/目录加载失败——cookiePath 与路径转发（REPORT-168359）",
+     "line": 66
+    },
+    {
+     "title": "### 4. OPS 容器化 CAS 自定义单点启动失败——自研 jar 未迁移（REPORT-169738）",
+     "line": 71
+    },
+    {
+     "title": "### 5. 远程设计 JWT 验签失败——外置库配置与运行时缓存不一致（REPORT-170823）",
+     "line": 77
+    },
+    {
+     "title": "### 6. fine_username 不能通过接口传参（SLA-381143）",
+     "line": 82
+    },
+    {
+     "title": "## 三、lic 注册 / 授权类",
+     "line": 88
+    },
+    {
+     "title": "### 1. 「证书类型或版本不匹配 / 证书内容不正确」= 兜底笼统报错，三分诊（SLA-376203）",
+     "line": 90
+    },
+    {
+     "title": "### 2. 报错码 30007「已达可授权数量上限」——两条根因两套处置（SLA-382679）",
+     "line": 98
+    },
+    {
+     "title": "## 四、外接配置库引发的登录报错",
+     "line": 106
+    },
+    {
+     "title": "### 多主机 JDBC URL 裸写 = failover 语义（SLA-374089）",
+     "line": 108
+    },
+    {
+     "title": "## 五、其他高频模式速查",
+     "line": 118
+    },
+    {
+     "title": "## 典型案例索引",
+     "line": 130
+    },
+    {
+     "title": "## 邻接",
+     "line": 149
+    }
+   ]
+  },
+  {
+   "id": "zsk/tbcw/白屏空白不显示",
+   "path": "ckzl/zsk/tbcw/白屏空白不显示.md",
+   "title": "白屏/空白/不显示类故障模式排错（151 案例融合）",
+   "summary": "白屏空白全谱系：先分「页面级白屏（认证/插件/代理拦截）vs 数据级无数据（SQL/权限/懒加载）vs 布局级空白（冻结+占位/自适应）vs 终端级（钉钉图文消息/信创浏览器）」。151 工单案例融合",
+   "keywords": [
+    "白屏",
+    "空白",
+    "页面全白",
+    "不显示",
+    "无数据",
+    "模板认证",
+    "懒加载",
+    "12000190",
+    "12400005",
+    "editor.tpl",
+    "system/info",
+    "图文消息",
+    "演示单元格数量限制",
+    "SAP 数据集",
+    "模板助手"
+   ],
+   "tags": [
+    "白屏",
+    "空白",
+    "不显示",
+    "无数据",
+    "iframe",
+    "插件",
+    "案例排错"
+   ],
+   "lines": 132,
+   "sections": [
+    {
+     "title": "# 白屏 / 空白 / 不显示类故障模式排错",
+     "line": 12
+    },
+    {
+     "title": "## 〇、四层分流",
+     "line": 18
+    },
+    {
+     "title": "## 一、页面级白屏",
+     "line": 30
+    },
+    {
+     "title": "### 模式 A：升级后模板认证收紧（REPORT-167849 + SLA-376024 同源）",
+     "line": 32
+    },
+    {
+     "title": "### 模式 B：system/info 接口被拦截（REPORT-167868/174314）",
+     "line": 36
+    },
+    {
+     "title": "### 模式 C：插件异常",
+     "line": 41
+    },
+    {
+     "title": "### 模式 D：iframe 单点/跨域",
+     "line": 48
+    },
+    {
+     "title": "### 模式 E：单 IP 高频访问渲染拖垮（REPORT-171417）",
+     "line": 54
+    },
+    {
+     "title": "## 二、数据级：页面在但报表无数据",
+     "line": 59
+    },
+    {
+     "title": "## 三、布局级空白（设计器正常预览异常）",
+     "line": 74
+    },
+    {
+     "title": "### frm 决策报表大块留白（SLA-372170）",
+     "line": 76
+    },
+    {
+     "title": "### FVS 快速切页/Tab 白屏（REPORT-169105）",
+     "line": 82
+    },
+    {
+     "title": "### Excel/图片显示类",
+     "line": 85
+    },
+    {
+     "title": "## 四、终端级白屏",
+     "line": 93
+    },
+    {
+     "title": "### 钉钉推送 PC 端全白（REPORT-119940，一问定性）",
+     "line": 95
+    },
+    {
+     "title": "### FVS 离屏控制大宽屏平板白屏（REPORT-167838）",
+     "line": 99
+    },
+    {
+     "title": "### 华为安卓大屏扩展图表不显示（REPORT-168684）",
+     "line": 102
+    },
+    {
+     "title": "### 信创/绿盾环境",
+     "line": 105
+    },
+    {
+     "title": "## 典型案例索引",
+     "line": 112
+    },
+    {
+     "title": "## 邻接",
+     "line": 129
+    }
+   ]
+  },
+  {
+   "id": "zsk/tbcw/磁盘日志LogDB",
+   "path": "ckzl/zsk/tbcw/磁盘日志LogDB.md",
+   "title": "磁盘/日志/LogDB/ES 存储类故障模式排错（34 案例融合）",
+   "summary": "磁盘与日志存储排错：磁盘暴增溯源（minio .trash 不清理、DEBUG 日志、导出临时文件、抽取垃圾）/ logdb 与 ES/Swift 双存（ES 启用后历史在内置库、日志丢失口径）/ 日志表二次开发（码值映射、sqlTime 负值）。34 工单案例融合",
+   "keywords": [
+    "磁盘暴增",
+    ".trash 回收站",
+    "Log_Level=DEBUG",
+    "临时文件暴涨",
+    "tomcat-logs",
+    "logdb 日志丢失",
+    "ES 插件",
+    "Swift 存储",
+    "fine_record_execute",
+    "码值映射",
+    "sqlTime 负值",
+    "filebeat 重启",
+    "日志保留周期",
+    "Insufficient disk space"
+   ],
+   "tags": [
+    "磁盘",
+    "日志",
+    "LogDB",
+    "ES",
+    "Swift",
+    "minio",
+    "案例排错"
+   ],
+   "lines": 82,
+   "sections": [
+    {
+     "title": "# 磁盘 / 日志 / LogDB / ES 存储类故障模式排错",
+     "line": 12
+    },
+    {
+     "title": "## 一、磁盘暴增/占满溯源（按频次排）",
+     "line": 18
+    },
+    {
+     "title": "## 二、logdb / ES / Swift 双存陷阱",
+     "line": 37
+    },
+    {
+     "title": "### ES 插件启用后的日志口径（SLA-381730/375424/361988）",
+     "line": 39
+    },
+    {
+     "title": "### logdb 数据集使用（SLA-382851）",
+     "line": 44
+    },
+    {
+     "title": "### 日志表二次开发",
+     "line": 47
+    },
+    {
+     "title": "## 三、日志异常信号（与邻接卡互链）",
+     "line": 55
+    },
+    {
+     "title": "## 典型案例索引",
+     "line": 64
+    },
+    {
+     "title": "## 邻接",
+     "line": 79
+    }
+   ]
+  },
+  {
+   "id": "zsk/tbcw/移动端APP",
+   "path": "ckzl/zsk/tbcw/移动端APP.md",
+   "title": "移动端/钉钉/企微/飞书类故障模式排错（40 案例融合）",
+   "summary": "移动端全谱系：钉钉/企微/飞书集成与推送（接口风控、机器人/可用范围/可信域名配置、服务器地址未填）/ 网络拦截（WAF 注入脚本、外链前缀剥离）/ 能力边界（行式引擎、DOM 数量卡顿）/ App 终端特有（零信任扫码、二维码过期）。40 工单案例融合",
+   "keywords": [
+    "钉钉推送失败",
+    "企微集成",
+    "飞书集成",
+    "风控",
+    "机器人未启用",
+    "应用可用范围",
+    "零信任",
+    "扫码过期",
+    "公共链接",
+    "行式引擎",
+    "DOM 卡顿",
+    "WAF 注入",
+    "前缀剥离",
+    "可信域名",
+    "服务器地址未填"
+   ],
+   "tags": [
+    "移动端",
+    "钉钉",
+    "企业微信",
+    "飞书",
+    "推送",
+    "扫码",
+    "案例排错"
+   ],
+   "lines": 108,
+   "sections": [
+    {
+     "title": "# 移动端 / 钉钉 / 企微 / 飞书类故障模式排错",
+     "line": 12
+    },
+    {
+     "title": "## 一、钉钉/企微/飞书推送不达",
+     "line": 18
+    },
+    {
+     "title": "## 二、集成进不去（企微/飞书/钉钉扫码）",
+     "line": 35
+    },
+    {
+     "title": "## 三、能进但异常（显示/加载/性能）",
+     "line": 51
+    },
+    {
+     "title": "## 四、能力边界 / 性能",
+     "line": 69
+    },
+    {
+     "title": "## 五、App 终端特有",
+     "line": 77
+    },
+    {
+     "title": "## 典型案例索引",
+     "line": 90
+    },
+    {
+     "title": "## 邻接",
+     "line": 105
+    }
+   ]
+  },
+  {
+   "id": "zsk/tbcw/设计器模板开发",
+   "path": "ckzl/zsk/tbcw/设计器模板开发.md",
+   "title": "设计器/远程设计/自定义函数类故障模式排错（17 案例融合）",
+   "summary": "设计器排错：自定义函数 jar 放置位置与编译环境（JRE/lib 均不可放、信创 FunctionCall）/ 远程设计心跳与同步 / 信创 ARM glibc / mac 架构 / 配置丢失。17 工单案例融合",
+   "keywords": [
+    "自定义函数",
+    "第三方 jar",
+    "FunctionCall 异常",
+    "远程设计心跳",
+    "glibc 版本",
+    "ARM aarch64",
+    "mac Intel",
+    "glowroot so",
+    "配置丢失",
+    "cpt 模板看不到",
+    "同步 jar",
+    "WebSocket 接入",
+    "JSON 连接"
+   ],
+   "tags": [
+    "设计器",
+    "远程设计",
+    "自定义函数",
+    "jar包",
+    "信创",
+    "案例排错"
+   ],
+   "lines": 74,
+   "sections": [
+    {
+     "title": "# 设计器 / 远程设计 / 自定义函数类故障模式排错",
+     "line": 12
+    },
+    {
+     "title": "## 一、自定义函数",
+     "line": 18
+    },
+    {
+     "title": "## 二、远程设计",
+     "line": 30
+    },
+    {
+     "title": "## 三、设计器环境",
+     "line": 43
+    },
+    {
+     "title": "## 典型案例索引",
+     "line": 59
+    },
+    {
+     "title": "## 邻接",
+     "line": 71
+    }
+   ]
+  },
+  {
+   "id": "zsk/tbcw/超时连接失败",
+   "path": "ckzl/zsk/tbcw/超时连接失败.md",
+   "title": "超时/连接失败类故障模式排错（130 案例融合）",
+   "summary": "超时与连接失败全谱系：WebSocket 转发头缺失/域名访问 / 中间层超时（ELB 60s、Nginx 过短）/ 数据库与存储连接失败（ES 回退 Swift、达梦驱动 customlib）/ 远程设计 11300104 端口与 channel 拦截 / 多层超时叠加（导出 PDF 30min Read timed out）。130 工单案例融合",
+   "keywords": [
+    "超时",
+    "timeout",
+    "timed out",
+    "Connection refused",
+    "socket未连接",
+    "WebSocket 连接失败",
+    "11300104",
+    "Read timed out",
+    "cannot.write.pdf.stream",
+    "Broken pipe",
+    "ELB 60秒",
+    "session_timeout",
+    "kdc连接超时",
+    "GSSAPI",
+    "connection reset"
+   ],
+   "tags": [
+    "超时",
+    "连接失败",
+    "WebSocket",
+    "ELB",
+    "远程设计",
+    "ES",
+    "案例排错"
+   ],
+   "lines": 131,
+   "sections": [
+    {
+     "title": "# 超时 / 连接失败类故障模式排错",
+     "line": 12
+    },
+    {
+     "title": "## 〇、链路分段排查法",
+     "line": 18
+    },
+    {
+     "title": "## 一、WebSocket 连接失败（平台日志 socket未连接/实时内存异常）",
+     "line": 27
+    },
+    {
+     "title": "### 高频根因",
+     "line": 29
+    },
+    {
+     "title": "### 连带陷阱（REPORT-168556）",
+     "line": 41
+    },
+    {
+     "title": "## 二、中间层超时（网关/负载均衡）",
+     "line": 46
+    },
+    {
+     "title": "### ELB 60 秒超时（REPORT-170154）",
+     "line": 48
+    },
+    {
+     "title": "### Nginx 超时配置过短（REPORT-170987）",
+     "line": 52
+    },
+    {
+     "title": "### 网关改写 URL 数据量限制（REPORT-168845）",
+     "line": 55
+    },
+    {
+     "title": "### 多层超时叠加：导出 PDF 间歇超时（REPORT-171042）",
+     "line": 58
+    },
+    {
+     "title": "## 三、数据库/存储连接失败",
+     "line": 64
+    },
+    {
+     "title": "## 四、远程设计连接失败（11300104）",
+     "line": 79
+    },
+    {
+     "title": "## 五、业务超时",
+     "line": 90
+    },
+    {
+     "title": "## 六、环境/网络类速查",
+     "line": 101
+    },
+    {
+     "title": "## 典型案例索引",
+     "line": 113
+    },
+    {
+     "title": "## 邻接",
+     "line": 128
+    }
+   ]
+  },
+  {
+   "id": "zsk/tbcw/部署JVM与license",
+   "path": "ckzl/zsk/tbcw/部署JVM与license.md",
+   "title": "部署/JVM 参数/license 注册类故障模式排错（51 案例融合）",
+   "summary": "部署与注册全谱系：启动类（tools.jar 缺失、QuickEdit 冻结 stdout、服务账户盘符权限、aarch64 架构）/ 注册类（Docker 虚拟网卡 MAC 漂移、加密类重复加载 Pod 重启、lic 放资源目录）/ 驱动上传 customlib / 信创系统库依赖。51 工单案例融合",
+   "keywords": [
+    "fineassist未知异常",
+    "tools.jar",
+    "QuickEdit",
+    "SIGABRT",
+    "注册服务无法启动",
+    "D盘权限",
+    "MAC 漂移",
+    "虚拟网卡",
+    "加密类重复加载",
+    "bes.lic.txt",
+    "aarch64",
+    "libgobject",
+    "setenv nacos",
+    "tomcat-maxPostSize",
+    "flood-stage read-only",
+    "启动慢 59s"
+   ],
+   "tags": [
+    "部署",
+    "JVM",
+    "Tomcat",
+    "license",
+    "注册",
+    "信创",
+    "驱动",
+    "案例排错"
+   ],
+   "lines": 95,
+   "sections": [
+    {
+     "title": "# 部署 / JVM 参数 / license 注册类故障模式排错",
+     "line": 12
+    },
+    {
+     "title": "## 一、启动/部署失败",
+     "line": 18
+    },
+    {
+     "title": "## 二、JVM 参数速查（结合 OOM 组）",
+     "line": 49
+    },
+    {
+     "title": "## 三、license 注册失败",
+     "line": 62
+    },
+    {
+     "title": "## 典型案例索引",
+     "line": 77
+    },
+    {
+     "title": "## 邻接",
+     "line": 92
+    }
+   ]
+  },
+  {
    "id": "zsk/tbcw/附-实体列名值域核对方法论-entity vs entity_code",
    "path": "ckzl/zsk/tbcw/附-实体列名值域核对方法论-entity vs entity_code.md",
    "title": "实体列名与值域错配排查方法论(entity vs entity_code)",
@@ -23557,6 +29155,110 @@
     {
      "title": "## 沉淀建议",
      "line": 63
+    }
+   ]
+  },
+  {
+   "id": "zsk/tbcw/集群负载与会话",
+   "path": "ckzl/zsk/tbcw/集群负载与会话.md",
+   "title": "集群/负载均衡/会话类故障模式排错（102 案例融合）",
+   "summary": "集群与会话全谱系：集群分裂（Full GC 致 41300002、cluster.properties 复制节点 ID 冲突、节点时间不一致）/ Redis（NOAUTH、IP 漂移）/ 会话（大屏长挂载失效、在线人数为 1、会话保持）/ WebSocket 端口协议错配 / 入口端口被第三方占用。102 工单案例融合",
+   "keywords": [
+    "41300002",
+    "集群分裂",
+    "cluster.properties",
+    "节点 ID 冲突",
+    "NOAUTH",
+    "IP 漂移",
+    "会话失效",
+    "在线人数为 1",
+    "会话保持",
+    "ERR_INVALID_HTTP_RESPONSE",
+    "端口占用",
+    "responsetime upstreamtime",
+    "38888",
+    "GSSAPI",
+    "NAT 漏映射",
+    "CLUSTER_MEMBER"
+   ],
+   "tags": [
+    "集群",
+    "负载均衡",
+    "Redis",
+    "会话",
+    "WebSocket",
+    "节点",
+    "案例排错"
+   ],
+   "lines": 124,
+   "sections": [
+    {
+     "title": "# 集群 / 负载均衡 / 会话类故障模式排错",
+     "line": 12
+    },
+    {
+     "title": "## 一、集群分裂 / 节点异常",
+     "line": 18
+    },
+    {
+     "title": "### 全量模板报 41300002（SLA-376369）",
+     "line": 20
+    },
+    {
+     "title": "### 节点身份/状态类",
+     "line": 25
+    },
+    {
+     "title": "## 二、Redis（状态服务器）",
+     "line": 39
+    },
+    {
+     "title": "## 三、会话失效",
+     "line": 51
+    },
+    {
+     "title": "### 大屏长挂载 40-60 分钟会话失效（REPORT-168812）",
+     "line": 53
+    },
+    {
+     "title": "### 其他会话模式",
+     "line": 56
+    },
+    {
+     "title": "## 四、WebSocket / 端口协议",
+     "line": 69
+    },
+    {
+     "title": "### 集群 websocket 连接异常（SLA-375024）",
+     "line": 71
+    },
+    {
+     "title": "### 其他",
+     "line": 75
+    },
+    {
+     "title": "## 五、入口/网关/负载",
+     "line": 82
+    },
+    {
+     "title": "### 「发送的响应无效」ERR_INVALID_HTTP_RESPONSE（SLA-375442）",
+     "line": 84
+    },
+    {
+     "title": "### 首屏 70s vs 链路追踪 1-2s（SLA-366834）",
+     "line": 88
+    },
+    {
+     "title": "### 其他",
+     "line": 92
+    },
+    {
+     "title": "## 典型案例索引",
+     "line": 104
+    },
+    {
+     "title": "## 邻接",
+     "line": 121
     }
    ]
   },

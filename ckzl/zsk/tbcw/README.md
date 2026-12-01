@@ -16,7 +16,8 @@ KB_INDEX: {
       "PageRWorkSheet",
       "AnalyReport"
     ],
-    "summary": "填报开发错误案例索引表：现象→原因→解法，排错时先查此表再搜全库；2026-09-04 夜间批新增静默类专节（历史脚本教训 30 条，其中静默 14 条：XML/SQL 合法≠功能正确）；2026-09-15 夜间批次 批新增误报类专节（fr_check doc-299/template_param 误报面已修复 + 残留真实缺陷判读法）"
+    "summary": "填报开发错误案例索引表：现象→原因→解法，排错时先查此表再搜全库；2026-09-04 夜间批新增静默类专节（历史脚本教训 30 条，其中静默 14 条：XML/SQL 合法≠功能正确）；2026-09-15 夜间批次 批新增误报类专节（fr_check doc-299/template_param 误报面已修复 + 残留真实缺陷判读法）",
+  "version": "FR10/11 通用（基础概念与操作，两版行为一致）"
   }
 -->
 
@@ -26,6 +27,8 @@ KB_INDEX: {
 - [dsl/schema.md](../../kfgj/dsl/schema.md) — 静默类防线：静默类专节「XML 合法 ≠ 功能正确」的第二道闸门思想，在生成侧的落点即该文 §6 guardrails 编译出口闸（G1-G5）。
 
 # ckzl/zsk/tbcw
+
+> **适用版本**：FR10/11 通用（基础概念与操作，两版行为一致）
 
 > 填报报表开发中遇到的错误案例与解决方案归档。
 > 主指南只写正确做法——错误归档在这里。
@@ -197,3 +200,39 @@ L3 复杂 → 全链路（预算：显式声明，分段时间盒）
 
 ---
 > **挂点建议**：ckzl/zsk/tbcw/README.md「相关知识」段之后新增本同名小节（排错入口先经此表，与错误索引表天然衔接）；备选 ckzl/lc/08_技术选型与调试.md §16.2「常见问题」表之前作前置闸。二者取一，建议前者。
+
+
+## Ares Wiki 案例融合专节（2026-11-30 夜批 · 27 文档 / 2498 工单案例）
+
+> 源自 Ares Wiki 真实工单案例按故障模式聚类融合；「症状→根因排序→排查→解法→案例索引」统一结构。
+> 排错先查本索引；旧版错误索引表（下表）保留有效。
+
+| 主题文档 | 域 | 高频关键词 | 案例规模与分流 |
+|---|---|---|---|
+| OOM内存溢出.md | OOM/内存 | OutOfMemoryError、OOM-killer、OOMKilled、die(137)、61300111、Full GC、Xmx、假性高占用 | 168 案例融合·堆内/OS/堆外/保护熔断四层分流 |
+| CPU卡死宕机性能慢.md | 宕机/性能 | hs_err、SIGSEGV、0xc0000006、线程池打满、Lock wait timeout、Log4j2 死锁、Swap | 198 案例融合·崩溃/阻塞/GC/IO 四类宕机 |
+| 登录单点认证.md | 登录/单点 | 登录信息已失效、21300004、CAS、SameSite、cookiePath、30007、fine_username | 223 案例融合·五支判别+集成坑 |
+| 40x访问异常.md | 40x/50x | 404、400、500、502、invalid service、请求头太大、max_allowed_packet、无效的模式名 | 246 案例融合·反代/参数/后端分流 |
+| 白屏空白不显示.md | 白屏/不显示 | 白屏、空白、不显示、模板认证、懒加载、图文消息 | 151 案例融合·页面/数据/布局/终端四层 |
+| 超时连接失败.md | 超时/连接 | timeout、socket未连接、WebSocket、11300104、ELB 60秒、cannot.write.pdf.stream | 130 案例融合·链路分段排查 |
+| 数据集SQL报错.md | 数据集/SQL | 存储过程中间表、数据膨胀、ORA-12520、无效数字、terms 超限、多 Sheet | 167 案例融合·并发隔离与报错速查 |
+| 数据连接驱动.md | 数据连接 | 驱动配套、customlib、GaussDB 200、get pk names failed、IN 查询慢 | 44 案例融合·选型先于驱动 |
+| 导出打印.md | 导出/打印 | 导出乱码、水印消失、后台分页缺行、1920×1080、exportCenter_record | 136 案例融合·按格式分流 |
+| 填报提交入库.md | 填报 | 笛卡尔积、父格、智能提交、显示值、longblob、JobValue | 40 案例融合·值异常与性能 |
+| 参数控件查询.md | 参数/控件 | 传参不生效、查询按钮统一触发、OUT 参数、dashboardCommonQueryConditionLimit | 97 案例融合·作用域与机制边界 |
+| 公式计算值异常.md | 公式/计算 | VALUE 命名冲突、组内累计、week 年周数、明细汇总共存、EVAL | 84 案例融合·依赖链与口径 |
+| 样式显示与乱码.md | 样式/乱码 | 乱码、字体缺失、整页模糊、冻结错位、remoteEvaluate 转义 | 41 案例融合·乱码四源 |
+| 图表联动钻取.md | 图表/地图 | 场景地图、memory access out of bounds、左右合并空值、分享优先级 | 40 案例融合·地图与仪表板 |
+| frm决策报表与FVS.md | frm/FVS | FVS、RTSP、Invalid data found、JS API 不兼容、功能覆盖差异、Chrome 依赖 | 99 案例融合·视频/迁移/移动端 |
+| 移动端APP.md | 移动端 | 钉钉风控、WAF 注入、行式引擎、DOM 卡顿、零信任扫码 | 40 案例融合·三端集成 |
+| 集群负载与会话.md | 集群/会话 | 41300002、cluster.properties、NOAUTH、IP 漂移、会话失效、ERR_INVALID_HTTP_RESPONSE | 102 案例融合·分裂/Redis/会话 |
+| 定时调度邮件.md | 调度/邮件 | SMTP 并发、450 too much recipient、任务已删除、JobKey、抽数缓存时序 | 64 案例融合·三支分诊 |
+| 升级兼容与插件.md | 升级/插件 | PUT 请求被禁、数据库名与模式名、QuartzJobDetail、商城打不开、minio 备份 | 93 案例融合·外接库迁移高频 |
+| 部署JVM与license.md | 部署/注册 | tools.jar、QuickEdit、MAC 漂移、加密类重复加载、flood-stage | 51 案例融合·启动与注册 |
+| 磁盘日志LogDB.md | 磁盘/日志 | .trash 回收站、DEBUG 日志、logdb 历史在内置库、码值映射、sqlTime 负值 | 34 案例融合·占用溯源 |
+| 安全漏洞加固.md | 安全 | 版本窗口、误报、webshell、Tika 残留、ES 公网、点击劫持 | 31 案例融合·三步法 |
+| iframe嵌入跨域与HTTPS.md | 嵌入/证书 | sandbox、PKIX、UNTRUSTED、307、跨域打印、jTDS | 34 案例融合·先排 sandbox |
+| FineDB数据库锁.md | FineDB | fine_soft_data、fine_dep_role、锁获取失败、db.properties 覆写 | 17 案例融合·脏数据四查 |
+| 设计器模板开发.md | 设计器 | 自定义函数 jar、FunctionCall、远程设计心跳、glibc、WebSocket 接入 | 17 案例融合·编译与环境 |
+| BI与FDL交集.md | BI/FDL | 抽数缓存、cube 回滚、bi-engine-master、科学计数法、多语言撞名 | 25 案例融合·仅 FR 交集 |
+| 权限鉴权.md | 权限 | FINE_AUTHORITY 查不到、fp_authority、role_template、软删除表、无权限误判 | 106 案例融合·直查陷阱与脏数据四查 |

@@ -23,7 +23,7 @@ KB_INDEX: {
 - 画布背景 `#f5f5f5`
 - **画布三处一致**（否则被撑大）：body Size / absBody Bounds / DesignResolution 三者一致
 - **全局字体**：微软雅黑（Microsoft YaHei）；标题 12 号、正文 9 号
-  - FRFont 换算：`size=72` → 12pt（标题）；`size=54` → 9pt（正文/图例/标签）
+  - 🔴 FRFont size 单位实证（2026-11-23 渲染层）：**px = size/6**——72→12px=9号、90→15px≈小四、54→9px≈小七（**旧版"size=54→9pt"是错的，9号=72**）；标签字体渲染在 `<PRE class="fr-label">` 的 inline font
 
 ### 1.2 配色（定稿）
 | 角色 | 色值 |
