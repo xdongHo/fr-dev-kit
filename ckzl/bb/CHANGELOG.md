@@ -13,6 +13,14 @@ KB_INDEX: {
 > 本文件管**能力面变更**（新增/变更/废弃/兼容声明/实验能力），每版一节，节标题用日期版号。
 > 版本号规则：v<大版本>-<YYYYMMDD>；实验能力连续两个版本无变更且通过周体检 → 转 stable。
 
+## v3.3-20261201 (2026-12-01)
+
+隐私治理：营销成品图移出套件，随人走不随套件走。
+
+### Changed
+- **5 张营销成品图移出 git 入库面**（`scwj/营销素材/成品图/` → `%USERPROFILE%\.fr_dev_kit\marketing\成品图\`）：图含境外 AI 品牌词与群号，按"个人营销资产不随套件分发"归用户目录；`.gitignore` 固化 `scwj/营销素材/成品图/`；README 主页删除 5 处图片引用（图前文字简述保留，口语化说明不受影响）
+- **隐私盘点收口三件**：① 57 个知识改写备份 `.bak_v`（frwd 29 + tbcw 28）迁 `%USERPROFILE%\.fr_dev_kit\backup\kb_bak_20261201\`，`.gitignore` 加 `*.bak_v` 兜底；② `kfgj/_runs/` 历史运行痕迹（webprobe/locks/tasks）迁 `%USERPROFILE%\.fr_dev_kit\runs\`，套件内目录删除（probe.py 本就默认写用户目录，仅回退时用）；③ `ckzl/frapi/ex/实践测试/` 19 个 `.class` 编译产物移出入库，`.java` 源码 12 篇保留
+
 ## v3.3-20261119 (2026-11-19)
 
 官方 FR skill 包（finereport-template-engineer）对比借鉴落地的三件套 + RowData 编码逆向实证。

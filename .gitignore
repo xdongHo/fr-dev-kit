@@ -11,10 +11,12 @@ node_modules/
 .zcode/
 .zcodeignore
 kfgj/_runs/
+*.bak_v
 
 # ---- 本地底稿/私有（不入库：营销底稿/申诉话术/演示稿/改造测试产物）----
 scwj/营销素材/html/
 scwj/营销素材/GitHub推广方案/
+scwj/营销素材/成品图/
 scwj/营销素材/申诉话术.md
 scwj/营销素材/能力与商业价值描述.md
 scwj/mb/demo34改造测试_*/
