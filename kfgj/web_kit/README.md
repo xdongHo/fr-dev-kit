@@ -162,3 +162,24 @@ frm 全树遍历同时标记 wrap=chart(子树含 Chart 类), 供 title 检查�
 
 实测基线: AMP_工厂级.frm — 分类 7 类/9 控件(图表2/标题容器2/编辑器/按钮), chart_list 运行期 4 图全加载,
 exit=0。FSV报表复刻 — 2 类/66 控件, exit=0。
+
+
+## container_layout — 通过容器名获取布局(XML×DOM 对照, 2026-12-02)
+
+设计与布局测试收尾用。给容器控件名(canvas_sc/多维度明细/cardlayout0_c/tabpane0/rHIframeN...),
+输出 XML 设计态 BoundsWidget + 浏览器渲染态 rect + 逐轴缩放比, 定位自适应/裁切/空白断点。
+
+用法:
+  python container_layout.py <frm|cptx|URL> --names canvas_sc cardlayout0_c rHIframe0
+        [--params para_bu=BU1 ...] [--query] [--wait 6000] [--chain] [--list] [--viewport 1280x720]
+  --list 仅列模板全部容器名(中文业务名常在无 DOM id 包装件上, 先 list 再查内层引擎名)
+  --query 点「查询」(查询前不显示页必用; 必选参数用 --params 预填, 否则中心区空壳)
+  --chain 输出容器祖先链(form→body→画布→卡片→tabfit→iframe)
+
+定位顺序: id 前缀大写(cardlayout0_c→CARDLAYOUT0_C) → widgetName 属性 → 类名启发(取面积最大)。
+报告 ~/.fr_dev_kit/runs/containerlayout/<ts>/report.md; 退出码 0/2/1 同 fr_check。
+登录复用 kit_core.login_jsonp(JSONP, admin)。
+
+引擎背景(SEAL-20261202_1215-e6c4 实证): frm 绝对画布子件渲染 = 子件XML×容器/(canvas_sc
+BoundsAttr×ResolutionScalingAttr) 逐轴独立; canvas_sc XML=缩放分母、Center <Size>=自适应设计盒。
+实测样例: 年度对比-OEM.frm canvas_sc 1.310/1.091、多维度明细 1.113/0.925、rHIframe0 1.319/1.090。

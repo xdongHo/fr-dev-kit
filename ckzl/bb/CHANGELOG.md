@@ -13,6 +13,14 @@ KB_INDEX: {
 > 本文件管**能力面变更**（新增/变更/废弃/兼容声明/实验能力），每版一节，节标题用日期版号。
 > 版本号规则：v<大版本>-<YYYYMMDD>；实验能力连续两个版本无变更且通过周体检 → 转 stable。
 
+## v3.3-20261202 (2026-12-02)
+
+frm 画布布局调试收尾工具：通过容器组件名做 XML 设计态 × DOM 渲染态布局对照。
+
+### Added
+- `kfgj/web_kit/container_layout.py`：给容器控件名（canvas_sc / cardlayout0_c / tabpane0 / rHIframeN / 中文业务名包装件），输出 ① XML 设计态 BoundsWidget（x/y/w/h+控件类）② 浏览器渲染态 rect+关键 inline style ③ 逐轴缩放比（DOM/XML）——定位自适应/裁切/空白断点。定位顺序：id 前缀大写 → widgetName 属性 → 类名启发（多命中取面积最大）；--list 先列全部容器名、--query 点「查询」、--chain 祖先链、--params/--viewport/--wait 可选。报告写 `~/.fr_dev_kit/runs/containerlayout/<ts>/report.md`，退出码 0/2/1 对齐 fr_check。引擎背景（SEAL-20261202_1215-e6c4 实证）：frm 绝对画布子件渲染 = 子件XML×容器/(canvas_sc BoundsAttr×ResolutionScalingAttr) 逐轴独立；canvas_sc XML=缩放分母、Center <Size>=自适应设计盒，两者勿随意改
+- `kfgj/web_kit/README.md` 新增 container_layout 章节（用法/定位顺序/引擎背景/实测样例三组缩放比）；jcxt 检索索引同步重建（_kb_index/_tree_index/_kb_fts，FTS 库不入库）
+
 ## v3.3-20261201 (2026-12-01)
 
 隐私治理：营销成品图移出套件，随人走不随套件走。

@@ -1,11 +1,11 @@
 # 知识库索引 — 由 kfgj/sync_kb_index.py 自动生成，请勿手动编辑
-# 最后同步: 2026-12-01 15:12:16
+# 最后同步: 2026-12-02 20:39:48
 # 大模型读取此文件来定位知识，不要直接读取细节文件
 
-version: "2026-12-01"
+version: "2026-12-02"
 total_files: 579
-total_lines: 91035
-total_bytes: 6972755
+total_lines: 91064
+total_bytes: 6975436
 
 stages:
   .zcode: 1
@@ -51,7 +51,7 @@ nodes:
     title: "FR Dev Kit → ZCode 插件（完整 MCP App）开发方案 v0.1.0"
     stage: .zcode
     tags: []
-    keywords: ["Dev", "App", "完整", "MCP", "ZC"]
+    keywords: ["Dev", "MCP", "完整", "ZC", "插件"]
     summary: "把套件封装为 ZCode 插件 **fr-dev-kit**：stdio MCP 服务器暴露 15 个核心工具（+2 个面板支撑工具），并带持久 UI 面板「F"
     lines: 99
 
@@ -59,7 +59,7 @@ nodes:
     title: "AGENTS.md — FR 报表模板开发工具包（comm 版）"
     stage: root
     tags: []
-    keywords: ["版", "报表模板开发工具包", "AGENTS", "FR"]
+    keywords: ["AGENTS", "FR", "报表模板开发工具包", "版"]
     summary: "1. **初始化用户环境**：`python kfgj/init_user_env.py` —— 检测 `%USERPROFILE%\\.fr_dev_kit\\`"
     lines: 217
 
@@ -77,14 +77,14 @@ nodes:
     tags: ["补头20260929"]
     keywords: ["kfgj", "ckzl", "jcxt", "AGENTS", "evals", "key"]
     summary: "> 本文件管**能力面变更**（新增/变更/废弃/兼容声明/实验能力），每版一节，节标题用日期版号。 > 版本号规则：v<大版本>-<YYYYMMDD>；实验能力连续两个版本无变更且通过周体检 → 转 stable。"
-    lines: 223
+    lines: 231
     has_kb_index: true
 
   - path: "ckzl/bb/外部依赖与归档声明.md"
     title: "外部依赖与归档声明（开源版）"
     stage: ckzl
     tags: []
-    keywords: ["开源版", "外部依赖与归档声明"]
+    keywords: ["外部依赖与归档声明", "开源版"]
     summary: "KB_INDEX: 外部依赖与归档声明 — 开源版哪些引用指向套件外的历史工作区"
     lines: 45
 
@@ -344,7 +344,7 @@ nodes:
     title: "FineReport 典型 DEMO 模板库（CPT）"
     stage: ckzl
     tags: []
-    keywords: ["典型", "CPT", "Report", "模板库", "Fine"]
+    keywords: ["DEMO", "Report", "典型", "模板库", "Fine"]
     summary: "34 个高覆盖率的普通报表 `.cpt` 样板，按能力域分组，每个独占一类高频能力、彼此不重叠，覆盖模板制作约 80% 的常见需求。"
     lines: 205
 
@@ -4744,7 +4744,7 @@ nodes:
     title: "evals/ — fr_dev_kit 内部评估集（CAR-019 起步版，2026-09-06）"
     stage: kfgj
     tags: []
-    keywords: ["CAR", "起步版", "内部评估集"]
+    keywords: ["起步版", "内部评估集", "CAR"]
     summary: "毕业制是活的流水：新功能上线先立 capability 条目，稳定后转 regression；评估集只增不删（见 §4）。"
     lines: 125
 
@@ -4792,7 +4792,7 @@ nodes:
     title: "A（W915 全链好链夹具）"
     stage: kfgj
     tags: []
-    keywords: ["A", "W", "全链好链夹具"]
+    keywords: ["全链好链夹具", "W", "A"]
     summary: "全部链接有效: [b](b.md) 与 [子目录 c](sub/c.md)，无断链。"
     lines: 3
 
@@ -4951,7 +4951,7 @@ nodes:
     title: "SN-10 生成物断言与目标环境实测"
     stage: pipeline-node
     tags: ["标准节点", "自测", "XML断言", "像素采样"]
-    keywords: ["SN", "生成物断言与目标环境实测"]
+    keywords: ["生成物断言与目标环境实测", "SN"]
     summary: "生成物验证标准节点：XML良构+嵌套层级断言+魔数校验+截图像素采样/双客户端实测，拦截复发链 P07 及 P12/P22(半)。"
     lines: 34
     has_kb_index: true
@@ -5151,7 +5151,7 @@ nodes:
     tags: ["补头20260929"]
     keywords: ["probe", "runtime", "console", "URL", "pageerror", "error"]
     summary: "# web_kit — WebKit 页面快速体检（FineReport 10 运行期）"
-    lines: 165
+    lines: 186
     has_kb_index: true
 
   - path: "kfgj/web_kit/tests/README.md"
@@ -5229,7 +5229,7 @@ nodes:
     title: "FR Dev Kit 工具编排（MCP）"
     stage: plugins
     tags: []
-    keywords: ["Dev", "MCP", "FR", "Kit", "工具编排"]
+    keywords: ["Dev", "MCP", "工具编排", "Kit", "FR"]
     summary: "name: fr-dev-kit"
     lines: 42
 
