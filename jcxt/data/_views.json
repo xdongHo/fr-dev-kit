@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-09-29 16:58:14",
- "tree_generated_at": "2026-09-29 16:58:14",
- "page_count": 218,
+ "generated_at": "2026-12-02 21:43:15",
+ "tree_generated_at": "2026-12-02 21:43:15",
+ "page_count": 277,
  "ref_scan": {
-  "sources": 219,
-  "links_resolved": 509,
-  "pages_referenced": 170
+  "sources": 278,
+  "links_resolved": 511,
+  "pages_referenced": 171
  },
  "views": {
   "scenario_ops": {
@@ -15,7 +15,7 @@
    "desc": "部署/集群/性能/权限/调度/备份/监控/升级/迁移与运行期治理",
    "rules_summary": "目录前缀×4；显式路径×3；元数据正则/部署|集群|性能优化|权限|定时调度|备份|监控|升级|迁移|平台配置",
    "external": [],
-   "count": 49,
+   "count": 65,
    "pages": [
     {
      "id": "gf/jcfz",
@@ -43,7 +43,7 @@
      "path": "ckzl/gf/铁律速查.md",
      "title": "全局铁律速查（A-K核心档 + L-AH专项档）",
      "summary": "全局铁律唯一权威正文（自 FR_HEADLESS_GUIDE.md 拆出 2026-09-29）：A-K 核心档每任务必读 + L-AH 专项档按主题命中；主路由保留分节速查目录",
-     "lines": 402
+     "lines": 403
     },
     {
      "id": "lc/00_需求分析流水线",
@@ -148,7 +148,7 @@
      "path": "ckzl/lc/fr11_knowledge/README.md",
      "title": "FR11 知识库索引（2289 篇离线文档 → 21 篇笔记）",
      "summary": "FR11 离线文档（D:\\fr11_docs，2289 篇 doc-view HTML）解析重建的 21 篇知识笔记索引：15 分类 + 5 专题补充 + 本索引。",
-     "lines": 77
+     "lines": 76
     },
     {
      "id": "lc/fr11_knowledge/deploy-cluster部署集群/SKILL",
@@ -326,11 +326,46 @@
      "lines": 40
     },
     {
+     "id": "zsk/frwd/FVS功能属性与交互配方",
+     "path": "ckzl/zsk/frwd/FVS功能属性与交互配方.md",
+     "title": "FVS 功能属性与交互配方（官方帮助文档融合）",
+     "summary": "FVS 功能属性与交互全配方：模板级（平滑过渡/组件动画/加载效果/性能模式/计算缓存/定时刷新/离屏控制）、组件级（数据推送刷新/仅刷新数据/素材点九图填充/样式属性）、交互配方（点击联动/显示隐藏/三维弹出框与视角/动态轮播折线条形图/动态折叠树/表格排序分栏/跳转事件/移动端画布）。融合 ares_wiki 官方帮助文档 32 页。",
+     "lines": 160
+    },
+    {
+     "id": "zsk/frwd/图表交互与接口配方",
+     "path": "ckzl/zsk/frwd/图表交互与接口配方.md",
+     "title": "图表交互与接口配方（官方帮助文档融合）",
+     "summary": "FR 图表交互全配方：交互属性六项（工具栏/动画/坐标轴翻转/缩放/监控刷新/超链）、联动钻取索引（联动图表/单元格/悬浮窗/网络报表/不同报表）、条件显示（分类数组/汇总字段值/透明配色）、JS 接口族（获取图表/切换/刷新/排序/导出/轮播/地图缩放）、特效配方（闪烁/图片填充/标记点）。融合 ares_wiki 官方帮助文档 35+ 页。",
+     "lines": 156
+    },
+    {
+     "id": "zsk/frwd/平台管理与运维核心",
+     "path": "ckzl/zsk/frwd/平台管理与运维核心.md",
+     "title": "平台管理与运维核心（官方帮助文档融合）",
+     "summary": "FR 平台管理与运维核心：FineDB 数据库（简介/表结构/fine_conf_entity 可视化与填报修改/配置信息存储表）、外接数据库六库配置与常见问题、服务器配置（基本/数据源/图表预定义样式/phantomjs）、LogDB 日志库（表结构/定时抽取/日志同步插件）、WebSocket 端口方案（单机/集群/容器/HTTPS）。融合 ares_wiki 官方帮助文档「管理平台应用」34 页。",
+     "lines": 153
+    },
+    {
+     "id": "zsk/frwd/性能优化配方手册",
+     "path": "ckzl/zsk/frwd/性能优化配方手册.md",
+     "title": "性能优化配方手册（官方帮助文档融合）",
+     "summary": "FR 性能优化全链路配方：取数优化（SQL 下推/动态参数注入/视图存储过程）、计算优化（空白格/隐藏行列/合并格/条件属性节制）、新计算引擎（适用范围/计算属性/冻结折叠树）、行式引擎层式报表与分页 SQL、缓存（结果缓存/查询缓存/ehcache 路径）、服务器（内存/线程/并发）、排查方法链与性能插件。融合 ares_wiki 官方帮助文档 56 页。",
+     "lines": 167
+    },
+    {
      "id": "zsk/qdjk/references/前端交互指南_3_问题与高级主题",
      "path": "ckzl/zsk/qdjk/references/前端交互指南_3_问题与高级主题.md",
      "title": "FR前端交互指南 3/3：常见交互问题排查与高级主题（.frm 对比/Web 事件/挂载点/权限参数/跨域/图表插件协议）",
      "summary": "FineReport 前端交互高级实现指南第 3/3 页：常见交互问题与解决方案（事件不触发/控件操作/样式/超链/图表前端坑）、高级主题（决策报表 .frm vs 普通报表 .cpt、Web 事件名全集、JS 挂载点、内置权限参数、跨域 iframe 调 FR JS、图表插件前端协议）——原指南五~六章",
      "lines": 152
+    },
+    {
+     "id": "zsk/tbcw/40x访问异常",
+     "path": "ckzl/zsk/tbcw/40x访问异常.md",
+     "title": "40x/50x 访问异常类故障模式排错（246 案例融合）",
+     "summary": "404/400/500/502 全谱系：反代路径前缀不一致致登录循环+静态资源 404（多层 nginx/X-Forwarded-Prefix/sub_filter）/ 请求头太大 400（长参数+Tomcat server.xml）/ 数据库侧 400（max_allowed_packet）/ 502（达梦库名模式名不一致）/ 升级后预览链接全挂（11.5.9 模板认证收紧+CAS invalid service）。246 工单案例融合",
+     "lines": 141
     },
     {
      "id": "zsk/tbcw/CPT全部打开提示无法查看该页面排查",
@@ -340,6 +375,27 @@
      "lines": 27
     },
     {
+     "id": "zsk/tbcw/CPU卡死宕机性能慢",
+     "path": "ckzl/zsk/tbcw/CPU卡死宕机性能慢.md",
+     "title": "CPU 卡死/宕机/性能慢类故障模式排错（198 案例融合）",
+     "summary": "FR/BI 卡死与宕机全谱系：JVM 原生崩溃（损坏字体/j2v8 SIGSEGV）/ 进程无声消失（SSH 启动/OOM-killer）/ 线程池打满（数据库锁等待、健康检查阻塞 FineDB、SFTP GSSAPI、Redis 后 session 转发）/ 长时间 Full GC（关 Swap）/ 环境 IO 阻塞（磁盘、日志死锁、Swift 备份）/ 业务放大（接口高频调用、模板堵塞）。198 工单案例融合",
+     "lines": 173
+    },
+    {
+     "id": "zsk/tbcw/FineDB数据库锁",
+     "path": "ckzl/zsk/tbcw/FineDB数据库锁.md",
+     "title": "FineDB/配置库/锁类故障模式排错（17 案例融合）",
+     "summary": "FineDB 与配置库排错：软删除表 fine_soft_data 唯一约束/主键冲突（用户同步高频）/ fine_dep_role 脏数据 NPE / FineDB 锁获取失败（内置库重复部署）/ ops 覆写 db.properties 密码不一致 / 连接池被占满。17 工单案例融合",
+     "lines": 79
+    },
+    {
+     "id": "zsk/tbcw/frm决策报表与FVS",
+     "path": "ckzl/zsk/tbcw/frm决策报表与FVS.md",
+     "title": "frm 决策报表/FVS 大屏类故障模式排错（99 案例融合）",
+     "summary": "frm/FVS 全谱系：视频监控（RTSP/HLS 流地址有效期/网络重定向/流媒体插件）/ FRM→FVS 迁移差异（JS API 适配+功能覆盖清单）/ 移动端 WebView 与折叠屏 / 定时调度环境依赖（Chrome 系统库）/ 长挂载浏览器 OOM。99 工单案例融合",
+     "lines": 120
+    },
+    {
      "id": "zsk/tbcw/公式函数不存在-no function found",
      "path": "ckzl/zsk/tbcw/公式函数不存在-no function found.md",
      "title": "公式函数不存在致no function found刷屏分析",
@@ -347,11 +403,67 @@
      "lines": 114
     },
     {
+     "id": "zsk/tbcw/升级兼容与插件",
+     "path": "ckzl/zsk/tbcw/升级兼容与插件.md",
+     "title": "升级/迁移/插件类故障模式排错（93 案例融合）",
+     "summary": "升级迁移与插件全谱系：外接库迁移失败高频（信创 PUT/DELETE 被禁转 POST 插件、达梦库名=模式名、Kingbase 空串按 NULL、OceanBase 换驱动）/ 升级兼容（Quartz 脏数据、拆表 ID 变化、2 分钟断开）/ 插件商城与云端连接 / OPS 备份迁移。93 工单案例融合",
+     "lines": 117
+    },
+    {
+     "id": "zsk/tbcw/安全漏洞加固",
+     "path": "ckzl/zsk/tbcw/安全漏洞加固.md",
+     "title": "安全漏洞/加固类故障模式排错（31 案例融合）",
+     "summary": "安全漏洞排错三步：版本窗口核对（JAR 构建日期 vs 修复边界）→ 分辨产品/三方组件/残留容器 → 确认受影响则升级+加固。误报高发（旧容器 jar、Tomcat 阈值、无关组件）。31 工单案例融合",
+     "lines": 100
+    },
+    {
+     "id": "zsk/tbcw/定时调度邮件",
+     "path": "ckzl/zsk/tbcw/定时调度邮件.md",
+     "title": "定时调度/邮件推送类故障模式排错（64 案例融合）",
+     "summary": "定时调度与邮件推送全谱系：邮件不达（SMTP 并发限制名单会变、450 收件人上限、WAF 拦截、集群密码未保存）/ 任务不触发（提示已删除=db.properties 缺参、残留 JobKey、Redis 锁）/ 推送内容异常（显示成功没收到=宕机中断、附件空=参数默认值）。64 工单案例融合",
+     "lines": 102
+    },
+    {
+     "id": "zsk/tbcw/权限鉴权",
+     "path": "ckzl/zsk/tbcw/权限鉴权.md",
+     "title": "权限/鉴权/授权类故障模式排错（106 案例融合）",
+     "summary": "权限鉴权全谱系：权限表直查陷阱（FINE_AUTHORITY 查不到≠无权限、BI 用 fp_authority 勿硬拼）/ fine 表脏数据四查（soft_data/user_role_middle/dep_role/null 空串）/ 授权文件（容器私有云重复占用、共用文件服务器覆盖）/ 用户同步与权限丢失。106 工单案例融合",
+     "lines": 112
+    },
+    {
+     "id": "zsk/tbcw/登录单点认证",
+     "path": "ckzl/zsk/tbcw/登录单点认证.md",
+     "title": "登录/单点/认证类故障模式排错（223 案例融合）",
+     "summary": "登录态与单点集成排错：登录失效五支判别（绝对过期/单一登录踢出/httpOnly/cookiePath/samesite，先看 token exp 再落支）/ 21300004 两层根因（反代丢 Authorization + 模板内操作不刷新 token）/ CAS 与域名转发 Cookie 属性 / lic 注册兜底文案三分诊 / 30007 授权上限两条路 / iframe 第三方 Cookie iOS 限制。223 工单案例融合",
+     "lines": 152
+    },
+    {
+     "id": "zsk/tbcw/白屏空白不显示",
+     "path": "ckzl/zsk/tbcw/白屏空白不显示.md",
+     "title": "白屏/空白/不显示类故障模式排错（151 案例融合）",
+     "summary": "白屏空白全谱系：先分「页面级白屏（认证/插件/代理拦截）vs 数据级无数据（SQL/权限/懒加载）vs 布局级空白（冻结+占位/自适应）vs 终端级（钉钉图文消息/信创浏览器）」。151 工单案例融合",
+     "lines": 132
+    },
+    {
+     "id": "zsk/tbcw/部署JVM与license",
+     "path": "ckzl/zsk/tbcw/部署JVM与license.md",
+     "title": "部署/JVM 参数/license 注册类故障模式排错（51 案例融合）",
+     "summary": "部署与注册全谱系：启动类（tools.jar 缺失、QuickEdit 冻结 stdout、服务账户盘符权限、aarch64 架构）/ 注册类（Docker 虚拟网卡 MAC 漂移、加密类重复加载 Pod 重启、lic 放资源目录）/ 驱动上传 customlib / 信创系统库依赖。51 工单案例融合",
+     "lines": 95
+    },
+    {
      "id": "zsk/tbcw/附-实体列名值域核对方法论-entity vs entity_code",
      "path": "ckzl/zsk/tbcw/附-实体列名值域核对方法论-entity vs entity_code.md",
      "title": "实体列名与值域错配排查方法论(entity vs entity_code)",
      "summary": "视图里 entity=中文厂名、entity_code=编码两列并存，权限门/层级过滤拿名字字段比编码值→恒不匹配→扩展行全空白且零报错；沉淀'空白列五步定位法'与'过滤条件两侧列名-值域核对表'方法论（2026-09-06 示例实际表 ds_cr_lta/pact 102 处引用空白实战）；供主控裁决单独成条或并入 DSColumn悬空数据集引用.md",
      "lines": 65
+    },
+    {
+     "id": "zsk/tbcw/集群负载与会话",
+     "path": "ckzl/zsk/tbcw/集群负载与会话.md",
+     "title": "集群/负载均衡/会话类故障模式排错（102 案例融合）",
+     "summary": "集群与会话全谱系：集群分裂（Full GC 致 41300002、cluster.properties 复制节点 ID 冲突、节点时间不一致）/ Redis（NOAUTH、IP 漂移）/ 会话（大屏长挂载失效、在线人数为 1、会话保持）/ WebSocket 端口协议错配 / 入口端口被第三方占用。102 工单案例融合",
+     "lines": 124
     },
     {
      "id": "zsk/xtgt/patterns/复杂模板改造协议",
@@ -369,7 +481,7 @@
    "desc": "从零建模板：流程A/F 全链路（需求判定→数据建模→参数面板→主体样式→填报→Web 呈现）",
    "rules_summary": "目录前缀×3；显式路径×3；路径正则/^lc/0[0-6]_；元数据正则/流程A|流程F",
    "external": [],
-   "count": 55,
+   "count": 57,
    "pages": [
     {
      "id": "gf/bjys",
@@ -461,6 +573,20 @@
      "title": "ckzl/hbfa(报表骨架库)",
      "summary": "60套可视化报表骨架(cpt20+frm自适应20+frm绝对20)+配置JSON:agent开发可视化报表/图表/驾驶舱时从此选骨架,标题用表格/标题栏承载(非图表自身标题)",
      "lines": 158
+    },
+    {
+     "id": "hbfa/官方demo34/README",
+     "path": "ckzl/hbfa/官方demo34/README.md",
+     "title": "官方demo34(能力域样板库)",
+     "summary": "34个官方能力域样板cpt(全部降版本至xmlVersion=20170720/10.0.0,FR10/11均可开)+1分组骨架:做普通报表先按路由表找样板复制改写,不从零拼XML;内置数据样板免连接直接预览",
+     "lines": 72
+    },
+    {
+     "id": "hbfa/官方demo34/官方demo-catalog",
+     "path": "ckzl/hbfa/官方demo34/官方demo-catalog.md",
+     "title": "官方demo-catalog",
+     "summary": "",
+     "lines": 204
     },
     {
      "id": "lc/00_需求分析流水线",
@@ -932,7 +1058,7 @@
    "desc": "报错排查：tbcw 错误案例全库 + 调试方法 + 无头铁律",
    "rules_summary": "目录前缀×1；显式路径×4；元数据正则/报错|排查|排错；标签∈['错误案例']",
    "external": [],
-   "count": 23,
+   "count": 60,
    "pages": [
     {
      "id": "gf/FR_HEADLESS_GUIDE",
@@ -1019,11 +1145,88 @@
      "lines": 40
     },
     {
+     "id": "zsk/frwd/填报JS交互与性能排障",
+     "path": "ckzl/zsk/frwd/填报JS交互与性能排障.md",
+     "title": "填报JS交互与性能排障（官方帮助文档融合）",
+     "summary": "FR 填报 JS 交互配方集：填报 JS 接口索引、插入删除行族（限制行数/动态行/自动序号/固定末行）、控件控制族（只能填一次/长度/全选/焦点）、提交控制族（防重复/时间段/逻辑删除/后台提交）、联动自动匹配、页面交互（复制粘贴/刷新父页面/关闭窗口）；填报性能四类问题（加载慢/控件卡顿/校验慢/按钮过多）与报错代码速查表。融合 ares_wiki 官方帮助文档 60+ 页。",
+     "lines": 173
+    },
+    {
+     "id": "zsk/frwd/填报校验与Excel导入",
+     "path": "ckzl/zsk/frwd/填报校验与Excel导入.md",
+     "title": "填报校验与Excel导入（官方帮助文档融合）",
+     "summary": "FR 填报校验三层体系（内置公式/控件规则/自定义类）+ 数据库对比与重复校验配方 + Excel 导入三方案（普通/标记/逻辑导入插件）与导入报错速查（413/精度/错位/标题识别）。融合 ares_wiki 官方帮助文档 25+ 页。",
+     "lines": 152
+    },
+    {
+     "id": "zsk/frwd/导出配方手册",
+     "path": "ckzl/zsk/frwd/导出配方手册.md",
+     "title": "导出配方手册（官方帮助文档融合）",
+     "summary": "FR 导出全场景配方：URL 导出 format/extype 对照表与 sessionID 参数导出、Excel 三种导出方式与导出属性（隐藏行列/水印/保护/公式保留）、Word/PDF/图片/CSV 导出要点、导出重命名五种方法、大数据集导出（directExportToExcel/行式引擎/插件）、批量导出、导出效果与预览不一致排查清单。融合 ares_wiki 官方帮助文档 45+ 页。",
+     "lines": 241
+    },
+    {
+     "id": "zsk/frwd/性能优化配方手册",
+     "path": "ckzl/zsk/frwd/性能优化配方手册.md",
+     "title": "性能优化配方手册（官方帮助文档融合）",
+     "summary": "FR 性能优化全链路配方：取数优化（SQL 下推/动态参数注入/视图存储过程）、计算优化（空白格/隐藏行列/合并格/条件属性节制）、新计算引擎（适用范围/计算属性/冻结折叠树）、行式引擎层式报表与分页 SQL、缓存（结果缓存/查询缓存/ehcache 路径）、服务器（内存/线程/并发）、排查方法链与性能插件。融合 ares_wiki 官方帮助文档 56 页。",
+     "lines": 167
+    },
+    {
+     "id": "zsk/frwd/打印与分页配方",
+     "path": "ckzl/zsk/frwd/打印与分页配方.md",
+     "title": "打印与分页配方（官方帮助文档融合）",
+     "summary": "FR 打印全方式与分页配方：零客户端/本地软件打印（FinePrint）对比与配置、静默打印、批量打印（多模板多参数页码独立）、服务器端打印 JS 接口、打印偏移/水印/套打/鉴权、打印信息入库、打印故障排查、分页报表（重复标题行/强制分页/页码参数）。融合 ares_wiki 官方帮助文档 19+ 页。",
+     "lines": 155
+    },
+    {
+     "id": "zsk/frwd/报表形态全景与扩展应用",
+     "path": "ckzl/zsk/frwd/报表形态全景与扩展应用.md",
+     "title": "报表形态全景与扩展应用（官方帮助文档融合）",
+     "summary": "FR 报表形态全景与扩展应用：报表类型（普通/聚合）、三种预览模式、数据列属性基础（父子格/显示方式/格式/过滤）、分组族（交叉/按段/归并/相邻连续/自定义公式）、多数据源、分栏五式、行式报表、树结构与折叠树、HTML 显示、数据预警、Word 报告、主子报表、单元格数据展示配方、错误代码汇总与排错。融合 ares_wiki 官方帮助文档「报表应用」区 90+ 页。",
+     "lines": 172
+    },
+    {
+     "id": "zsk/frwd/排序配方手册",
+     "path": "ckzl/zsk/frwd/排序配方手册.md",
+     "title": "排序配方手册（官方帮助文档融合）",
+     "summary": "FR 排序三法（SQL/高级/扩展后）选型与配方：性能对比与场景覆盖表、扩展后排序 11.0.3 新语法（主要/次要排列序+表头区域）、点击表头动态排序、组内互不干扰、横向扩展列排序、拼音/汉字数字/自定义序列排序、排序箭头、FAQ 速查。融合 ares_wiki 官方帮助文档 31 页。",
+     "lines": 156
+    },
+    {
+     "id": "zsk/frwd/数据连接与连接池",
+     "path": "ckzl/zsk/frwd/数据连接与连接池.md",
+     "title": "数据连接与连接池（官方帮助文档融合）",
+     "summary": "FR 数据连接全链路配方：JDBC/JNDI 双路连接步骤、连接池 druid 参数全表（maxActive/fetchsize/校验语句）与池满排查、Kerberos 认证配置、SSH 隧道连云库、MySQL/Oracle/SQL Server/通用连接故障速查表。融合 ares_wiki 官方帮助文档 25+ 页。",
+     "lines": 239
+    },
+    {
+     "id": "zsk/frwd/数据集类型与应用",
+     "path": "ckzl/zsk/frwd/数据集类型与应用.md",
+     "title": "数据集类型与应用（官方帮助文档融合）",
+     "summary": "FR 数据集类型全景与应用配方：模板/服务器数据集区别、数据库查询（表/视图/模糊/SQL复制/性能排查）、内置/树/关联/文件族/存储过程/插件数据集用法、数据集执行时机性能要点、动态切换数据源、高级数据库查询插件。融合 ares_wiki 官方帮助文档 20+ 页。",
+     "lines": 165
+    },
+    {
      "id": "zsk/qdjk/references/前端交互指南_3_问题与高级主题",
      "path": "ckzl/zsk/qdjk/references/前端交互指南_3_问题与高级主题.md",
      "title": "FR前端交互指南 3/3：常见交互问题排查与高级主题（.frm 对比/Web 事件/挂载点/权限参数/跨域/图表插件协议）",
      "summary": "FineReport 前端交互高级实现指南第 3/3 页：常见交互问题与解决方案（事件不触发/控件操作/样式/超链/图表前端坑）、高级主题（决策报表 .frm vs 普通报表 .cpt、Web 事件名全集、JS 挂载点、内置权限参数、跨域 iframe 调 FR JS、图表插件前端协议）——原指南五~六章",
      "lines": 152
+    },
+    {
+     "id": "zsk/tbcw/40x访问异常",
+     "path": "ckzl/zsk/tbcw/40x访问异常.md",
+     "title": "40x/50x 访问异常类故障模式排错（246 案例融合）",
+     "summary": "404/400/500/502 全谱系：反代路径前缀不一致致登录循环+静态资源 404（多层 nginx/X-Forwarded-Prefix/sub_filter）/ 请求头太大 400（长参数+Tomcat server.xml）/ 数据库侧 400（max_allowed_packet）/ 502（达梦库名模式名不一致）/ 升级后预览链接全挂（11.5.9 模板认证收紧+CAS invalid service）。246 工单案例融合",
+     "lines": 141
+    },
+    {
+     "id": "zsk/tbcw/BI与FDL交集",
+     "path": "ckzl/zsk/tbcw/BI与FDL交集.md",
+     "title": "BI/FDL 与 FR 交集类故障模式排错（25 案例融合）",
+     "summary": "BI/FDL 与 FR 交集排错：抽数缓存三坑（关闭仍不变/设置不生效需首访命中/Cron 只更新已有）/ BI 更新调度（内存回滚、bi-engine-master 注册）/ FDL 交集（读 BI 公共数据、Oracle WHERE 索引）/ 多语言撞名。纯 BI/FDL 深水区案例不展开。25 工单案例融合",
+     "lines": 81
     },
     {
      "id": "zsk/tbcw/CPT全部打开提示无法查看该页面排查",
@@ -1033,6 +1236,13 @@
      "lines": 27
     },
     {
+     "id": "zsk/tbcw/CPU卡死宕机性能慢",
+     "path": "ckzl/zsk/tbcw/CPU卡死宕机性能慢.md",
+     "title": "CPU 卡死/宕机/性能慢类故障模式排错（198 案例融合）",
+     "summary": "FR/BI 卡死与宕机全谱系：JVM 原生崩溃（损坏字体/j2v8 SIGSEGV）/ 进程无声消失（SSH 启动/OOM-killer）/ 线程池打满（数据库锁等待、健康检查阻塞 FineDB、SFTP GSSAPI、Redis 后 session 转发）/ 长时间 Full GC（关 Swap）/ 环境 IO 阻塞（磁盘、日志死锁、Swift 备份）/ 业务放大（接口高频调用、模板堵塞）。198 工单案例融合",
+     "lines": 173
+    },
+    {
      "id": "zsk/tbcw/DSColumn悬空数据集引用",
      "path": "ckzl/zsk/tbcw/DSColumn悬空数据集引用.md",
      "title": "DSColumn悬空数据集引用与超链死链分析",
@@ -1040,11 +1250,39 @@
      "lines": 94
     },
     {
+     "id": "zsk/tbcw/FineDB数据库锁",
+     "path": "ckzl/zsk/tbcw/FineDB数据库锁.md",
+     "title": "FineDB/配置库/锁类故障模式排错（17 案例融合）",
+     "summary": "FineDB 与配置库排错：软删除表 fine_soft_data 唯一约束/主键冲突（用户同步高频）/ fine_dep_role 脏数据 NPE / FineDB 锁获取失败（内置库重复部署）/ ops 覆写 db.properties 密码不一致 / 连接池被占满。17 工单案例融合",
+     "lines": 79
+    },
+    {
+     "id": "zsk/tbcw/OOM内存溢出",
+     "path": "ckzl/zsk/tbcw/OOM内存溢出.md",
+     "title": "OOM 内存溢出类故障模式排错（168 案例融合）",
+     "summary": "FR/BI 内存溢出全谱系排错：堆内 heap space（BI 抽取 worker/bi-web 分工、全量拉表、ThreadLocal 泄漏）/ OS 层 OOM-killer 与容器 OOMKilled（Xmx 超物理/cgroup）/ 堆外 Direct Memory / 假性高占用（RSS 常驻、大堆低 Full GC）/ 内存保护熔断。源自 Ares wiki 168 个工单案例（SLA/REPORT 系）",
+     "lines": 175
+    },
+    {
      "id": "zsk/tbcw/README",
      "path": "ckzl/zsk/tbcw/README.md",
      "title": "ckzl/zsk/tbcw — 错误案例索引",
      "summary": "填报开发错误案例索引表：现象→原因→解法，排错时先查此表再搜全库；2026-09-04 夜间批新增静默类专节（历史脚本教训 30 条，其中静默 14 条：XML/SQL 合法≠功能正确）；2026-09-15 夜间批次 批新增误报类专节（fr_check doc-299/template_param 误报面已修复 + 残留真实缺陷判读法）",
-     "lines": 199
+     "lines": 238
+    },
+    {
+     "id": "zsk/tbcw/frm决策报表与FVS",
+     "path": "ckzl/zsk/tbcw/frm决策报表与FVS.md",
+     "title": "frm 决策报表/FVS 大屏类故障模式排错（99 案例融合）",
+     "summary": "frm/FVS 全谱系：视频监控（RTSP/HLS 流地址有效期/网络重定向/流媒体插件）/ FRM→FVS 迁移差异（JS API 适配+功能覆盖清单）/ 移动端 WebView 与折叠屏 / 定时调度环境依赖（Chrome 系统库）/ 长挂载浏览器 OOM。99 工单案例融合",
+     "lines": 120
+    },
+    {
+     "id": "zsk/tbcw/iframe嵌入跨域与HTTPS",
+     "path": "ckzl/zsk/tbcw/iframe嵌入跨域与HTTPS.md",
+     "title": "iframe 嵌入/跨域/HTTPS 证书类故障模式排错（34 案例融合）",
+     "summary": "iframe 嵌入与 HTTPS 全谱系：打印/导出无反应先排 sandbox 属性 / sameorigin 与跨站父页 / PKIX 证书链 / 部分手机 UNTRUSTED / HTTP-HTTPS 协议混用 / 307 重定向风暴 / 跨域打印 jQuery 冲突。34 工单案例融合",
+     "lines": 93
     },
     {
      "id": "zsk/tbcw/事件CDATA裸换行-SyntaxError",
@@ -1068,11 +1306,46 @@
      "lines": 114
     },
     {
+     "id": "zsk/tbcw/公式计算值异常",
+     "path": "ckzl/zsk/tbcw/公式计算值异常.md",
+     "title": "公式/计算值异常类故障模式排错（84 案例融合）",
+     "summary": "公式与计算值异常全谱系：父格/扩展依赖链（字典依赖父格、组内累计强依赖序号、跨数据集公式无父子格）/ 公式命名冲突（VALUE+下划线数据集名前缀匹配）/ 计算口径（AVERAGE 空单元格、week 年周数、DECIMAL 版本精度）/ 能力边界（多层明细汇总共存）。84 工单案例融合",
+     "lines": 106
+    },
+    {
+     "id": "zsk/tbcw/升级兼容与插件",
+     "path": "ckzl/zsk/tbcw/升级兼容与插件.md",
+     "title": "升级/迁移/插件类故障模式排错（93 案例融合）",
+     "summary": "升级迁移与插件全谱系：外接库迁移失败高频（信创 PUT/DELETE 被禁转 POST 插件、达梦库名=模式名、Kingbase 空串按 NULL、OceanBase 换驱动）/ 升级兼容（Quartz 脏数据、拆表 ID 变化、2 分钟断开）/ 插件商城与云端连接 / OPS 备份迁移。93 工单案例融合",
+     "lines": 117
+    },
+    {
+     "id": "zsk/tbcw/参数控件查询",
+     "path": "ckzl/zsk/tbcw/参数控件查询.md",
+     "title": "参数/控件/查询类故障模式排错（97 案例融合）",
+     "summary": "参数控件全谱系：参数作用域（钻取返回参数固定首次值=传参只配在图表）/ 控件机制边界（查询按钮统一触发、数据字典缓存、5 个查询条件上限可调）/ FRM 加载串行回退 / 存储过程 OUT 参数未绑定。97 工单案例融合",
+     "lines": 111
+    },
+    {
+     "id": "zsk/tbcw/图表联动钻取",
+     "path": "ckzl/zsk/tbcw/图表联动钻取.md",
+     "title": "图表/联动/地图类故障模式排错（40 案例融合）",
+     "summary": "图表联动与地图排错：地图类（场景地图边界文件超限、内网无外网底图、钻取目录不可隐藏、高德世界图缩放限制）/ BI 仪表板（左右合并维度空值被过滤、分享优先级用户>部门、查询条件不生效）/ 设计判定与需求边界。40 工单案例融合",
+     "lines": 108
+    },
+    {
      "id": "zsk/tbcw/填报报表开发错误分析",
      "path": "ckzl/zsk/tbcw/填报报表开发错误分析.md",
      "title": "填报报表开发错误分析",
      "summary": "典型填报开发错误：ORDER BY 出现在 ${if()} 前的 SQL 语法错误、数据集参数过滤引用不存在字段（埋雷）等",
      "lines": 154
+    },
+    {
+     "id": "zsk/tbcw/填报提交入库",
+     "path": "ckzl/zsk/tbcw/填报提交入库.md",
+     "title": "填报提交/入库类故障模式排错（40 案例融合）",
+     "summary": "填报提交全谱系：笛卡尔积/数据错位（父格配置、扩展+暂存错位，最高频）/智能提交慢（主键公式逐行回查、残留查询行逐行 UPDATE、未真正分页）/入库值异常（显示值未失焦、NULL vs 空串、blob 长度、驱动差异）/提交条件与内置 SQL 块。40 工单案例融合",
+     "lines": 121
     },
     {
      "id": "zsk/tbcw/夜间提炼_历史脚本教训_20260904",
@@ -1082,6 +1355,62 @@
      "lines": 341
     },
     {
+     "id": "zsk/tbcw/安全漏洞加固",
+     "path": "ckzl/zsk/tbcw/安全漏洞加固.md",
+     "title": "安全漏洞/加固类故障模式排错（31 案例融合）",
+     "summary": "安全漏洞排错三步：版本窗口核对（JAR 构建日期 vs 修复边界）→ 分辨产品/三方组件/残留容器 → 确认受影响则升级+加固。误报高发（旧容器 jar、Tomcat 阈值、无关组件）。31 工单案例融合",
+     "lines": 100
+    },
+    {
+     "id": "zsk/tbcw/定时调度邮件",
+     "path": "ckzl/zsk/tbcw/定时调度邮件.md",
+     "title": "定时调度/邮件推送类故障模式排错（64 案例融合）",
+     "summary": "定时调度与邮件推送全谱系：邮件不达（SMTP 并发限制名单会变、450 收件人上限、WAF 拦截、集群密码未保存）/ 任务不触发（提示已删除=db.properties 缺参、残留 JobKey、Redis 锁）/ 推送内容异常（显示成功没收到=宕机中断、附件空=参数默认值）。64 工单案例融合",
+     "lines": 102
+    },
+    {
+     "id": "zsk/tbcw/导出打印",
+     "path": "ckzl/zsk/tbcw/导出打印.md",
+     "title": "导出/打印类故障模式排错（136 案例融合）",
+     "summary": "导出打印全谱系：PDF 字体类（水印小语种消失=硬编码白名单无回退、乱码=字体缺失、间距变大=字体文件异常）/ Word 排版机制（首行缩进 Word 标点字距压缩）/ Excel 导出（编码 BOM、隐藏列、原样导出限制）/ 后台分页缺行（定义分页查询SQL 与主 SQL 条件不一致）/ FVS 导出固定 1920×1080。136 工单案例融合",
+     "lines": 135
+    },
+    {
+     "id": "zsk/tbcw/数据连接驱动",
+     "path": "ckzl/zsk/tbcw/数据连接驱动.md",
+     "title": "数据连接/驱动类故障模式排错（44 案例融合）",
+     "summary": "数据连接与驱动排错：连接类型选型先于驱动（Gauss 系两产品线判定表）/ 驱动与版本配套（CH 0.8.x 取主键失败、达梦驱动放 customlib）/ 取数两阶段定位慢点 / 外置库同步脏数据（大小写/软删除表/超大 IN）。44 工单案例融合",
+     "lines": 112
+    },
+    {
+     "id": "zsk/tbcw/数据集SQL报错",
+     "path": "ckzl/zsk/tbcw/数据集SQL报错.md",
+     "title": "数据集/SQL 报错类故障模式排错（167 案例融合）",
+     "summary": "数据集与 SQL 报错全谱系：存储过程固定中间表无并发隔离致数据膨胀重复（本地正常远程并发才复现）/ 数据库侧报错速查（ORA/KSQL/约束冲突）/ SQL 慢（下推/多 Sheet 重复执行/控件影响）/ 数据集类型坑（程序数据集 jar、varchar 被识别小数、预览与前端不一致）。167 工单案例融合",
+     "lines": 125
+    },
+    {
+     "id": "zsk/tbcw/权限鉴权",
+     "path": "ckzl/zsk/tbcw/权限鉴权.md",
+     "title": "权限/鉴权/授权类故障模式排错（106 案例融合）",
+     "summary": "权限鉴权全谱系：权限表直查陷阱（FINE_AUTHORITY 查不到≠无权限、BI 用 fp_authority 勿硬拼）/ fine 表脏数据四查（soft_data/user_role_middle/dep_role/null 空串）/ 授权文件（容器私有云重复占用、共用文件服务器覆盖）/ 用户同步与权限丢失。106 工单案例融合",
+     "lines": 112
+    },
+    {
+     "id": "zsk/tbcw/样式显示与乱码",
+     "path": "ckzl/zsk/tbcw/样式显示与乱码.md",
+     "title": "样式显示/乱码/字体类故障模式排错（41 案例融合）",
+     "summary": "样式显示与编码全谱系：乱码四源（服务端字体缺失/库编码/OS Locale/连接编码）/ 安卓 app 整页模糊=超大位图降采样（拆图而非加大分辨率）/ 冻结错位（粗边框+条件行高 0 组合）/ 列宽与分辨率小数缩放 / JS remoteEvaluate 单引号转义。41 工单案例融合",
+     "lines": 111
+    },
+    {
+     "id": "zsk/tbcw/注入错进程-端口占用-remote_tpl空md5",
+     "path": "ckzl/zsk/tbcw/注入错进程-端口占用-remote_tpl空md5.md",
+     "title": "注入错进程：18999/19000 被占、remote_tpl 返回空 md5 d41d8cd9",
+     "summary": "实战案例(2026-09): designer.bat 自动注入按'最新 java.exe PID'选进程错注入本地服务器进程(无窗口/WorkResource=EmptyWorkResource)占住 18999/19000 → 真设计器注不进、remote_tpl md5 静默返回空 md5 d41d8cd9 极易误判为生产文件被清空; 处置=错进程 agent 自释放端口+重注入真设计器; Attacher 只调 loadAgent 无 options → --port-base 无效",
+     "lines": 45
+    },
+    {
      "id": "zsk/tbcw/渲染报错-PageRWorkSheet强转AnalyReport",
      "path": "ckzl/zsk/tbcw/渲染报错-PageRWorkSheet强转AnalyReport.md",
      "title": "PageRWorkSheet cannot be cast to AnalyReport 渲染报错分析",
@@ -1089,11 +1418,67 @@
      "lines": 127
     },
     {
+     "id": "zsk/tbcw/登录单点认证",
+     "path": "ckzl/zsk/tbcw/登录单点认证.md",
+     "title": "登录/单点/认证类故障模式排错（223 案例融合）",
+     "summary": "登录态与单点集成排错：登录失效五支判别（绝对过期/单一登录踢出/httpOnly/cookiePath/samesite，先看 token exp 再落支）/ 21300004 两层根因（反代丢 Authorization + 模板内操作不刷新 token）/ CAS 与域名转发 Cookie 属性 / lic 注册兜底文案三分诊 / 30007 授权上限两条路 / iframe 第三方 Cookie iOS 限制。223 工单案例融合",
+     "lines": 152
+    },
+    {
+     "id": "zsk/tbcw/白屏空白不显示",
+     "path": "ckzl/zsk/tbcw/白屏空白不显示.md",
+     "title": "白屏/空白/不显示类故障模式排错（151 案例融合）",
+     "summary": "白屏空白全谱系：先分「页面级白屏（认证/插件/代理拦截）vs 数据级无数据（SQL/权限/懒加载）vs 布局级空白（冻结+占位/自适应）vs 终端级（钉钉图文消息/信创浏览器）」。151 工单案例融合",
+     "lines": 132
+    },
+    {
+     "id": "zsk/tbcw/磁盘日志LogDB",
+     "path": "ckzl/zsk/tbcw/磁盘日志LogDB.md",
+     "title": "磁盘/日志/LogDB/ES 存储类故障模式排错（34 案例融合）",
+     "summary": "磁盘与日志存储排错：磁盘暴增溯源（minio .trash 不清理、DEBUG 日志、导出临时文件、抽取垃圾）/ logdb 与 ES/Swift 双存（ES 启用后历史在内置库、日志丢失口径）/ 日志表二次开发（码值映射、sqlTime 负值）。34 工单案例融合",
+     "lines": 82
+    },
+    {
+     "id": "zsk/tbcw/移动端APP",
+     "path": "ckzl/zsk/tbcw/移动端APP.md",
+     "title": "移动端/钉钉/企微/飞书类故障模式排错（40 案例融合）",
+     "summary": "移动端全谱系：钉钉/企微/飞书集成与推送（接口风控、机器人/可用范围/可信域名配置、服务器地址未填）/ 网络拦截（WAF 注入脚本、外链前缀剥离）/ 能力边界（行式引擎、DOM 数量卡顿）/ App 终端特有（零信任扫码、二维码过期）。40 工单案例融合",
+     "lines": 108
+    },
+    {
+     "id": "zsk/tbcw/设计器模板开发",
+     "path": "ckzl/zsk/tbcw/设计器模板开发.md",
+     "title": "设计器/远程设计/自定义函数类故障模式排错（17 案例融合）",
+     "summary": "设计器排错：自定义函数 jar 放置位置与编译环境（JRE/lib 均不可放、信创 FunctionCall）/ 远程设计心跳与同步 / 信创 ARM glibc / mac 架构 / 配置丢失。17 工单案例融合",
+     "lines": 74
+    },
+    {
+     "id": "zsk/tbcw/超时连接失败",
+     "path": "ckzl/zsk/tbcw/超时连接失败.md",
+     "title": "超时/连接失败类故障模式排错（130 案例融合）",
+     "summary": "超时与连接失败全谱系：WebSocket 转发头缺失/域名访问 / 中间层超时（ELB 60s、Nginx 过短）/ 数据库与存储连接失败（ES 回退 Swift、达梦驱动 customlib）/ 远程设计 11300104 端口与 channel 拦截 / 多层超时叠加（导出 PDF 30min Read timed out）。130 工单案例融合",
+     "lines": 131
+    },
+    {
+     "id": "zsk/tbcw/部署JVM与license",
+     "path": "ckzl/zsk/tbcw/部署JVM与license.md",
+     "title": "部署/JVM 参数/license 注册类故障模式排错（51 案例融合）",
+     "summary": "部署与注册全谱系：启动类（tools.jar 缺失、QuickEdit 冻结 stdout、服务账户盘符权限、aarch64 架构）/ 注册类（Docker 虚拟网卡 MAC 漂移、加密类重复加载 Pod 重启、lic 放资源目录）/ 驱动上传 customlib / 信创系统库依赖。51 工单案例融合",
+     "lines": 95
+    },
+    {
      "id": "zsk/tbcw/附-实体列名值域核对方法论-entity vs entity_code",
      "path": "ckzl/zsk/tbcw/附-实体列名值域核对方法论-entity vs entity_code.md",
      "title": "实体列名与值域错配排查方法论(entity vs entity_code)",
      "summary": "视图里 entity=中文厂名、entity_code=编码两列并存，权限门/层级过滤拿名字字段比编码值→恒不匹配→扩展行全空白且零报错；沉淀'空白列五步定位法'与'过滤条件两侧列名-值域核对表'方法论（2026-09-06 示例实际表 ds_cr_lta/pact 102 处引用空白实战）；供主控裁决单独成条或并入 DSColumn悬空数据集引用.md",
      "lines": 65
+    },
+    {
+     "id": "zsk/tbcw/集群负载与会话",
+     "path": "ckzl/zsk/tbcw/集群负载与会话.md",
+     "title": "集群/负载均衡/会话类故障模式排错（102 案例融合）",
+     "summary": "集群与会话全谱系：集群分裂（Full GC 致 41300002、cluster.properties 复制节点 ID 冲突、节点时间不一致）/ Redis（NOAUTH、IP 漂移）/ 会话（大屏长挂载失效、在线人数为 1、会话保持）/ WebSocket 端口协议错配 / 入口端口被第三方占用。102 工单案例融合",
+     "lines": 124
     }
    ]
   },
@@ -1387,7 +1772,7 @@
    "desc": "数据建模/数据集 SQL/级联参数/数仓（DWS）/数据分析",
    "rules_summary": "目录前缀×2；显式路径×7；元数据正则/数据集|SQL|数仓|级联参数",
    "external": [],
-   "count": 34,
+   "count": 54,
    "pages": [
     {
      "id": "frapi/doc/README",
@@ -1437,6 +1822,13 @@
      "title": "填报模块",
      "summary": "填报控件、提交配置、校验、导入、去重",
      "lines": 96
+    },
+    {
+     "id": "hbfa/官方demo34/README",
+     "path": "ckzl/hbfa/官方demo34/README.md",
+     "title": "官方demo34(能力域样板库)",
+     "summary": "34个官方能力域样板cpt(全部降版本至xmlVersion=20170720/10.0.0,FR10/11均可开)+1分组骨架:做普通报表先按路由表找样板复制改写,不从零拼XML;内置数据样板免连接直接预览",
+     "lines": 72
     },
     {
      "id": "lc/00_需求分析流水线",
@@ -1579,6 +1971,90 @@
      "lines": 187
     },
     {
+     "id": "zsk/frwd/内置函数体系与应用精选",
+     "path": "ckzl/zsk/frwd/内置函数体系与应用精选.md",
+     "title": "内置函数体系与应用精选（官方帮助文档融合）",
+     "summary": "FR 内置函数体系全景与高频应用：计算语法与操作符、九大函数族速查（常用/报表/数据集/层次坐标/文本/日期/数学/逻辑/数组/其他）、高频单函数详解（SQL/Value/Map/Let/NVL/TOIMAGE/treelayer/ACCSUM族）、日期文本应用配方、正则表达式、自定义函数、函数 FAQ。融合 ares_wiki 官方帮助文档函数区 111 页。",
+     "lines": 164
+    },
+    {
+     "id": "zsk/frwd/参数体系与参数面板",
+     "path": "ckzl/zsk/frwd/参数体系与参数面板.md",
+     "title": "参数体系与参数面板（官方帮助文档融合）",
+     "summary": "FR 参数体系全景：参数分类/作用域/命名与赋值规则/同名优先级、系统参数与 op/页码参数速查、参数面板属性与大小调整/隐藏方法、全局参数与常用参数组合。融合 ares_wiki 官方帮助文档 15+ 页，配方级沉淀（区别于 fr11_knowledge 的条目摘要）。",
+     "lines": 215
+    },
+    {
+     "id": "zsk/frwd/参数查询配方手册",
+     "path": "ckzl/zsk/frwd/参数查询配方手册.md",
+     "title": "参数查询配方手册（官方帮助文档融合）",
+     "summary": "参数查询高频场景配方集：为空选全部（模板参数 nofilter vs 数据集参数 ${if}）、下拉框/复选框三级联动 SQL 与公式双路、下拉树数据集过滤与 treelayer、多值/模糊/范围/日期区间查询 SQL、动态列与动态表五方案。融合 ares_wiki 官方帮助文档 40+ 页，全部带可直接套用的 SQL/公式。",
+     "lines": 353
+    },
+    {
+     "id": "zsk/frwd/图表入门与数据绑定",
+     "path": "ckzl/zsk/frwd/图表入门与数据绑定.md",
+     "title": "图表入门与数据绑定（官方帮助文档融合）",
+     "summary": "FR 图表入门体系：图表类型全景（基础 20 类 47 小类+扩展+插件）、单元格元素 vs 悬浮元素图表选型与扩展影响、数据绑定两路（数据集/单元格）+数据筛选与形态、跨 sheet 引用、切换属性（按钮/轮播）、隐藏单元格数据显示。融合 ares_wiki 官方帮助文档 12 页。",
+     "lines": 156
+    },
+    {
+     "id": "zsk/frwd/填报入门与提交配置",
+     "path": "ckzl/zsk/frwd/填报入门与提交配置.md",
+     "title": "填报入门与提交配置（官方帮助文档融合）",
+     "summary": "FR 填报核心链路配方：填报制作流程与设计规范、报表填报属性（内置 SQL/自定义提交）、四种提交类型逻辑（智能/删除/插入/更新）、提交条件与未修改不更新、智能添加单元格组、主从表与多 sheet 填报、填报暂存、提交回调与按钮属性。融合 ares_wiki 官方帮助文档 20+ 页。",
+     "lines": 153
+    },
+    {
+     "id": "zsk/frwd/导出配方手册",
+     "path": "ckzl/zsk/frwd/导出配方手册.md",
+     "title": "导出配方手册（官方帮助文档融合）",
+     "summary": "FR 导出全场景配方：URL 导出 format/extype 对照表与 sessionID 参数导出、Excel 三种导出方式与导出属性（隐藏行列/水印/保护/公式保留）、Word/PDF/图片/CSV 导出要点、导出重命名五种方法、大数据集导出（directExportToExcel/行式引擎/插件）、批量导出、导出效果与预览不一致排查清单。融合 ares_wiki 官方帮助文档 45+ 页。",
+     "lines": 241
+    },
+    {
+     "id": "zsk/frwd/平台管理与运维核心",
+     "path": "ckzl/zsk/frwd/平台管理与运维核心.md",
+     "title": "平台管理与运维核心（官方帮助文档融合）",
+     "summary": "FR 平台管理与运维核心：FineDB 数据库（简介/表结构/fine_conf_entity 可视化与填报修改/配置信息存储表）、外接数据库六库配置与常见问题、服务器配置（基本/数据源/图表预定义样式/phantomjs）、LogDB 日志库（表结构/定时抽取/日志同步插件）、WebSocket 端口方案（单机/集群/容器/HTTPS）。融合 ares_wiki 官方帮助文档「管理平台应用」34 页。",
+     "lines": 153
+    },
+    {
+     "id": "zsk/frwd/性能优化配方手册",
+     "path": "ckzl/zsk/frwd/性能优化配方手册.md",
+     "title": "性能优化配方手册（官方帮助文档融合）",
+     "summary": "FR 性能优化全链路配方：取数优化（SQL 下推/动态参数注入/视图存储过程）、计算优化（空白格/隐藏行列/合并格/条件属性节制）、新计算引擎（适用范围/计算属性/冻结折叠树）、行式引擎层式报表与分页 SQL、缓存（结果缓存/查询缓存/ehcache 路径）、服务器（内存/线程/并发）、排查方法链与性能插件。融合 ares_wiki 官方帮助文档 56 页。",
+     "lines": 167
+    },
+    {
+     "id": "zsk/frwd/报表形态全景与扩展应用",
+     "path": "ckzl/zsk/frwd/报表形态全景与扩展应用.md",
+     "title": "报表形态全景与扩展应用（官方帮助文档融合）",
+     "summary": "FR 报表形态全景与扩展应用：报表类型（普通/聚合）、三种预览模式、数据列属性基础（父子格/显示方式/格式/过滤）、分组族（交叉/按段/归并/相邻连续/自定义公式）、多数据源、分栏五式、行式报表、树结构与折叠树、HTML 显示、数据预警、Word 报告、主子报表、单元格数据展示配方、错误代码汇总与排错。融合 ares_wiki 官方帮助文档「报表应用」区 90+ 页。",
+     "lines": 172
+    },
+    {
+     "id": "zsk/frwd/排序配方手册",
+     "path": "ckzl/zsk/frwd/排序配方手册.md",
+     "title": "排序配方手册（官方帮助文档融合）",
+     "summary": "FR 排序三法（SQL/高级/扩展后）选型与配方：性能对比与场景覆盖表、扩展后排序 11.0.3 新语法（主要/次要排列序+表头区域）、点击表头动态排序、组内互不干扰、横向扩展列排序、拼音/汉字数字/自定义序列排序、排序箭头、FAQ 速查。融合 ares_wiki 官方帮助文档 31 页。",
+     "lines": 156
+    },
+    {
+     "id": "zsk/frwd/数据连接与连接池",
+     "path": "ckzl/zsk/frwd/数据连接与连接池.md",
+     "title": "数据连接与连接池（官方帮助文档融合）",
+     "summary": "FR 数据连接全链路配方：JDBC/JNDI 双路连接步骤、连接池 druid 参数全表（maxActive/fetchsize/校验语句）与池满排查、Kerberos 认证配置、SSH 隧道连云库、MySQL/Oracle/SQL Server/通用连接故障速查表。融合 ares_wiki 官方帮助文档 25+ 页。",
+     "lines": 239
+    },
+    {
+     "id": "zsk/frwd/数据集类型与应用",
+     "path": "ckzl/zsk/frwd/数据集类型与应用.md",
+     "title": "数据集类型与应用（官方帮助文档融合）",
+     "summary": "FR 数据集类型全景与应用配方：模板/服务器数据集区别、数据库查询（表/视图/模糊/SQL复制/性能排查）、内置/树/关联/文件族/存储过程/插件数据集用法、数据集执行时机性能要点、动态切换数据源、高级数据库查询插件。融合 ares_wiki 官方帮助文档 20+ 页。",
+     "lines": 165
+    },
+    {
      "id": "zsk/gczsk/README",
      "path": "ckzl/zsk/gczsk/README.md",
      "title": "ckzl/zsk/gczsk（SQLite）— 人机料法环5M1E 零件表/BOM表/工艺表",
@@ -1611,7 +2087,21 @@
      "path": "ckzl/zsk/tbcw/README.md",
      "title": "ckzl/zsk/tbcw — 错误案例索引",
      "summary": "填报开发错误案例索引表：现象→原因→解法，排错时先查此表再搜全库；2026-09-04 夜间批新增静默类专节（历史脚本教训 30 条，其中静默 14 条：XML/SQL 合法≠功能正确）；2026-09-15 夜间批次 批新增误报类专节（fr_check doc-299/template_param 误报面已修复 + 残留真实缺陷判读法）",
-     "lines": 199
+     "lines": 238
+    },
+    {
+     "id": "zsk/tbcw/公式计算值异常",
+     "path": "ckzl/zsk/tbcw/公式计算值异常.md",
+     "title": "公式/计算值异常类故障模式排错（84 案例融合）",
+     "summary": "公式与计算值异常全谱系：父格/扩展依赖链（字典依赖父格、组内累计强依赖序号、跨数据集公式无父子格）/ 公式命名冲突（VALUE+下划线数据集名前缀匹配）/ 计算口径（AVERAGE 空单元格、week 年周数、DECIMAL 版本精度）/ 能力边界（多层明细汇总共存）。84 工单案例融合",
+     "lines": 106
+    },
+    {
+     "id": "zsk/tbcw/升级兼容与插件",
+     "path": "ckzl/zsk/tbcw/升级兼容与插件.md",
+     "title": "升级/迁移/插件类故障模式排错（93 案例融合）",
+     "summary": "升级迁移与插件全谱系：外接库迁移失败高频（信创 PUT/DELETE 被禁转 POST 插件、达梦库名=模式名、Kingbase 空串按 NULL、OceanBase 换驱动）/ 升级兼容（Quartz 脏数据、拆表 ID 变化、2 分钟断开）/ 插件商城与云端连接 / OPS 备份迁移。93 工单案例融合",
+     "lines": 117
     },
     {
      "id": "zsk/tbcw/填报报表开发错误分析",
@@ -1619,6 +2109,41 @@
      "title": "填报报表开发错误分析",
      "summary": "典型填报开发错误：ORDER BY 出现在 ${if()} 前的 SQL 语法错误、数据集参数过滤引用不存在字段（埋雷）等",
      "lines": 154
+    },
+    {
+     "id": "zsk/tbcw/填报提交入库",
+     "path": "ckzl/zsk/tbcw/填报提交入库.md",
+     "title": "填报提交/入库类故障模式排错（40 案例融合）",
+     "summary": "填报提交全谱系：笛卡尔积/数据错位（父格配置、扩展+暂存错位，最高频）/智能提交慢（主键公式逐行回查、残留查询行逐行 UPDATE、未真正分页）/入库值异常（显示值未失焦、NULL vs 空串、blob 长度、驱动差异）/提交条件与内置 SQL 块。40 工单案例融合",
+     "lines": 121
+    },
+    {
+     "id": "zsk/tbcw/导出打印",
+     "path": "ckzl/zsk/tbcw/导出打印.md",
+     "title": "导出/打印类故障模式排错（136 案例融合）",
+     "summary": "导出打印全谱系：PDF 字体类（水印小语种消失=硬编码白名单无回退、乱码=字体缺失、间距变大=字体文件异常）/ Word 排版机制（首行缩进 Word 标点字距压缩）/ Excel 导出（编码 BOM、隐藏列、原样导出限制）/ 后台分页缺行（定义分页查询SQL 与主 SQL 条件不一致）/ FVS 导出固定 1920×1080。136 工单案例融合",
+     "lines": 135
+    },
+    {
+     "id": "zsk/tbcw/数据集SQL报错",
+     "path": "ckzl/zsk/tbcw/数据集SQL报错.md",
+     "title": "数据集/SQL 报错类故障模式排错（167 案例融合）",
+     "summary": "数据集与 SQL 报错全谱系：存储过程固定中间表无并发隔离致数据膨胀重复（本地正常远程并发才复现）/ 数据库侧报错速查（ORA/KSQL/约束冲突）/ SQL 慢（下推/多 Sheet 重复执行/控件影响）/ 数据集类型坑（程序数据集 jar、varchar 被识别小数、预览与前端不一致）。167 工单案例融合",
+     "lines": 125
+    },
+    {
+     "id": "zsk/tbcw/白屏空白不显示",
+     "path": "ckzl/zsk/tbcw/白屏空白不显示.md",
+     "title": "白屏/空白/不显示类故障模式排错（151 案例融合）",
+     "summary": "白屏空白全谱系：先分「页面级白屏（认证/插件/代理拦截）vs 数据级无数据（SQL/权限/懒加载）vs 布局级空白（冻结+占位/自适应）vs 终端级（钉钉图文消息/信创浏览器）」。151 工单案例融合",
+     "lines": 132
+    },
+    {
+     "id": "zsk/tbcw/磁盘日志LogDB",
+     "path": "ckzl/zsk/tbcw/磁盘日志LogDB.md",
+     "title": "磁盘/日志/LogDB/ES 存储类故障模式排错（34 案例融合）",
+     "summary": "磁盘与日志存储排错：磁盘暴增溯源（minio .trash 不清理、DEBUG 日志、导出临时文件、抽取垃圾）/ logdb 与 ES/Swift 双存（ES 启用后历史在内置库、日志丢失口径）/ 日志表二次开发（码值映射、sqlTime 负值）。34 工单案例融合",
+     "lines": 82
     },
     {
      "id": "zsk/tbcw/附-实体列名值域核对方法论-entity vs entity_code",
@@ -1636,14 +2161,14 @@
    "desc": "AGENTS.md 与铁律主路由直链页 + 全库引用 top30 + 零件库/JavaAPI速查/铁律六件",
    "rules_summary": "显式路径×8；直链引用源:AGENTS.md+ckzl/gf/FR_HEADLESS_GUIDE.md；引用top30",
    "external": [],
-   "count": 45,
+   "count": 46,
    "pages": [
     {
      "id": "gf/铁律速查",
      "path": "ckzl/gf/铁律速查.md",
      "title": "全局铁律速查（A-K核心档 + L-AH专项档）",
      "summary": "全局铁律唯一权威正文（自 FR_HEADLESS_GUIDE.md 拆出 2026-09-29）：A-K 核心档每任务必读 + L-AH 专项档按主题命中；主路由保留分节速查目录",
-     "lines": 402,
+     "lines": 403,
      "hot_score": 39
     },
     {
@@ -1695,6 +2220,14 @@
      "hot_score": 23
     },
     {
+     "id": "lc/06_Web呈现层",
+     "path": "ckzl/lc/06_Web呈现层.md",
+     "title": "Stage 6: Web 呈现层（导航）",
+     "summary": "导航页：原单文件已按既有章节边界拆分为 4 个分篇（单篇 ≤400 行，2026-09-29 断链治理）；原路径保留导航，按分篇表进入。",
+     "lines": 34,
+     "hot_score": 19
+    },
+    {
      "id": "lc/01_环境与工具链",
      "path": "ckzl/lc/01_环境与工具链.md",
      "title": "Stage 1: 环境与工具链（导航）",
@@ -1703,20 +2236,12 @@
      "hot_score": 18
     },
     {
-     "id": "lc/06_Web呈现层",
-     "path": "ckzl/lc/06_Web呈现层.md",
-     "title": "Stage 6: Web 呈现层（导航）",
-     "summary": "导航页：原单文件已按既有章节边界拆分为 4 个分篇（单篇 ≤400 行，2026-09-29 断链治理）；原路径保留导航，按分篇表进入。",
-     "lines": 34,
-     "hot_score": 18
-    },
-    {
      "id": "zsk/tbcw/README",
      "path": "ckzl/zsk/tbcw/README.md",
      "title": "ckzl/zsk/tbcw — 错误案例索引",
      "summary": "填报开发错误案例索引表：现象→原因→解法，排错时先查此表再搜全库；2026-09-04 夜间批新增静默类专节（历史脚本教训 30 条，其中静默 14 条：XML/SQL 合法≠功能正确）；2026-09-15 夜间批次 批新增误报类专节（fr_check doc-299/template_param 误报面已修复 + 残留真实缺陷判读法）",
-     "lines": 199,
-     "hot_score": 17
+     "lines": 238,
+     "hot_score": 18
     },
     {
      "id": "lc/fr11_knowledge/fvs-dashboard大屏/references/fvs_dashboard_summary",
@@ -1743,6 +2268,14 @@
      "hot_score": 11
     },
     {
+     "id": "lc/07_FRM决策报表",
+     "path": "ckzl/lc/07_FRM决策报表.md",
+     "title": "Stage 7: FRM 决策报表",
+     "summary": "FRM 决策报表/驾驶舱的构建要点与与普通 CPT 的差异、图表轮播联动、组件间联动(FormHyperlink/DynamicParamHyperlink)、扩展图表数据绑定、组件级导出、导出与定时调度约束",
+     "lines": 376,
+     "hot_score": 9
+    },
+    {
      "id": "lc/fr11_knowledge/chart图表/references/chart_summary",
      "path": "ckzl/lc/fr11_knowledge/chart图表/references/chart_summary.md",
      "title": "FR11 知识库 · 图表总结（导航）",
@@ -1765,14 +2298,6 @@
      "summary": "FR 10.0 控件 JS API 第 3/3 页：日期选择器 DatePicker（22 方法）、日期时间 DateTimeEditor（44 方法）、自由按钮 FreeButton（36 方法/8 配置项）、查询提交按钮 FormSubmitButton；附继承关系总览图与核心通用方法速查（所有控件可用）",
      "lines": 378,
      "hot_score": 9
-    },
-    {
-     "id": "lc/07_FRM决策报表",
-     "path": "ckzl/lc/07_FRM决策报表.md",
-     "title": "Stage 7: FRM 决策报表",
-     "summary": "FRM 决策报表/驾驶舱的构建要点与与普通 CPT 的差异、图表轮播联动、组件间联动(FormHyperlink/DynamicParamHyperlink)、扩展图表数据绑定、组件级导出、导出与定时调度约束",
-     "lines": 376,
-     "hot_score": 8
     },
     {
      "id": "lc/fr11_knowledge/deploy-cluster部署集群/references/02_服务器部署与安装",
@@ -1879,6 +2404,14 @@
      "hot_score": 6
     },
     {
+     "id": "gf/zxzt",
+     "path": "ckzl/gf/zxzt.md",
+     "title": "任务路由-专项主题",
+     "summary": "专项主题路由表+kit边界外主题清单+非核心目录速查（原 AGENTS.md §3 后半+§3.1+§6 非核心行，2026-08-20 v3 拆出）。查专项功能路由或判定主题是否 kit 边界外时读",
+     "lines": 200,
+     "hot_score": 5
+    },
+    {
      "id": "zsk/frwd/资源索引",
      "path": "ckzl/zsk/frwd/资源索引.md",
      "title": "ckzl/zsk/frwd",
@@ -1895,20 +2428,20 @@
      "hot_score": 4
     },
     {
-     "id": "gf/zxzt",
-     "path": "ckzl/gf/zxzt.md",
-     "title": "任务路由-专项主题",
-     "summary": "专项主题路由表+kit边界外主题清单+非核心目录速查（原 AGENTS.md §3 后半+§3.1+§6 非核心行，2026-08-20 v3 拆出）。查专项功能路由或判定主题是否 kit 边界外时读",
-     "lines": 200,
-     "hot_score": 4
-    },
-    {
      "id": "lc/09_GUI操作追踪",
      "path": "ckzl/lc/09_GUI操作追踪.md",
      "title": "Stage 9: GUI 操作追踪",
      "summary": "通过动态注入 Java Agent 捕获 Designer AWT 事件并映射到 Java API 的方法论（fr-agent 配套）",
      "lines": 122,
      "hot_score": 4
+    },
+    {
+     "id": "gf/xjqx",
+     "path": "ckzl/gf/xjqx.md",
+     "title": "行级数据权限控制模式",
+     "summary": "按登录用户工厂(plant)授权的行级数据权限三层防护模式（原 AGENTS.md §2.1，2026-08-12 实战验证，2026-08-20 v3 拆出）：SQL WHERE 权限子查询 + FormulaCondition 提交条件 + TopVerifier 校验提示",
+     "lines": 147,
+     "hot_score": 3
     },
     {
      "id": "gzjd/00_工作流节点导航",
@@ -1927,14 +2460,6 @@
      "hot_score": 2
     },
     {
-     "id": "gf/xjqx",
-     "path": "ckzl/gf/xjqx.md",
-     "title": "行级数据权限控制模式",
-     "summary": "按登录用户工厂(plant)授权的行级数据权限三层防护模式（原 AGENTS.md §2.1，2026-08-12 实战验证，2026-08-20 v3 拆出）：SQL WHERE 权限子查询 + FormulaCondition 提交条件 + TopVerifier 校验提示",
-     "lines": 147,
-     "hot_score": 2
-    },
-    {
      "id": "lc/README",
      "path": "ckzl/lc/README.md",
      "title": "Pipeline — 流水线知识库",
@@ -1947,7 +2472,7 @@
      "path": "ckzl/bb/CHANGELOG.md",
      "title": "CHANGELOG — fr_dev_kit 能力面变更日志",
      "summary": "> 本文件管**能力面变更**（新增/变更/废弃/兼容声明/实验能力），每版一节，节标题用日期版号。 > 版本号规则：v<大版本>-<YYYYMMDD>；实验能力连续两个版本无变更且通过周体检 → 转 stable。",
-     "lines": 168,
+     "lines": 230,
      "hot_score": 1
     },
     {
@@ -1983,6 +2508,14 @@
      "hot_score": 1
     },
     {
+     "id": "hbfa/官方demo34/README",
+     "path": "ckzl/hbfa/官方demo34/README.md",
+     "title": "官方demo34(能力域样板库)",
+     "summary": "34个官方能力域样板cpt(全部降版本至xmlVersion=20170720/10.0.0,FR10/11均可开)+1分组骨架:做普通报表先按路由表找样板复制改写,不从零拼XML;内置数据样板免连接直接预览",
+     "lines": 72,
+     "hot_score": 1
+    },
+    {
      "id": "lc/10_Excel骨架正向工艺",
      "path": "ckzl/lc/10_Excel骨架正向工艺.md",
      "title": "流程F: Excel骨架正向工艺(示例数据→xlsx→cpt→数据集→图表)",
@@ -2007,7 +2540,7 @@
    "desc": "其余主题参考页（引用不多但常态可查：fr11 references、tbcw、qdjk 等）",
    "rules_summary": "补集(全库−temperature_hot,temperature_cold)",
    "external": [],
-   "count": 154,
+   "count": 212,
    "pages": [
     {
      "id": "frapi/doc/API验证记录_2026-07-31",
@@ -2127,6 +2660,13 @@
      "title": "ckzl/hbfa(报表骨架库)",
      "summary": "60套可视化报表骨架(cpt20+frm自适应20+frm绝对20)+配置JSON:agent开发可视化报表/图表/驾驶舱时从此选骨架,标题用表格/标题栏承载(非图表自身标题)",
      "lines": 158
+    },
+    {
+     "id": "hbfa/官方demo34/官方demo-catalog",
+     "path": "ckzl/hbfa/官方demo34/官方demo-catalog.md",
+     "title": "官方demo-catalog",
+     "summary": "",
+     "lines": 204
     },
     {
      "id": "lc/00_需求分析流水线",
@@ -2392,7 +2932,7 @@
      "path": "ckzl/lc/fr11_knowledge/README.md",
      "title": "FR11 知识库索引（2289 篇离线文档 → 21 篇笔记）",
      "summary": "FR11 离线文档（D:\\fr11_docs，2289 篇 doc-view HTML）解析重建的 21 篇知识笔记索引：15 分类 + 5 专题补充 + 本索引。",
-     "lines": 77
+     "lines": 76
     },
     {
      "id": "lc/fr11_knowledge/chart图表/SKILL",
@@ -2878,11 +3418,214 @@
      "lines": 40
     },
     {
+     "id": "zsk/frwd/FVS功能属性与交互配方",
+     "path": "ckzl/zsk/frwd/FVS功能属性与交互配方.md",
+     "title": "FVS 功能属性与交互配方（官方帮助文档融合）",
+     "summary": "FVS 功能属性与交互全配方：模板级（平滑过渡/组件动画/加载效果/性能模式/计算缓存/定时刷新/离屏控制）、组件级（数据推送刷新/仅刷新数据/素材点九图填充/样式属性）、交互配方（点击联动/显示隐藏/三维弹出框与视角/动态轮播折线条形图/动态折叠树/表格排序分栏/跳转事件/移动端画布）。融合 ares_wiki 官方帮助文档 32 页。",
+     "lines": 160
+    },
+    {
+     "id": "zsk/frwd/FVS可视化看板入门与设计",
+     "path": "ckzl/zsk/frwd/FVS可视化看板入门与设计.md",
+     "title": "FVS 可视化看板入门与设计（官方帮助文档融合）",
+     "summary": "FR FineVis（FVS）大屏看板入门体系：安装与配置要求（三维/无三维硬件分级）、界面概览与新建、画布尺寸与五种自适应、辅助线与对齐、多分页故事看板与过渡、模板样式主题体系、组件类型/操作/样式/动画、资源中心复用、颜色板、快速搭建规范与检查发布、PC 转移动端、预览挂载。融合 ares_wiki 官方帮助文档 13 页入门区。",
+     "lines": 160
+    },
+    {
+     "id": "zsk/frwd/JS-API接口速查",
+     "path": "ckzl/zsk/frwd/JS-API接口速查.md",
+     "title": "JS-API 接口速查（官方帮助文档融合）",
+     "summary": "FR JS API 全接口签名级速查：使用方式（模板内/Web页面）与 11.0 兼容说明（contentPane 废弃/新前端/新计算引擎）、全局接口（_g/FR/FS/duchamp）、控件通用+专有接口、表格对象与 addEffect 特效族、工具栏/分页/导出/填报专有/图表对象接口、FVS 页面组件接口、移动端专有。融合 ares_wiki 官方帮助文档 73 页 JS API 目录。",
+     "lines": 244
+    },
+    {
+     "id": "zsk/frwd/内置函数体系与应用精选",
+     "path": "ckzl/zsk/frwd/内置函数体系与应用精选.md",
+     "title": "内置函数体系与应用精选（官方帮助文档融合）",
+     "summary": "FR 内置函数体系全景与高频应用：计算语法与操作符、九大函数族速查（常用/报表/数据集/层次坐标/文本/日期/数学/逻辑/数组/其他）、高频单函数详解（SQL/Value/Map/Let/NVL/TOIMAGE/treelayer/ACCSUM族）、日期文本应用配方、正则表达式、自定义函数、函数 FAQ。融合 ares_wiki 官方帮助文档函数区 111 页。",
+     "lines": 164
+    },
+    {
+     "id": "zsk/frwd/决策报表FRM组件与JS交互",
+     "path": "ckzl/zsk/frwd/决策报表FRM组件与JS交互.md",
+     "title": "决策报表 FRM 组件与 JS 交互（官方帮助文档融合）",
+     "summary": "FR 决策报表（frm）组件体系与 JS 交互配方：frm 结构与布局方式（自适应非固定/固定/绝对）、报表块/Tab块/图表块/绝对画布块属性、组件样式与复用、参数界面与 body 控件查询、Tab 块 JS（轮播/联动/隐藏/同步）、报表块翻页与跑马灯、组件联动与隐藏、定时刷新、大屏 canvas 背景族、新旧版本转换。融合 ares_wiki 官方帮助文档 106 页。",
+     "lines": 169
+    },
+    {
+     "id": "zsk/frwd/前端开发与页面事件",
+     "path": "ckzl/zsk/frwd/前端开发与页面事件.md",
+     "title": "前端开发与页面事件（官方帮助文档融合）",
+     "summary": "FR 前端开发体系：事件分类（控件/Web页面/按钮/填报提交/组件）与响应方式、模板 Web 属性三预览事件、JS 脚本引用与调试方案（debugger/DOM 选择器/借用浏览器）、CSS 注入、jQuery/Window/document/location 基础、前端配方集（全屏/轮播/报警声/设备语言判断/背景切换/标题滚动/置灰/formula.js）。融合 ares_wiki 官方帮助文档 48 页前端开发目录。",
+     "lines": 161
+    },
+    {
+     "id": "zsk/frwd/参数体系与参数面板",
+     "path": "ckzl/zsk/frwd/参数体系与参数面板.md",
+     "title": "参数体系与参数面板（官方帮助文档融合）",
+     "summary": "FR 参数体系全景：参数分类/作用域/命名与赋值规则/同名优先级、系统参数与 op/页码参数速查、参数面板属性与大小调整/隐藏方法、全局参数与常用参数组合。融合 ares_wiki 官方帮助文档 15+ 页，配方级沉淀（区别于 fr11_knowledge 的条目摘要）。",
+     "lines": 215
+    },
+    {
+     "id": "zsk/frwd/参数控件类型详解",
+     "path": "ckzl/zsk/frwd/参数控件类型详解.md",
+     "title": "参数控件类型详解（官方帮助文档融合）",
+     "summary": "FR 全部 18 类参数/填报控件配方级详解：控件族选型表、数据字典与实际值显示值规则、返回值类型（数组/字符串）、各类控件关键属性与专属设置、支持事件矩阵、控件默认值规则与命名坑点。融合 ares_wiki 官方帮助文档 25+ 页。",
+     "lines": 291
+    },
+    {
+     "id": "zsk/frwd/参数查询配方手册",
+     "path": "ckzl/zsk/frwd/参数查询配方手册.md",
+     "title": "参数查询配方手册（官方帮助文档融合）",
+     "summary": "参数查询高频场景配方集：为空选全部（模板参数 nofilter vs 数据集参数 ${if}）、下拉框/复选框三级联动 SQL 与公式双路、下拉树数据集过滤与 treelayer、多值/模糊/范围/日期区间查询 SQL、动态列与动态表五方案。融合 ares_wiki 官方帮助文档 40+ 页，全部带可直接套用的 SQL/公式。",
+     "lines": 353
+    },
+    {
+     "id": "zsk/frwd/参数面板JS与样式配方",
+     "path": "ckzl/zsk/frwd/参数面板JS与样式配方.md",
+     "title": "参数面板 JS 与样式配方（官方帮助文档融合）",
+     "summary": "参数面板/控件 JS 增强配方集：控件获取赋值清空、默认全选、自动查询、日期区间联动、动态显隐控件与面板高度、面板收合、弹窗选择回填、localStorage 缓存查询参数、下拉框自动展开/悬浮实际值/一键展开视图树、CSS 控件样式选择器。融合 ares_wiki 官方帮助文档 20+ 页。",
+     "lines": 330
+    },
+    {
+     "id": "zsk/frwd/图表交互与接口配方",
+     "path": "ckzl/zsk/frwd/图表交互与接口配方.md",
+     "title": "图表交互与接口配方（官方帮助文档融合）",
+     "summary": "FR 图表交互全配方：交互属性六项（工具栏/动画/坐标轴翻转/缩放/监控刷新/超链）、联动钻取索引（联动图表/单元格/悬浮窗/网络报表/不同报表）、条件显示（分类数组/汇总字段值/透明配色）、JS 接口族（获取图表/切换/刷新/排序/导出/轮播/地图缩放）、特效配方（闪烁/图片填充/标记点）。融合 ares_wiki 官方帮助文档 35+ 页。",
+     "lines": 156
+    },
+    {
+     "id": "zsk/frwd/图表入门与数据绑定",
+     "path": "ckzl/zsk/frwd/图表入门与数据绑定.md",
+     "title": "图表入门与数据绑定（官方帮助文档融合）",
+     "summary": "FR 图表入门体系：图表类型全景（基础 20 类 47 小类+扩展+插件）、单元格元素 vs 悬浮元素图表选型与扩展影响、数据绑定两路（数据集/单元格）+数据筛选与形态、跨 sheet 引用、切换属性（按钮/轮播）、隐藏单元格数据显示。融合 ares_wiki 官方帮助文档 12 页。",
+     "lines": 156
+    },
+    {
+     "id": "zsk/frwd/图表样式配方",
+     "path": "ckzl/zsk/frwd/图表样式配方.md",
+     "title": "图表样式配方（官方帮助文档融合）",
+     "summary": "FR 图表样式八大元素配方：坐标轴（类型/逆序/日期/多分类/自定义标签JS/不显示小数）、标签与提示（HTML 自定义/图片/系列色/千分符/换行/显示所有系列/富文本）、标题图例、系列（配色/趋势线/标记点）、背景（网格线/警戒线/间隔背景）、数据表、预定义配色、大数据模式。融合 ares_wiki 官方帮助文档 50+ 页。",
+     "lines": 159
+    },
+    {
+     "id": "zsk/frwd/填报JS交互与性能排障",
+     "path": "ckzl/zsk/frwd/填报JS交互与性能排障.md",
+     "title": "填报JS交互与性能排障（官方帮助文档融合）",
+     "summary": "FR 填报 JS 交互配方集：填报 JS 接口索引、插入删除行族（限制行数/动态行/自动序号/固定末行）、控件控制族（只能填一次/长度/全选/焦点）、提交控制族（防重复/时间段/逻辑删除/后台提交）、联动自动匹配、页面交互（复制粘贴/刷新父页面/关闭窗口）；填报性能四类问题（加载慢/控件卡顿/校验慢/按钮过多）与报错代码速查表。融合 ares_wiki 官方帮助文档 60+ 页。",
+     "lines": 173
+    },
+    {
+     "id": "zsk/frwd/填报入门与提交配置",
+     "path": "ckzl/zsk/frwd/填报入门与提交配置.md",
+     "title": "填报入门与提交配置（官方帮助文档融合）",
+     "summary": "FR 填报核心链路配方：填报制作流程与设计规范、报表填报属性（内置 SQL/自定义提交）、四种提交类型逻辑（智能/删除/插入/更新）、提交条件与未修改不更新、智能添加单元格组、主从表与多 sheet 填报、填报暂存、提交回调与按钮属性。融合 ares_wiki 官方帮助文档 20+ 页。",
+     "lines": 153
+    },
+    {
+     "id": "zsk/frwd/填报校验与Excel导入",
+     "path": "ckzl/zsk/frwd/填报校验与Excel导入.md",
+     "title": "填报校验与Excel导入（官方帮助文档融合）",
+     "summary": "FR 填报校验三层体系（内置公式/控件规则/自定义类）+ 数据库对比与重复校验配方 + Excel 导入三方案（普通/标记/逻辑导入插件）与导入报错速查（413/精度/错位/标题识别）。融合 ares_wiki 官方帮助文档 25+ 页。",
+     "lines": 152
+    },
+    {
+     "id": "zsk/frwd/导出配方手册",
+     "path": "ckzl/zsk/frwd/导出配方手册.md",
+     "title": "导出配方手册（官方帮助文档融合）",
+     "summary": "FR 导出全场景配方：URL 导出 format/extype 对照表与 sessionID 参数导出、Excel 三种导出方式与导出属性（隐藏行列/水印/保护/公式保留）、Word/PDF/图片/CSV 导出要点、导出重命名五种方法、大数据集导出（directExportToExcel/行式引擎/插件）、批量导出、导出效果与预览不一致排查清单。融合 ares_wiki 官方帮助文档 45+ 页。",
+     "lines": 241
+    },
+    {
+     "id": "zsk/frwd/层次坐标与序号排名",
+     "path": "ckzl/zsk/frwd/层次坐标与序号排名.md",
+     "title": "层次坐标与序号排名（官方帮助文档融合）",
+     "summary": "FR 层次坐标体系配方：绝对/相对坐标语法与纵横向扩展公式表、Cellx[!0] 全量/条件取值、&位置/$值符号、累计/排名/占比/同环比/条件计数应用（11.0.4+ ACCSUM/PROPORTION/MOM/COUNTIFS 简化函数）、序号族（seq/row/组内/多级/每页重开）、双向扩展、FAQ。融合 ares_wiki 官方帮助文档 29 页。",
+     "lines": 162
+    },
+    {
+     "id": "zsk/frwd/平台管理与运维核心",
+     "path": "ckzl/zsk/frwd/平台管理与运维核心.md",
+     "title": "平台管理与运维核心（官方帮助文档融合）",
+     "summary": "FR 平台管理与运维核心：FineDB 数据库（简介/表结构/fine_conf_entity 可视化与填报修改/配置信息存储表）、外接数据库六库配置与常见问题、服务器配置（基本/数据源/图表预定义样式/phantomjs）、LogDB 日志库（表结构/定时抽取/日志同步插件）、WebSocket 端口方案（单机/集群/容器/HTTPS）。融合 ares_wiki 官方帮助文档「管理平台应用」34 页。",
+     "lines": 153
+    },
+    {
+     "id": "zsk/frwd/性能优化配方手册",
+     "path": "ckzl/zsk/frwd/性能优化配方手册.md",
+     "title": "性能优化配方手册（官方帮助文档融合）",
+     "summary": "FR 性能优化全链路配方：取数优化（SQL 下推/动态参数注入/视图存储过程）、计算优化（空白格/隐藏行列/合并格/条件属性节制）、新计算引擎（适用范围/计算属性/冻结折叠树）、行式引擎层式报表与分页 SQL、缓存（结果缓存/查询缓存/ehcache 路径）、服务器（内存/线程/并发）、排查方法链与性能插件。融合 ares_wiki 官方帮助文档 56 页。",
+     "lines": 167
+    },
+    {
+     "id": "zsk/frwd/打印与分页配方",
+     "path": "ckzl/zsk/frwd/打印与分页配方.md",
+     "title": "打印与分页配方（官方帮助文档融合）",
+     "summary": "FR 打印全方式与分页配方：零客户端/本地软件打印（FinePrint）对比与配置、静默打印、批量打印（多模板多参数页码独立）、服务器端打印 JS 接口、打印偏移/水印/套打/鉴权、打印信息入库、打印故障排查、分页报表（重复标题行/强制分页/页码参数）。融合 ares_wiki 官方帮助文档 19+ 页。",
+     "lines": 155
+    },
+    {
      "id": "zsk/frwd/报表平台BOM拆解",
      "path": "ckzl/zsk/frwd/报表平台BOM拆解.md",
      "title": "报表平台BOM拆解",
      "summary": "> 0 级定点 = **报表平台三大组成部分：设计器 / 服务器 / 数据库**（用户 2026-08-11 定稿）。 > 1 级分支 = 各定点的界面区域/子系统；2 级 = 面板；3 级 = 组件/功能。 > 名称一律采用**用户可见名",
      "lines": 195
+    },
+    {
+     "id": "zsk/frwd/报表形态全景与扩展应用",
+     "path": "ckzl/zsk/frwd/报表形态全景与扩展应用.md",
+     "title": "报表形态全景与扩展应用（官方帮助文档融合）",
+     "summary": "FR 报表形态全景与扩展应用：报表类型（普通/聚合）、三种预览模式、数据列属性基础（父子格/显示方式/格式/过滤）、分组族（交叉/按段/归并/相邻连续/自定义公式）、多数据源、分栏五式、行式报表、树结构与折叠树、HTML 显示、数据预警、Word 报告、主子报表、单元格数据展示配方、错误代码汇总与排错。融合 ares_wiki 官方帮助文档「报表应用」区 90+ 页。",
+     "lines": 172
+    },
+    {
+     "id": "zsk/frwd/排序配方手册",
+     "path": "ckzl/zsk/frwd/排序配方手册.md",
+     "title": "排序配方手册（官方帮助文档融合）",
+     "summary": "FR 排序三法（SQL/高级/扩展后）选型与配方：性能对比与场景覆盖表、扩展后排序 11.0.3 新语法（主要/次要排列序+表头区域）、点击表头动态排序、组内互不干扰、横向扩展列排序、拼音/汉字数字/自定义序列排序、排序箭头、FAQ 速查。融合 ares_wiki 官方帮助文档 31 页。",
+     "lines": 156
+    },
+    {
+     "id": "zsk/frwd/数据连接与连接池",
+     "path": "ckzl/zsk/frwd/数据连接与连接池.md",
+     "title": "数据连接与连接池（官方帮助文档融合）",
+     "summary": "FR 数据连接全链路配方：JDBC/JNDI 双路连接步骤、连接池 druid 参数全表（maxActive/fetchsize/校验语句）与池满排查、Kerberos 认证配置、SSH 隧道连云库、MySQL/Oracle/SQL Server/通用连接故障速查表。融合 ares_wiki 官方帮助文档 25+ 页。",
+     "lines": 239
+    },
+    {
+     "id": "zsk/frwd/数据集类型与应用",
+     "path": "ckzl/zsk/frwd/数据集类型与应用.md",
+     "title": "数据集类型与应用（官方帮助文档融合）",
+     "summary": "FR 数据集类型全景与应用配方：模板/服务器数据集区别、数据库查询（表/视图/模糊/SQL复制/性能排查）、内置/树/关联/文件族/存储过程/插件数据集用法、数据集执行时机性能要点、动态切换数据源、高级数据库查询插件。融合 ares_wiki 官方帮助文档 20+ 页。",
+     "lines": 165
+    },
+    {
+     "id": "zsk/frwd/普通报表JS示例集",
+     "path": "ckzl/zsk/frwd/普通报表JS示例集.md",
+     "title": "普通报表 JS 示例集（官方帮助文档融合）",
+     "summary": "普通报表（cpt 分页/数据分析）JS 示例集：addEffect 单元格特效族（行/列/格/十字变色+字体+提示）、单元格值与行高列宽接口、跑马灯滚屏、定时刷新与实时时间、工具栏 JS（位置/样式/按钮控制/隐藏）、冻结居中黑框/数据分析黑边框等前端修复。融合 ares_wiki 官方帮助文档 46 页。",
+     "lines": 163
+    },
+    {
+     "id": "zsk/frwd/条件属性配方",
+     "path": "ckzl/zsk/frwd/条件属性配方.md",
+     "title": "条件属性配方（官方帮助文档融合）",
+     "summary": "FR 条件属性 12 种属性全解与高频场景配方：颜色/背景/字体/行高列宽 0 隐藏/新值/形态/分页/超链/边框/控件、多条件括号优先级、隔行/隔 N 行/隔分组变色、最大最小值与重复值高亮、隐藏行后序号连续与隔行变色修复、条件属性折叠树、查询为空不显示报表。融合 ares_wiki 官方帮助文档 21 页。",
+     "lines": 154
+    },
+    {
+     "id": "zsk/frwd/移动端模板制作与适配",
+     "path": "ckzl/zsk/frwd/移动端模板制作与适配.md",
+     "title": "移动端模板制作与适配（官方帮助文档融合）",
+     "summary": "FR 移动端（App/H5）模板制作配方：制作指南与手机端模板设置、决策报表手机重布局（内边距/间隔/冻结/组件顺序）、移动端自适应、填报（拍照/NFC/扫码/批量删除/插删行）、移动端 JS 接口（定位/设备/弹窗/折叠/导航/导出/登出）、超链窗口逻辑、背景颜色规范、插件支持清单。融合 ares_wiki 官方帮助文档 60 页。",
+     "lines": 160
+    },
+    {
+     "id": "zsk/frwd/超级链接配方",
+     "path": "ckzl/zsk/frwd/超级链接配方.md",
+     "title": "超级链接配方（官方帮助文档融合）",
+     "summary": "FR 超级链接全类型配方：六类超链（网络报表/动态参数/JS/网页链接/邮件/图表联动）配置与传参机制（GET/POST、继承参数、参数名 20 位上限）、平台内新标签页、对话框打开并传参、钻取显示在当前页、返回原报表、超链样式与 FAQ 速查。融合 ares_wiki 官方帮助文档 35+ 页。",
+     "lines": 175
     },
     {
      "id": "zsk/gczsk/i18n_词汇表_1_图表与基础通用",
@@ -2997,6 +3740,20 @@
      "lines": 21
     },
     {
+     "id": "zsk/tbcw/40x访问异常",
+     "path": "ckzl/zsk/tbcw/40x访问异常.md",
+     "title": "40x/50x 访问异常类故障模式排错（246 案例融合）",
+     "summary": "404/400/500/502 全谱系：反代路径前缀不一致致登录循环+静态资源 404（多层 nginx/X-Forwarded-Prefix/sub_filter）/ 请求头太大 400（长参数+Tomcat server.xml）/ 数据库侧 400（max_allowed_packet）/ 502（达梦库名模式名不一致）/ 升级后预览链接全挂（11.5.9 模板认证收紧+CAS invalid service）。246 工单案例融合",
+     "lines": 141
+    },
+    {
+     "id": "zsk/tbcw/BI与FDL交集",
+     "path": "ckzl/zsk/tbcw/BI与FDL交集.md",
+     "title": "BI/FDL 与 FR 交集类故障模式排错（25 案例融合）",
+     "summary": "BI/FDL 与 FR 交集排错：抽数缓存三坑（关闭仍不变/设置不生效需首访命中/Cron 只更新已有）/ BI 更新调度（内存回滚、bi-engine-master 注册）/ FDL 交集（读 BI 公共数据、Oracle WHERE 索引）/ 多语言撞名。纯 BI/FDL 深水区案例不展开。25 工单案例融合",
+     "lines": 81
+    },
+    {
      "id": "zsk/tbcw/CPT全部打开提示无法查看该页面排查",
      "path": "ckzl/zsk/tbcw/CPT全部打开提示无法查看该页面排查.md",
      "title": "所有CPT打开提示「非常抱歉您无法查看该页面」排查",
@@ -3004,11 +3761,46 @@
      "lines": 27
     },
     {
+     "id": "zsk/tbcw/CPU卡死宕机性能慢",
+     "path": "ckzl/zsk/tbcw/CPU卡死宕机性能慢.md",
+     "title": "CPU 卡死/宕机/性能慢类故障模式排错（198 案例融合）",
+     "summary": "FR/BI 卡死与宕机全谱系：JVM 原生崩溃（损坏字体/j2v8 SIGSEGV）/ 进程无声消失（SSH 启动/OOM-killer）/ 线程池打满（数据库锁等待、健康检查阻塞 FineDB、SFTP GSSAPI、Redis 后 session 转发）/ 长时间 Full GC（关 Swap）/ 环境 IO 阻塞（磁盘、日志死锁、Swift 备份）/ 业务放大（接口高频调用、模板堵塞）。198 工单案例融合",
+     "lines": 173
+    },
+    {
      "id": "zsk/tbcw/DSColumn悬空数据集引用",
      "path": "ckzl/zsk/tbcw/DSColumn悬空数据集引用.md",
      "title": "DSColumn悬空数据集引用与超链死链分析",
      "summary": "格子 DSColumn 绑定的 dsName 不在 TableDataMap 定义集内即悬空数据集——被列显隐遮蔽时页面零报错，版本参数一选中列展开即整列空白（示例预算表副本版实测 403 处）；同族问题：删除目标页而主表 ReportletName 超链漏摘即死链（钻取明细 172+41 处已同步摘除的对照、FS ADJ填报.cpt 21 处历史死链实锤）；fr_check 无引用完整性检查，check_cpt_integrity.py 检查1/3 工具化 + 408/2175 等事故数字勘误（2026-09-06/07 示例实际表/预算 实战）",
      "lines": 94
+    },
+    {
+     "id": "zsk/tbcw/FineDB数据库锁",
+     "path": "ckzl/zsk/tbcw/FineDB数据库锁.md",
+     "title": "FineDB/配置库/锁类故障模式排错（17 案例融合）",
+     "summary": "FineDB 与配置库排错：软删除表 fine_soft_data 唯一约束/主键冲突（用户同步高频）/ fine_dep_role 脏数据 NPE / FineDB 锁获取失败（内置库重复部署）/ ops 覆写 db.properties 密码不一致 / 连接池被占满。17 工单案例融合",
+     "lines": 79
+    },
+    {
+     "id": "zsk/tbcw/OOM内存溢出",
+     "path": "ckzl/zsk/tbcw/OOM内存溢出.md",
+     "title": "OOM 内存溢出类故障模式排错（168 案例融合）",
+     "summary": "FR/BI 内存溢出全谱系排错：堆内 heap space（BI 抽取 worker/bi-web 分工、全量拉表、ThreadLocal 泄漏）/ OS 层 OOM-killer 与容器 OOMKilled（Xmx 超物理/cgroup）/ 堆外 Direct Memory / 假性高占用（RSS 常驻、大堆低 Full GC）/ 内存保护熔断。源自 Ares wiki 168 个工单案例（SLA/REPORT 系）",
+     "lines": 175
+    },
+    {
+     "id": "zsk/tbcw/frm决策报表与FVS",
+     "path": "ckzl/zsk/tbcw/frm决策报表与FVS.md",
+     "title": "frm 决策报表/FVS 大屏类故障模式排错（99 案例融合）",
+     "summary": "frm/FVS 全谱系：视频监控（RTSP/HLS 流地址有效期/网络重定向/流媒体插件）/ FRM→FVS 迁移差异（JS API 适配+功能覆盖清单）/ 移动端 WebView 与折叠屏 / 定时调度环境依赖（Chrome 系统库）/ 长挂载浏览器 OOM。99 工单案例融合",
+     "lines": 120
+    },
+    {
+     "id": "zsk/tbcw/iframe嵌入跨域与HTTPS",
+     "path": "ckzl/zsk/tbcw/iframe嵌入跨域与HTTPS.md",
+     "title": "iframe 嵌入/跨域/HTTPS 证书类故障模式排错（34 案例融合）",
+     "summary": "iframe 嵌入与 HTTPS 全谱系：打印/导出无反应先排 sandbox 属性 / sameorigin 与跨站父页 / PKIX 证书链 / 部分手机 UNTRUSTED / HTTP-HTTPS 协议混用 / 307 重定向风暴 / 跨域打印 jQuery 冲突。34 工单案例融合",
+     "lines": 93
     },
     {
      "id": "zsk/tbcw/事件CDATA裸换行-SyntaxError",
@@ -3032,11 +3824,46 @@
      "lines": 114
     },
     {
+     "id": "zsk/tbcw/公式计算值异常",
+     "path": "ckzl/zsk/tbcw/公式计算值异常.md",
+     "title": "公式/计算值异常类故障模式排错（84 案例融合）",
+     "summary": "公式与计算值异常全谱系：父格/扩展依赖链（字典依赖父格、组内累计强依赖序号、跨数据集公式无父子格）/ 公式命名冲突（VALUE+下划线数据集名前缀匹配）/ 计算口径（AVERAGE 空单元格、week 年周数、DECIMAL 版本精度）/ 能力边界（多层明细汇总共存）。84 工单案例融合",
+     "lines": 106
+    },
+    {
+     "id": "zsk/tbcw/升级兼容与插件",
+     "path": "ckzl/zsk/tbcw/升级兼容与插件.md",
+     "title": "升级/迁移/插件类故障模式排错（93 案例融合）",
+     "summary": "升级迁移与插件全谱系：外接库迁移失败高频（信创 PUT/DELETE 被禁转 POST 插件、达梦库名=模式名、Kingbase 空串按 NULL、OceanBase 换驱动）/ 升级兼容（Quartz 脏数据、拆表 ID 变化、2 分钟断开）/ 插件商城与云端连接 / OPS 备份迁移。93 工单案例融合",
+     "lines": 117
+    },
+    {
+     "id": "zsk/tbcw/参数控件查询",
+     "path": "ckzl/zsk/tbcw/参数控件查询.md",
+     "title": "参数/控件/查询类故障模式排错（97 案例融合）",
+     "summary": "参数控件全谱系：参数作用域（钻取返回参数固定首次值=传参只配在图表）/ 控件机制边界（查询按钮统一触发、数据字典缓存、5 个查询条件上限可调）/ FRM 加载串行回退 / 存储过程 OUT 参数未绑定。97 工单案例融合",
+     "lines": 111
+    },
+    {
+     "id": "zsk/tbcw/图表联动钻取",
+     "path": "ckzl/zsk/tbcw/图表联动钻取.md",
+     "title": "图表/联动/地图类故障模式排错（40 案例融合）",
+     "summary": "图表联动与地图排错：地图类（场景地图边界文件超限、内网无外网底图、钻取目录不可隐藏、高德世界图缩放限制）/ BI 仪表板（左右合并维度空值被过滤、分享优先级用户>部门、查询条件不生效）/ 设计判定与需求边界。40 工单案例融合",
+     "lines": 108
+    },
+    {
      "id": "zsk/tbcw/填报报表开发错误分析",
      "path": "ckzl/zsk/tbcw/填报报表开发错误分析.md",
      "title": "填报报表开发错误分析",
      "summary": "典型填报开发错误：ORDER BY 出现在 ${if()} 前的 SQL 语法错误、数据集参数过滤引用不存在字段（埋雷）等",
      "lines": 154
+    },
+    {
+     "id": "zsk/tbcw/填报提交入库",
+     "path": "ckzl/zsk/tbcw/填报提交入库.md",
+     "title": "填报提交/入库类故障模式排错（40 案例融合）",
+     "summary": "填报提交全谱系：笛卡尔积/数据错位（父格配置、扩展+暂存错位，最高频）/智能提交慢（主键公式逐行回查、残留查询行逐行 UPDATE、未真正分页）/入库值异常（显示值未失焦、NULL vs 空串、blob 长度、驱动差异）/提交条件与内置 SQL 块。40 工单案例融合",
+     "lines": 121
     },
     {
      "id": "zsk/tbcw/夜间提炼_历史脚本教训_20260904",
@@ -3046,6 +3873,62 @@
      "lines": 341
     },
     {
+     "id": "zsk/tbcw/安全漏洞加固",
+     "path": "ckzl/zsk/tbcw/安全漏洞加固.md",
+     "title": "安全漏洞/加固类故障模式排错（31 案例融合）",
+     "summary": "安全漏洞排错三步：版本窗口核对（JAR 构建日期 vs 修复边界）→ 分辨产品/三方组件/残留容器 → 确认受影响则升级+加固。误报高发（旧容器 jar、Tomcat 阈值、无关组件）。31 工单案例融合",
+     "lines": 100
+    },
+    {
+     "id": "zsk/tbcw/定时调度邮件",
+     "path": "ckzl/zsk/tbcw/定时调度邮件.md",
+     "title": "定时调度/邮件推送类故障模式排错（64 案例融合）",
+     "summary": "定时调度与邮件推送全谱系：邮件不达（SMTP 并发限制名单会变、450 收件人上限、WAF 拦截、集群密码未保存）/ 任务不触发（提示已删除=db.properties 缺参、残留 JobKey、Redis 锁）/ 推送内容异常（显示成功没收到=宕机中断、附件空=参数默认值）。64 工单案例融合",
+     "lines": 102
+    },
+    {
+     "id": "zsk/tbcw/导出打印",
+     "path": "ckzl/zsk/tbcw/导出打印.md",
+     "title": "导出/打印类故障模式排错（136 案例融合）",
+     "summary": "导出打印全谱系：PDF 字体类（水印小语种消失=硬编码白名单无回退、乱码=字体缺失、间距变大=字体文件异常）/ Word 排版机制（首行缩进 Word 标点字距压缩）/ Excel 导出（编码 BOM、隐藏列、原样导出限制）/ 后台分页缺行（定义分页查询SQL 与主 SQL 条件不一致）/ FVS 导出固定 1920×1080。136 工单案例融合",
+     "lines": 135
+    },
+    {
+     "id": "zsk/tbcw/数据连接驱动",
+     "path": "ckzl/zsk/tbcw/数据连接驱动.md",
+     "title": "数据连接/驱动类故障模式排错（44 案例融合）",
+     "summary": "数据连接与驱动排错：连接类型选型先于驱动（Gauss 系两产品线判定表）/ 驱动与版本配套（CH 0.8.x 取主键失败、达梦驱动放 customlib）/ 取数两阶段定位慢点 / 外置库同步脏数据（大小写/软删除表/超大 IN）。44 工单案例融合",
+     "lines": 112
+    },
+    {
+     "id": "zsk/tbcw/数据集SQL报错",
+     "path": "ckzl/zsk/tbcw/数据集SQL报错.md",
+     "title": "数据集/SQL 报错类故障模式排错（167 案例融合）",
+     "summary": "数据集与 SQL 报错全谱系：存储过程固定中间表无并发隔离致数据膨胀重复（本地正常远程并发才复现）/ 数据库侧报错速查（ORA/KSQL/约束冲突）/ SQL 慢（下推/多 Sheet 重复执行/控件影响）/ 数据集类型坑（程序数据集 jar、varchar 被识别小数、预览与前端不一致）。167 工单案例融合",
+     "lines": 125
+    },
+    {
+     "id": "zsk/tbcw/权限鉴权",
+     "path": "ckzl/zsk/tbcw/权限鉴权.md",
+     "title": "权限/鉴权/授权类故障模式排错（106 案例融合）",
+     "summary": "权限鉴权全谱系：权限表直查陷阱（FINE_AUTHORITY 查不到≠无权限、BI 用 fp_authority 勿硬拼）/ fine 表脏数据四查（soft_data/user_role_middle/dep_role/null 空串）/ 授权文件（容器私有云重复占用、共用文件服务器覆盖）/ 用户同步与权限丢失。106 工单案例融合",
+     "lines": 112
+    },
+    {
+     "id": "zsk/tbcw/样式显示与乱码",
+     "path": "ckzl/zsk/tbcw/样式显示与乱码.md",
+     "title": "样式显示/乱码/字体类故障模式排错（41 案例融合）",
+     "summary": "样式显示与编码全谱系：乱码四源（服务端字体缺失/库编码/OS Locale/连接编码）/ 安卓 app 整页模糊=超大位图降采样（拆图而非加大分辨率）/ 冻结错位（粗边框+条件行高 0 组合）/ 列宽与分辨率小数缩放 / JS remoteEvaluate 单引号转义。41 工单案例融合",
+     "lines": 111
+    },
+    {
+     "id": "zsk/tbcw/注入错进程-端口占用-remote_tpl空md5",
+     "path": "ckzl/zsk/tbcw/注入错进程-端口占用-remote_tpl空md5.md",
+     "title": "注入错进程：18999/19000 被占、remote_tpl 返回空 md5 d41d8cd9",
+     "summary": "实战案例(2026-09): designer.bat 自动注入按'最新 java.exe PID'选进程错注入本地服务器进程(无窗口/WorkResource=EmptyWorkResource)占住 18999/19000 → 真设计器注不进、remote_tpl md5 静默返回空 md5 d41d8cd9 极易误判为生产文件被清空; 处置=错进程 agent 自释放端口+重注入真设计器; Attacher 只调 loadAgent 无 options → --port-base 无效",
+     "lines": 45
+    },
+    {
      "id": "zsk/tbcw/渲染报错-PageRWorkSheet强转AnalyReport",
      "path": "ckzl/zsk/tbcw/渲染报错-PageRWorkSheet强转AnalyReport.md",
      "title": "PageRWorkSheet cannot be cast to AnalyReport 渲染报错分析",
@@ -3053,11 +3936,67 @@
      "lines": 127
     },
     {
+     "id": "zsk/tbcw/登录单点认证",
+     "path": "ckzl/zsk/tbcw/登录单点认证.md",
+     "title": "登录/单点/认证类故障模式排错（223 案例融合）",
+     "summary": "登录态与单点集成排错：登录失效五支判别（绝对过期/单一登录踢出/httpOnly/cookiePath/samesite，先看 token exp 再落支）/ 21300004 两层根因（反代丢 Authorization + 模板内操作不刷新 token）/ CAS 与域名转发 Cookie 属性 / lic 注册兜底文案三分诊 / 30007 授权上限两条路 / iframe 第三方 Cookie iOS 限制。223 工单案例融合",
+     "lines": 152
+    },
+    {
+     "id": "zsk/tbcw/白屏空白不显示",
+     "path": "ckzl/zsk/tbcw/白屏空白不显示.md",
+     "title": "白屏/空白/不显示类故障模式排错（151 案例融合）",
+     "summary": "白屏空白全谱系：先分「页面级白屏（认证/插件/代理拦截）vs 数据级无数据（SQL/权限/懒加载）vs 布局级空白（冻结+占位/自适应）vs 终端级（钉钉图文消息/信创浏览器）」。151 工单案例融合",
+     "lines": 132
+    },
+    {
+     "id": "zsk/tbcw/磁盘日志LogDB",
+     "path": "ckzl/zsk/tbcw/磁盘日志LogDB.md",
+     "title": "磁盘/日志/LogDB/ES 存储类故障模式排错（34 案例融合）",
+     "summary": "磁盘与日志存储排错：磁盘暴增溯源（minio .trash 不清理、DEBUG 日志、导出临时文件、抽取垃圾）/ logdb 与 ES/Swift 双存（ES 启用后历史在内置库、日志丢失口径）/ 日志表二次开发（码值映射、sqlTime 负值）。34 工单案例融合",
+     "lines": 82
+    },
+    {
+     "id": "zsk/tbcw/移动端APP",
+     "path": "ckzl/zsk/tbcw/移动端APP.md",
+     "title": "移动端/钉钉/企微/飞书类故障模式排错（40 案例融合）",
+     "summary": "移动端全谱系：钉钉/企微/飞书集成与推送（接口风控、机器人/可用范围/可信域名配置、服务器地址未填）/ 网络拦截（WAF 注入脚本、外链前缀剥离）/ 能力边界（行式引擎、DOM 数量卡顿）/ App 终端特有（零信任扫码、二维码过期）。40 工单案例融合",
+     "lines": 108
+    },
+    {
+     "id": "zsk/tbcw/设计器模板开发",
+     "path": "ckzl/zsk/tbcw/设计器模板开发.md",
+     "title": "设计器/远程设计/自定义函数类故障模式排错（17 案例融合）",
+     "summary": "设计器排错：自定义函数 jar 放置位置与编译环境（JRE/lib 均不可放、信创 FunctionCall）/ 远程设计心跳与同步 / 信创 ARM glibc / mac 架构 / 配置丢失。17 工单案例融合",
+     "lines": 74
+    },
+    {
+     "id": "zsk/tbcw/超时连接失败",
+     "path": "ckzl/zsk/tbcw/超时连接失败.md",
+     "title": "超时/连接失败类故障模式排错（130 案例融合）",
+     "summary": "超时与连接失败全谱系：WebSocket 转发头缺失/域名访问 / 中间层超时（ELB 60s、Nginx 过短）/ 数据库与存储连接失败（ES 回退 Swift、达梦驱动 customlib）/ 远程设计 11300104 端口与 channel 拦截 / 多层超时叠加（导出 PDF 30min Read timed out）。130 工单案例融合",
+     "lines": 131
+    },
+    {
+     "id": "zsk/tbcw/部署JVM与license",
+     "path": "ckzl/zsk/tbcw/部署JVM与license.md",
+     "title": "部署/JVM 参数/license 注册类故障模式排错（51 案例融合）",
+     "summary": "部署与注册全谱系：启动类（tools.jar 缺失、QuickEdit 冻结 stdout、服务账户盘符权限、aarch64 架构）/ 注册类（Docker 虚拟网卡 MAC 漂移、加密类重复加载 Pod 重启、lic 放资源目录）/ 驱动上传 customlib / 信创系统库依赖。51 工单案例融合",
+     "lines": 95
+    },
+    {
      "id": "zsk/tbcw/附-实体列名值域核对方法论-entity vs entity_code",
      "path": "ckzl/zsk/tbcw/附-实体列名值域核对方法论-entity vs entity_code.md",
      "title": "实体列名与值域错配排查方法论(entity vs entity_code)",
      "summary": "视图里 entity=中文厂名、entity_code=编码两列并存，权限门/层级过滤拿名字字段比编码值→恒不匹配→扩展行全空白且零报错；沉淀'空白列五步定位法'与'过滤条件两侧列名-值域核对表'方法论（2026-09-06 示例实际表 ds_cr_lta/pact 102 处引用空白实战）；供主控裁决单独成条或并入 DSColumn悬空数据集引用.md",
      "lines": 65
+    },
+    {
+     "id": "zsk/tbcw/集群负载与会话",
+     "path": "ckzl/zsk/tbcw/集群负载与会话.md",
+     "title": "集群/负载均衡/会话类故障模式排错（102 案例融合）",
+     "summary": "集群与会话全谱系：集群分裂（Full GC 致 41300002、cluster.properties 复制节点 ID 冲突、节点时间不一致）/ Redis（NOAUTH、IP 漂移）/ 会话（大屏长挂载失效、在线人数为 1、会话保持）/ WebSocket 端口协议错配 / 入口端口被第三方占用。102 工单案例融合",
+     "lines": 124
     },
     {
      "id": "zsk/xqfx/填报报表设计决策清单",
@@ -3353,7 +4292,7 @@
      "path": "ckzl/zsk/tbcw/README.md",
      "title": "ckzl/zsk/tbcw — 错误案例索引",
      "summary": "填报开发错误案例索引表：现象→原因→解法，排错时先查此表再搜全库；2026-09-04 夜间批新增静默类专节（历史脚本教训 30 条，其中静默 14 条：XML/SQL 合法≠功能正确）；2026-09-15 夜间批次 批新增误报类专节（fr_check doc-299/template_param 误报面已修复 + 残留真实缺陷判读法）",
-     "lines": 199
+     "lines": 238
     },
     {
      "id": "zsk/tbcw/事件环递归-Maximum call stack size exceeded",

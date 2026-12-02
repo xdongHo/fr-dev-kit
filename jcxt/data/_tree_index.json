@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02 13:51:15",
+ "generated_at": "2026-12-02 21:43:15",
  "page_count": 277,
  "root": [
   {
@@ -10,7 +10,7 @@
      "title": "CHANGELOG — fr_dev_kit 能力面变更日志",
      "path": "ckzl/bb/CHANGELOG.md",
      "id": "bb/CHANGELOG",
-     "lines": 222
+     "lines": 230
     },
     {
      "title": "外部依赖与归档声明",
@@ -2018,195 +2018,203 @@
    "tags": [
     "补头20260929"
    ],
-   "lines": 222,
+   "lines": 230,
    "sections": [
     {
      "title": "# CHANGELOG — fr_dev_kit 能力面变更日志",
      "line": 11
     },
     {
-     "title": "## v3.3-20261201 (2026-12-01)",
+     "title": "## v3.3-20261202 (2026-12-02)",
      "line": 16
     },
     {
-     "title": "### Changed",
+     "title": "### Added",
      "line": 20
     },
     {
-     "title": "## v3.3-20261119 (2026-11-19)",
+     "title": "## v3.3-20261201 (2026-12-01)",
      "line": 24
     },
     {
-     "title": "### Added",
+     "title": "### Changed",
      "line": 28
     },
     {
+     "title": "## v3.3-20261119 (2026-11-19)",
+     "line": 32
+    },
+    {
+     "title": "### Added",
+     "line": 36
+    },
+    {
      "title": "### Changed",
-     "line": 33
-    },
-    {
-     "title": "### Known-Issues（待办）",
-     "line": 38
-    },
-    {
-     "title": "## v3.2-20261012 (2026-10-12)",
      "line": 41
     },
     {
+     "title": "### Known-Issues（待办）",
+     "line": 46
+    },
+    {
+     "title": "## v3.2-20261012 (2026-10-12)",
+     "line": 49
+    },
+    {
      "title": "### Added",
-     "line": 45
+     "line": 53
     },
     {
      "title": "### Changed",
-     "line": 52
-    },
-    {
-     "title": "### Compatibility",
-     "line": 56
-    },
-    {
-     "title": "## v3.1-20260929 (2026-09-29)",
      "line": 60
     },
     {
-     "title": "### Added",
+     "title": "### Compatibility",
      "line": 64
     },
     {
+     "title": "## v3.1-20260929 (2026-09-29)",
+     "line": 68
+    },
+    {
+     "title": "### Added",
+     "line": 72
+    },
+    {
      "title": "### Changed",
-     "line": 69
+     "line": 77
     },
     {
      "title": "### Removed（均在用户目录 `~/.fr_dev_kit/kit_archive/`，不随套件分发）",
-     "line": 75
+     "line": 83
     },
     {
      "title": "### Compatibility",
-     "line": 80
+     "line": 88
     },
     {
      "title": "## v3.1-20260928 (2026-09-28)",
-     "line": 85
+     "line": 93
     },
     {
      "title": "### Added",
-     "line": 89
+     "line": 97
     },
     {
      "title": "### Changed",
-     "line": 96
+     "line": 104
     },
     {
      "title": "### Removed（迁出至套件主人本机 `~/.fr_dev_kit/kit_archive/`，共 60+ 项）",
-     "line": 102
-    },
-    {
-     "title": "### Compatibility",
      "line": 110
     },
     {
+     "title": "### Compatibility",
+     "line": 118
+    },
+    {
      "title": "## v3.0-20260916 (2026-09-16)",
-     "line": 115
-    },
-    {
-     "title": "### Added",
-     "line": 119
-    },
-    {
-     "title": "### Changed",
      "line": 123
     },
     {
-     "title": "### Compatibility",
+     "title": "### Added",
+     "line": 127
+    },
+    {
+     "title": "### Changed",
      "line": 131
     },
     {
+     "title": "### Compatibility",
+     "line": 139
+    },
+    {
      "title": "## v3.0-20260915 (2026-09-15)",
-     "line": 135
-    },
-    {
-     "title": "### Added",
-     "line": 137
-    },
-    {
-     "title": "### Changed",
      "line": 143
     },
     {
+     "title": "### Added",
+     "line": 145
+    },
+    {
+     "title": "### Changed",
+     "line": 151
+    },
+    {
      "title": "### Deprecated",
-     "line": 149
+     "line": 157
     },
     {
      "title": "### Compatibility",
-     "line": 152
+     "line": 160
     },
     {
      "title": "### Experimental",
-     "line": 161
+     "line": 169
     },
     {
      "title": "## v3.0-20260914 (2026-09-14)",
-     "line": 165
+     "line": 173
     },
     {
      "title": "### Added",
-     "line": 167
+     "line": 175
     },
     {
      "title": "### Changed",
-     "line": 178
-    },
-    {
-     "title": "### Deprecated",
-     "line": 183
-    },
-    {
-     "title": "### Compatibility",
      "line": 186
     },
     {
-     "title": "### Experimental",
-     "line": 190
-    },
-    {
-     "title": "## v3.0-20260911 (2026-09-11)",
-     "line": 194
-    },
-    {
-     "title": "### Added",
-     "line": 196
-    },
-    {
-     "title": "### Changed",
-     "line": 201
+     "title": "### Deprecated",
+     "line": 191
     },
     {
      "title": "### Compatibility",
+     "line": 194
+    },
+    {
+     "title": "### Experimental",
+     "line": 198
+    },
+    {
+     "title": "## v3.0-20260911 (2026-09-11)",
+     "line": 202
+    },
+    {
+     "title": "### Added",
      "line": 204
     },
     {
-     "title": "### 插件工艺流水线（pipeline_v1 v1.1 + 复刻实践首跑）2026-09-15",
-     "line": 207
-    },
-    {
-     "title": "### Added",
+     "title": "### Changed",
      "line": 209
     },
     {
-     "title": "### 生成器默认列宽改 40mm（5760000 FU）2026-10-12",
-     "line": 214
+     "title": "### Compatibility",
+     "line": 212
     },
     {
-     "title": "### Changed",
-     "line": 216
-    },
-    {
-     "title": "### ja_check v4：]A 体质认知翻案——FR CDATA 盘上转义格式，工具改格式豁免（2026-11-04）",
-     "line": 219
+     "title": "### 插件工艺流水线（pipeline_v1 v1.1 + 复刻实践首跑）2026-09-15",
+     "line": 215
     },
     {
      "title": "### Added",
-     "line": 221
+     "line": 217
+    },
+    {
+     "title": "### 生成器默认列宽改 40mm（5760000 FU）2026-10-12",
+     "line": 222
+    },
+    {
+     "title": "### Changed",
+     "line": 224
+    },
+    {
+     "title": "### ja_check v4：]A 体质认知翻案——FR CDATA 盘上转义格式，工具改格式豁免（2026-11-04）",
+     "line": 227
+    },
+    {
+     "title": "### Added",
+     "line": 229
     }
    ]
   },
