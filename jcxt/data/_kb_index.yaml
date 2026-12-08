@@ -1,11 +1,11 @@
 # 知识库索引 — 由 kfgj/sync_kb_index.py 自动生成，请勿手动编辑
-# 最后同步: 2026-12-02 20:39:48
+# 最后同步: 2026-12-08 15:45:48
 # 大模型读取此文件来定位知识，不要直接读取细节文件
 
-version: "2026-12-02"
+version: "2026-12-08"
 total_files: 579
-total_lines: 91064
-total_bytes: 6975436
+total_lines: 91087
+total_bytes: 6977574
 
 stages:
   .zcode: 1
@@ -68,8 +68,8 @@ nodes:
     stage: root
     tags: []
     keywords: ["报表开发工具包", "FR"]
-    summary: "你说要啥，AI 照着路子把报表做出来，做完自动检查一遍，你只管看结果、提意见。项目赶工期，几张表可以同时开工。"
-    lines: 57
+    summary: "这是我自己搭的一套 FineReport 报表开发工具。它把做报表的流程写成了文档和脚本，交给 AI（大模型）去做，做完还会自动检查一遍，人只需要看结果、提修改"
+    lines: 80
 
   - path: "ckzl/bb/CHANGELOG.md"
     title: "CHANGELOG — fr_dev_kit 能力面变更日志"
